@@ -470,6 +470,76 @@ footer strong{
   scroll-behavior:auto!important;
  }
 }
+/* ======================================
+   MY EXAM SPACE - ADD / REMOVE SYSTEM
+====================================== */
+
+.exam-btn {
+  position: relative;
+}
+
+.exam-save-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  color: #18e6ff;
+  background: rgba(24, 230, 255, 0.09);
+  border: 1px solid rgba(24, 230, 255, 0.35);
+}
+
+.exam-save-indicator.is-saved {
+  color: #39ff88;
+  background: rgba(57, 255, 136, 0.09);
+  border-color: rgba(57, 255, 136, 0.4);
+  box-shadow: 0 0 10px rgba(57, 255, 136, 0.12);
+}
+
+.exam-is-saved .exam-btn {
+  border-left: 3px solid #39ff88;
+}
+
+.exam-save-row {
+  margin: 16px 0;
+}
+
+.exam-save-btn {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #18e6ff;
+  border-radius: 10px;
+  background: rgba(24, 230, 255, 0.08);
+  color: #18e6ff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.exam-save-btn:hover {
+  background: rgba(24, 230, 255, 0.15);
+  box-shadow: 0 0 14px rgba(24, 230, 255, 0.12);
+}
+
+.exam-save-btn.saved {
+  border-color: #39ff88;
+  color: #39ff88;
+  background: rgba(57, 255, 136, 0.08);
+}
+
+@media (max-width: 480px) {
+  .exam-save-indicator {
+    font-size: 9px;
+    padding: 3px 6px;
+    margin-left: 5px;
+  }
+}
+
 </style>
 </head>
 
@@ -996,9 +1066,122 @@ footer strong{
 
 <script>
 
-/* =================================
+/* ==========================================
+   DIASI EXAMHUB - WEST BENGAL EXAM SYSTEM
+========================================== */
+
+/* SHARED MY EXAM SPACE STORAGE */
+
+const MY_EXAMS_KEY = "diasiMyExamSpace";
+
+function getMyExams() {
+  try {
+    const data = JSON.parse(localStorage.getItem(MY_EXAMS_KEY));
+    return Array.isArray(data) ? data : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function saveMyExams(list) {
+  localStorage.setItem(MY_EXAMS_KEY, JSON.stringify(list));
+}
+
+function normalizeExamName(name) {
+  return name.toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]/g, "");
+}
+
+function getExamAccent(item) {
+  const group = item.closest(".group");
+  return getComputedStyle(group)
+    .getPropertyValue("--accent").trim() || "#18e6ff";
+}
+
+function getExamId(name) {
+  return "west-bengal-" + normalizeExamName(name);
+}
+
+function isExamSaved(id) {
+  return getMyExams().some(exam => exam.id === id);
+}
+
+
+/* ==========================================
+   ADD / REMOVE BUTTON HIGHLIGHT
+========================================== */
+
+function updateExamHighlight(item) {
+
+  const name = item.querySelector(".exam-name").textContent.trim();
+  const id = getExamId(name);
+  const btn = item.querySelector(".exam-btn");
+
+  let indicator = btn.querySelector(".exam-save-indicator");
+
+  if (!indicator) {
+    indicator = document.createElement("span");
+    indicator.className = "exam-save-indicator";
+    indicator.setAttribute("aria-live", "polite");
+    btn.appendChild(indicator);
+  }
+
+  const saved = isExamSaved(id);
+
+  indicator.textContent = saved ? "✓ Added" : "＋ Add";
+  indicator.classList.toggle("is-saved", saved);
+  item.classList.toggle("exam-is-saved", saved);
+}
+
+function updateAllExamHighlights() {
+  document.querySelectorAll(".exam").forEach(updateExamHighlight);
+}
+
+
+/* ==========================================
+   ADD / REMOVE EXAM
+========================================== */
+
+function toggleMyExam(item, button) {
+
+  const name = item.querySelector(".exam-name").textContent.trim();
+  const id = getExamId(name);
+
+  let myExams = getMyExams();
+
+  const existingIndex = myExams.findIndex(exam => exam.id === id);
+
+  if (existingIndex !== -1) {
+
+    myExams.splice(existingIndex, 1);
+    saveMyExams(myExams);
+
+    button.textContent = "＋ Add to My Exam Space";
+    button.classList.remove("saved");
+
+  } else {
+
+    myExams.push({
+      id: id,
+      name: name,
+      url: "west-bengal-exams.html#" + id,
+      accent: getExamAccent(item)
+    });
+
+    saveMyExams(myExams);
+
+    button.textContent = "✓ Added to My Exam Space";
+    button.classList.add("saved");
+  }
+
+  updateAllExamHighlights();
+}
+
+
+/* ==========================================
    OFFICIAL EXAM RESOURCE DATABASE
-================================= */
+========================================== */
 
 const examResources = {
 
@@ -1045,9 +1228,9 @@ const examResources = {
 };
 
 
-/* =================================
+/* ==========================================
    SELECT RESOURCE FOR EACH EXAM
-================================= */
+========================================== */
 
 function getExamResource(name, group) {
 
@@ -1095,13 +1278,12 @@ function getExamResource(name, group) {
   }
 
   return examResources.other;
-
 }
 
 
-/* =================================
-   EXAM DETAILS: EXPAND / COLLAPSE
-================================= */
+/* ==========================================
+   BUILD EXAM DETAILS
+========================================== */
 
 const exams = document.querySelectorAll(".exam");
 
@@ -1110,8 +1292,10 @@ exams.forEach(item => {
   const btn = item.querySelector(".exam-btn");
   const detail = item.querySelector(".exam-detail");
   const name = item.querySelector(".exam-name").textContent.trim();
-
   const group = item.closest(".group");
+
+  const id = getExamId(name);
+  item.id = id;
 
   const links = getExamResource(name, group);
 
@@ -1123,31 +1307,60 @@ exams.forEach(item => {
       recruitment notification before applying.
     </p>
 
+    <div class="exam-save-row">
+      <button type="button" class="exam-save-btn">
+        ＋ Add to My Exam Space
+      </button>
+    </div>
+
     <div class="detail-links">
 
-      <a href="${links.website}" target="_blank" rel="noopener noreferrer">
+      <a href="${links.website}" target="_blank"
+         rel="noopener noreferrer">
         Official Website
       </a>
 
-      <a href="${links.syllabus}" target="_blank" rel="noopener noreferrer">
+      <a href="${links.syllabus}" target="_blank"
+         rel="noopener noreferrer">
         Official Syllabus
       </a>
 
-      <a href="${links.notification}" target="_blank" rel="noopener noreferrer">
+      <a href="${links.notification}" target="_blank"
+         rel="noopener noreferrer">
         Official Notification
       </a>
 
-      <a href="${links.papers}" target="_blank" rel="noopener noreferrer">
+      <a href="${links.papers}" target="_blank"
+         rel="noopener noreferrer">
         Previous Year Question Papers
       </a>
 
-      <a href="${links.apply}" target="_blank" rel="noopener noreferrer">
+      <a href="${links.apply}" target="_blank"
+         rel="noopener noreferrer">
         Apply Online / Application Portal
       </a>
 
     </div>
-
   `;
+
+  const saveButton = detail.querySelector(".exam-save-btn");
+
+  function updateSaveButton() {
+    const saved = isExamSaved(id);
+
+    saveButton.textContent = saved
+      ? "✓ Added to My Exam Space"
+      : "＋ Add to My Exam Space";
+
+    saveButton.classList.toggle("saved", saved);
+  }
+
+  updateSaveButton();
+
+  saveButton.addEventListener("click", () => {
+    toggleMyExam(item, saveButton);
+    updateSaveButton();
+  });
 
   btn.setAttribute("aria-expanded", "false");
 
@@ -1157,19 +1370,17 @@ exams.forEach(item => {
 
     item.classList.toggle("open", !isOpen);
 
-    btn.setAttribute(
-      "aria-expanded",
-      String(!isOpen)
-    );
+    btn.setAttribute("aria-expanded", String(!isOpen));
 
+    updateSaveButton();
   });
 
 });
 
 
-/* =================================
+/* ==========================================
    EXAM SEARCH
-================================= */
+========================================== */
 
 const search = document.getElementById("search");
 const groups = document.querySelectorAll(".group");
@@ -1178,7 +1389,6 @@ const empty = document.getElementById("empty");
 search.addEventListener("input", () => {
 
   const query = search.value.toLowerCase().trim();
-
   let total = 0;
 
   groups.forEach(group => {
@@ -1187,36 +1397,105 @@ search.addEventListener("input", () => {
 
     group.querySelectorAll(".exam").forEach(item => {
 
-      const match = item.textContent
-        .toLowerCase()
-        .includes(query);
+      const match = item.textContent.toLowerCase().includes(query);
 
       item.style.display = match ? "" : "none";
 
       if (match) count++;
-
     });
 
     group.style.display = count ? "" : "none";
-
     total += count;
 
   });
 
   empty.style.display = total ? "none" : "block";
-
 });
 
 
-/* =================================
+/* ==========================================
+   OPEN EXAM DIRECTLY FROM MY EXAM SPACE
+========================================== */
+
+function openExamFromHash() {
+
+  const id = decodeURIComponent(window.location.hash.slice(1));
+
+  if (!id) return;
+
+  const item = document.getElementById(id);
+
+  if (!item || !item.classList.contains("exam")) return;
+
+  const group = item.closest(".group");
+
+  group.style.display = "";
+  item.style.display = "";
+  item.classList.add("open");
+
+  const btn = item.querySelector(".exam-btn");
+  btn.setAttribute("aria-expanded", "true");
+
+  const saveButton = item.querySelector(".exam-save-btn");
+
+  if (saveButton) {
+    saveButton.textContent = isExamSaved(id)
+      ? "✓ Added to My Exam Space"
+      : "＋ Add to My Exam Space";
+
+    saveButton.classList.toggle("saved", isExamSaved(id));
+  }
+
+  setTimeout(() => {
+    item.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }, 250);
+}
+
+
+/* ==========================================
    CURRENT YEAR
-================================= */
+========================================== */
 
 document.getElementById("currentYear").textContent =
   new Date().getFullYear();
 
-</script>
 
+/* ==========================================
+   INITIALISE & CROSS-PAGE SYNC
+========================================== */
+
+updateAllExamHighlights();
+
+window.addEventListener("storage", event => {
+
+  if (event.key === MY_EXAMS_KEY) {
+    updateAllExamHighlights();
+
+    document.querySelectorAll(".exam").forEach(item => {
+      const saveButton = item.querySelector(".exam-save-btn");
+
+      if (saveButton) {
+        const id = item.id;
+        const saved = isExamSaved(id);
+
+        saveButton.textContent = saved
+          ? "✓ Added to My Exam Space"
+          : "＋ Add to My Exam Space";
+
+        saveButton.classList.toggle("saved", saved);
+      }
+    });
+  }
+});
+
+window.addEventListener("load", openExamFromHash);
+window.addEventListener("hashchange", openExamFromHash);
+
+</script>
 </body>
 </html>
+
 

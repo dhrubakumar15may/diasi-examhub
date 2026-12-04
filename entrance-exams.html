@@ -1256,19 +1256,16 @@ const examResources = {
 
 };
 
-/* PART 2 - EXAM ACCORDION SYSTEM */
+/* PART 2 - FIVE RESOURCE BUTTON SYSTEM */
 
-/* ALL RESOURCE BUTTONS */
+/* FIVE OFFICIAL RESOURCE CATEGORIES */
 
 const resourceLabels = {
   website: "Official Website",
-  syllabus: "Official Syllabus",
+  syllabus: "Official Syllabus / Exam Scheme",
   notification: "Official Notification",
-  eligibility: "Eligibility Criteria",
-  pattern: "Exam Pattern",
-  papers: "Previous Year Question Papers",
-  apply: "Apply Online",
-  results: "Results & Updates"
+  papers: "Previous Papers / Archive",
+  apply: "Apply Online"
 };
 
 /* EXAM ACCORDION */
@@ -1288,13 +1285,17 @@ examCards.forEach(item => {
 
   detail.innerHTML = "";
 
+  /* DESCRIPTION */
+
   const note = document.createElement("p");
   note.className = "detail-note";
+
   note.textContent =
-    "Explore all official resources for " + name +
-    ". If a direct resource link is unavailable, open the official portal to find it.";
+    "Explore official information and resources for " + name + ".";
 
   detail.appendChild(note);
+
+  /* RESOURCE BUTTONS */
 
   const links = document.createElement("div");
   links.className = "detail-links";
@@ -1303,17 +1304,27 @@ examCards.forEach(item => {
 
     Object.entries(resourceLabels).forEach(([key, label]) => {
 
-      const url = resource[key] || resource.website;
-
       const a = document.createElement("a");
 
-      a.href = url;
+      /* USE DIRECT LINK IF AVAILABLE */
+
+      const hasDirectLink = Boolean(resource[key]);
+
+      a.href = hasDirectLink
+        ? resource[key]
+        : resource.website;
+
       a.target = "_blank";
       a.rel = "noopener noreferrer";
 
-      a.textContent = resource[key]
-        ? label
-        : "Find " + label + " on Official Portal";
+      a.textContent = label;
+
+      /* FALLBACK INFORMATION */
+
+      if (!hasDirectLink) {
+        a.title =
+          "Direct link unavailable. Opens the official portal.";
+      }
 
       links.appendChild(a);
 
@@ -1332,6 +1343,8 @@ examCards.forEach(item => {
   }
 
   detail.appendChild(links);
+
+  /* ACCESSIBILITY */
 
   btn.setAttribute("aria-expanded", "false");
 

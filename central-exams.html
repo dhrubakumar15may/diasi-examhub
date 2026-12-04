@@ -292,64 +292,193 @@ footer strong{color:var(--cyan)}
 
 <script>
 
-const examResources = {
+// ======================================
+// DIASI EXAMHUB - EXAM RESOURCE SYSTEM
+// ======================================
 
-  "civil services examination": {
-    aliases: ["upsc cse", "ias", "civil services", "civil services examination"],
-    website: "https://upsc.gov.in/",
-    syllabus: "https://cms.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf",
-    notification: "https://upsc.gov.in/",
-    papers: "https://upsc.gov.in/",
-    apply: "https://upsconline.nic.in/"
-  },
+const examResources = {};
 
-  "ssc cgl": {
-    aliases: ["cgl", "combined graduate level", "ssc combined graduate level"],
-    website: "https://ssc.gov.in/",
-    syllabus: "https://www.sscner.org.in/en/syllabus.php",
-    notification: "https://ssc.gov.in/",
-    papers: "https://ssc.gov.in/",
-    apply: "https://ssc.gov.in/"
-  },
-
-  "ssc chsl": {
-    aliases: ["chsl", "combined higher secondary level", "ssc combined higher secondary level"],
-    website: "https://ssc.gov.in/",
-    syllabus: "https://www.sscner.org.in/en/syllabus.php",
-    notification: "https://ssc.gov.in/",
-    papers: "https://ssc.gov.in/",
-    apply: "https://ssc.gov.in/"
-  }
-
-};
-
-// Normalize exam names
 function normalizeExamName(name) {
-  return name
-    .toLowerCase()
+  return name.toLowerCase()
     .replace(/&/g, "and")
     .replace(/[^a-z0-9]/g, "");
 }
 
-// Find matching exam
-function findExamResource(name) {
-  const searchName = normalizeExamName(name);
-
-  for (const [key, data] of Object.entries(examResources)) {
-
-    const names = [key, ...data.aliases];
-
-    if (names.some(alias =>
-      normalizeExamName(alias) === searchName
-    )) {
-      return data;
-    }
-  }
-
-  return null;
+function addExam(names, website, syllabus, notification, papers, apply) {
+  names.forEach(name => {
+    examResources[normalizeExamName(name)] = {
+      website, syllabus, notification, papers, apply
+    };
+  });
 }
 
-// Connect all exam buttons
+// 01. UPSC
+const upsc = {
+  website: "https://upsc.gov.in/",
+  syllabus: "https://upsc.gov.in/examinations/exam-syllabus",
+  notification: "https://upsc.gov.in/examinations/active-examinations",
+  papers: "https://upsc.gov.in/exam-documents/question-papers/",
+  apply: "https://upsconline.nic.in/"
+};
+
+addExam(["Civil Services Examination (CSE)", "Civil Services Examination", "UPSC CSE", "IAS"], ...Object.values(upsc));
+addExam(["Indian Forest Service (IFoS)", "Indian Forest Service"], ...Object.values(upsc));
+addExam(["Engineering Services Examination (ESE)", "Engineering Services Examination"], ...Object.values(upsc));
+addExam(["Combined Medical Services (CMS)", "Combined Medical Services"], ...Object.values(upsc));
+addExam(["Central Armed Police Forces (CAPF)", "Central Armed Police Forces"], ...Object.values(upsc));
+addExam(["Combined Defence Services (CDS)", "Combined Defence Services"], ...Object.values(upsc));
+addExam(["National Defence Academy (NDA) & Naval Academy", "National Defence Academy", "NDA"], ...Object.values(upsc));
+
+// 02. SSC
+const ssc = {
+  website: "https://ssc.gov.in/",
+  syllabus: "https://ssc.gov.in/for-candidates/scheme-of-examination",
+  notification: "https://ssc.gov.in/",
+  papers: "https://ssc.gov.in/",
+  apply: "https://ssc.gov.in/"
+};
+
+addExam(["Combined Graduate Level (CGL)", "SSC CGL", "Combined Graduate Level"], ...Object.values(ssc));
+addExam(["Combined Higher Secondary Level (CHSL)", "SSC CHSL", "Combined Higher Secondary Level"], ...Object.values(ssc));
+addExam(["Junior Engineer (JE)", "SSC JE"], ...Object.values(ssc));
+addExam(["Sub-Inspector (CPO)", "SSC CPO", "CPO"], ...Object.values(ssc));
+addExam(["Multi Tasking Staff (MTS)", "SSC MTS", "MTS"], ...Object.values(ssc));
+addExam(["General Duty (GD) Constable", "SSC GD", "GD Constable"], ...Object.values(ssc));
+addExam(["Stenographer Grade C & D", "SSC Stenographer", "Stenographer"], ...Object.values(ssc));
+addExam(["Selection Post Examination", "SSC Selection Post", "Selection Post"], ...Object.values(ssc));
+
+// 03. BANKING
+const ibps = {
+  website: "https://www.ibps.in/",
+  syllabus: "https://www.ibps.in/",
+  notification: "https://www.ibps.in/",
+  papers: "https://www.ibps.in/",
+  apply: "https://www.ibps.in/"
+};
+
+const sbi = {
+  website: "https://sbi.bank.in/web/careers",
+  syllabus: "https://sbi.bank.in/web/careers/current-Openings",
+  notification: "https://sbi.bank.in/web/careers/current-Openings",
+  papers: "https://sbi.bank.in/web/careers",
+  apply: "https://sbi.bank.in/web/careers/current-Openings"
+};
+
+const rbi = {
+  website: "https://www.rbi.org.in/",
+  syllabus: "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  notification: "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  papers: "https://www.rbi.org.in/",
+  apply: "https://opportunities.rbi.org.in/"
+};
+
+addExam(["SBI Probationary Officer (PO)", "SBI PO"], ...Object.values(sbi));
+addExam(["IBPS Probationary Officer (PO)", "IBPS PO", "IBPS PO MT"], ...Object.values(ibps));
+addExam(["SBI Junior Associate (Clerk)", "SBI Clerk", "SBI Junior Associate"], ...Object.values(sbi));
+addExam(["IBPS Customer Service Associate", "IBPS Clerk", "IBPS CSA"], ...Object.values(ibps));
+addExam(["IBPS Regional Rural Banks (RRB)", "IBPS RRB", "Regional Rural Banks"], ...Object.values(ibps));
+addExam(["RBI Grade B", "Reserve Bank Grade B"], ...Object.values(rbi));
+addExam(["RBI Assistant"], ...Object.values(rbi));
+
+// 04. RAILWAY
+const railway = {
+  website: "https://www.rrbcdg.gov.in/",
+  syllabus: "https://www.rrbcdg.gov.in/",
+  notification: "https://www.rrbcdg.gov.in/",
+  papers: "https://www.rrbcdg.gov.in/",
+  apply: "https://www.rrbapply.gov.in/"
+};
+
+addExam(["RRB NTPC – Graduate Level", "RRB NTPC Graduate Level"], ...Object.values(railway));
+addExam(["RRB NTPC – Undergraduate Level", "RRB NTPC Undergraduate Level"], ...Object.values(railway));
+addExam(["RRB Junior Engineer (JE)", "RRB JE"], ...Object.values(railway));
+addExam(["RRB Assistant Loco Pilot (ALP)", "RRB ALP"], ...Object.values(railway));
+addExam(["RRB Technician"], ...Object.values(railway));
+addExam(["RRB Group D"], ...Object.values(railway));
+addExam(["RRB Paramedical Categories", "RRB Paramedical"], ...Object.values(railway));
+addExam(["RRB Ministerial & Isolated Categories", "RRB Ministerial", "RRB Isolated Categories"], ...Object.values(railway));
+
+// 05. DEFENCE
+const army = {
+  website: "https://joinindianarmy.nic.in/",
+  syllabus: "https://joinindianarmy.nic.in/",
+  notification: "https://joinindianarmy.nic.in/",
+  papers: "https://joinindianarmy.nic.in/",
+  apply: "https://joinindianarmy.nic.in/"
+};
+
+const navy = {
+  website: "https://www.joinindiannavy.gov.in/",
+  syllabus: "https://www.joinindiannavy.gov.in/",
+  notification: "https://www.joinindiannavy.gov.in/",
+  papers: "https://www.joinindiannavy.gov.in/",
+  apply: "https://www.joinindiannavy.gov.in/"
+};
+
+const airforce = {
+  website: "https://agnipathvayu.cdac.in/",
+  syllabus: "https://agnipathvayu.cdac.in/",
+  notification: "https://agnipathvayu.cdac.in/",
+  papers: "https://agnipathvayu.cdac.in/",
+  apply: "https://agnipathvayu.cdac.in/"
+};
+
+const coastguard = {
+  website: "https://joinindiancoastguard.cdac.in/",
+  syllabus: "https://joinindiancoastguard.cdac.in/",
+  notification: "https://joinindiancoastguard.cdac.in/",
+  papers: "https://joinindiancoastguard.cdac.in/",
+  apply: "https://joinindiancoastguard.cdac.in/"
+};
+
+addExam(["Agniveer – Indian Army", "Agniveer Indian Army"], ...Object.values(army));
+addExam(["Agniveer – Indian Navy", "Agniveer Indian Navy"], ...Object.values(navy));
+addExam(["Agniveervayu – Indian Air Force", "Agniveervayu", "Indian Air Force Agniveer"], ...Object.values(airforce));
+addExam(["Indian Coast Guard Recruitment", "Indian Coast Guard"], ...Object.values(coastguard));
+
+// 06. OTHER CENTRAL EXAMS
+const gds = {
+  website: "https://indiapostgdsonline.gov.in/",
+  syllabus: "https://indiapostgdsonline.gov.in/",
+  notification: "https://indiapostgdsonline.gov.in/",
+  papers: "https://www.indiapost.gov.in/",
+  apply: "https://indiapostgdsonline.gov.in/"
+};
+
+const fci = {
+  website: "https://fci.gov.in/",
+  syllabus: "https://fci.gov.in/",
+  notification: "https://fci.gov.in/",
+  papers: "https://fci.gov.in/",
+  apply: "https://fci.gov.in/"
+};
+
+const epfo = {
+  website: "https://www.epfindia.gov.in/",
+  syllabus: "https://www.epfindia.gov.in/site_en/Recruitments.php",
+  notification: "https://www.epfindia.gov.in/site_en/Recruitments.php",
+  papers: "https://www.epfindia.gov.in/",
+  apply: "https://www.epfindia.gov.in/site_en/Recruitments.php"
+};
+
+const esic = {
+  website: "https://www.esic.gov.in/",
+  syllabus: "https://www.esic.gov.in/recruitments",
+  notification: "https://www.esic.gov.in/recruitments",
+  papers: "https://www.esic.gov.in/",
+  apply: "https://www.esic.gov.in/recruitments"
+};
+
+addExam(["India Post GDS Recruitment", "India Post GDS", "GDS"], ...Object.values(gds));
+addExam(["FCI Recruitment", "Food Corporation of India"], ...Object.values(fci));
+addExam(["EPFO Recruitment", "EPFO"], ...Object.values(epfo));
+addExam(["ESIC Recruitment", "ESIC"], ...Object.values(esic));
+
+
+// ======================================
+// EXAM BUTTON CLICK SYSTEM
+// ======================================
+
 document.querySelectorAll(".exam").forEach(item => {
 
   const btn = item.querySelector(".exam-btn");
@@ -358,17 +487,26 @@ document.querySelectorAll(".exam").forEach(item => {
 
   if (!btn || !detail || !nameElement) return;
 
-  const examName = nameElement.textContent.trim();
-
   btn.addEventListener("click", () => {
 
-    const links = findExamResource(examName);
+    const wasOpen = item.classList.contains("open");
+
+    // Close other exams
+    document.querySelectorAll(".exam.open").forEach(openItem => {
+      openItem.classList.remove("open");
+    });
+
+    if (wasOpen) return;
+
+    const examName = nameElement.textContent.trim();
+    const links = examResources[normalizeExamName(examName)];
+
+    item.classList.add("open");
 
     if (!links) {
       detail.innerHTML = `
         <p class="detail-note">
-          Official resources for ${examName}
-          are being verified and updated.
+          Official resources for ${examName} are being verified.
         </p>
       `;
       return;
@@ -379,34 +517,82 @@ document.querySelectorAll(".exam").forEach(item => {
         Official Resources — ${examName}
       </p>
 
-      <div class="exam-resource-links">
-
+      <div class="detail-links">
         <a href="${links.website}" target="_blank" rel="noopener">
-          🌐 Official Website →
+          Official Website
         </a>
 
         <a href="${links.syllabus}" target="_blank" rel="noopener">
-          📘 Official Syllabus →
+          Official Syllabus / Exam Scheme
         </a>
 
         <a href="${links.notification}" target="_blank" rel="noopener">
-          📢 Official Notification →
+          Official Notification
         </a>
 
         <a href="${links.papers}" target="_blank" rel="noopener">
-          📄 Previous Year Papers →
+          Previous Papers / Archive
         </a>
 
         <a href="${links.apply}" target="_blank" rel="noopener">
-          📝 Apply Online →
+          Apply Online
         </a>
-
       </div>
     `;
 
   });
 
 });
+
+
+// ======================================
+// SEARCH SYSTEM
+// ======================================
+
+const searchInput = document.getElementById("search");
+const emptyMessage = document.getElementById("empty");
+
+if (searchInput) {
+
+  searchInput.addEventListener("input", () => {
+
+    const query = normalizeExamName(searchInput.value);
+    let visibleCount = 0;
+
+    document.querySelectorAll(".group").forEach(group => {
+
+      let groupHasResult = false;
+
+      group.querySelectorAll(".exam").forEach(item => {
+
+        const name = item.querySelector(".exam-name")?.textContent || "";
+        const type = item.querySelector(".exam-type")?.textContent || "";
+
+        const match = normalizeExamName(name + " " + type).includes(query);
+
+        item.style.display = match ? "" : "none";
+
+        if (match) {
+          groupHasResult = true;
+          visibleCount++;
+        } else {
+          item.classList.remove("open");
+        }
+
+      });
+
+      group.style.display = groupHasResult ? "" : "none";
+
+    });
+
+    if (emptyMessage) {
+      emptyMessage.style.display = visibleCount ? "none" : "block";
+    }
+
+  });
+
+}
+
 
 </script>
 </body>

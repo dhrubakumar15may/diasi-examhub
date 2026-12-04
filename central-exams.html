@@ -144,7 +144,73 @@ footer strong{color:var(--cyan)}
 }
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+} 
+
+/* ======================================
+   MY EXAM SPACE - SAVED EXAM HIGHLIGHT
+====================================== */
+
+.exam-btn {
+  position: relative;
 }
+
+.exam-save-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  color: #18e6ff;
+  background: rgba(24, 230, 255, 0.09);
+  border: 1px solid rgba(24, 230, 255, 0.35);
+}
+
+.exam-save-indicator.is-saved {
+  color: #39ff88;
+  background: rgba(57, 255, 136, 0.09);
+  border-color: rgba(57, 255, 136, 0.4);
+  box-shadow: 0 0 10px rgba(57, 255, 136, 0.12);
+}
+
+.exam-is-saved .exam-btn {
+  border-left: 3px solid #39ff88;
+}
+
+.exam-save-row {
+  margin: 16px 0;
+}
+
+.exam-save-btn {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #18e6ff;
+  border-radius: 10px;
+  background: rgba(24, 230, 255, 0.08);
+  color: #18e6ff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.exam-save-btn.saved {
+  border-color: #39ff88;
+  color: #39ff88;
+  background: rgba(57, 255, 136, 0.08);
+}
+
+@media (max-width: 480px) {
+  .exam-save-indicator {
+    font-size: 9px;
+    padding: 3px 6px;
+    margin-left: 5px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -289,6 +355,7 @@ footer strong{color:var(--cyan)}
  FIND YOUR EXAM. BUILD YOUR FUTURE.<br><br>
  Always verify eligibility and recruitment details through official notifications.
 </footer>
+
 
 <script>
 
@@ -476,7 +543,7 @@ addExam(["ESIC Recruitment", "ESIC"], ...Object.values(esic));
 
 
 // ======================================
-// MY EXAM SPACE - LOCAL STORAGE
+// MY EXAM SPACE - STORAGE SYSTEM
 // ======================================
 
 const MY_EXAMS_KEY = "diasiMyExamSpace";
@@ -498,46 +565,90 @@ function getExamId(name) {
   return normalizeExamName(name);
 }
 
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#039;"
-  })[char]);
-}
-
 function getExamAccent(item) {
   const group = item.closest(".group");
 
   return (
-    getComputedStyle(item).getPropertyValue("--accent").trim() ||
-    (group && getComputedStyle(group).getPropertyValue("--accent").trim()) ||
-    "#18e6ff"
+    getComputedStyle(group || item)
+      .getPropertyValue("--accent")
+      .trim() || "#18e6ff"
   );
 }
 
 function isExamSaved(name) {
-  const id = getExamId(name);
-  return getMyExams().some(exam => exam.id === id);
+  return getMyExams().some(
+    exam => exam.id === getExamId(name)
+  );
 }
 
-function toggleMyExam(name, url, accent, button) {
+
+// ======================================
+// SAVED EXAM HIGHLIGHT SYSTEM
+// ======================================
+
+function updateExamHighlight(item) {
+
+  const nameElement = item.querySelector(".exam-name");
+  if (!nameElement) return;
+
+  const name = nameElement.textContent.trim();
+  const saved = isExamSaved(name);
+
+  let indicator = item.querySelector(".exam-save-indicator");
+
+  if (!indicator) {
+    indicator = document.createElement("span");
+    indicator.className = "exam-save-indicator";
+
+    const title = item.querySelector(".exam-btn");
+    if (title) {
+      title.appendChild(indicator);
+    }
+  }
+
+  if (saved) {
+    item.classList.add("exam-is-saved");
+    indicator.textContent = "✓ Added";
+    indicator.classList.add("is-saved");
+  } else {
+    item.classList.remove("exam-is-saved");
+    indicator.textContent = "＋ Add";
+    indicator.classList.remove("is-saved");
+  }
+}
+
+function updateAllExamHighlights() {
+  document.querySelectorAll(".exam").forEach(updateExamHighlight);
+}
+
+
+// ======================================
+// ADD / REMOVE SYSTEM
+// ======================================
+
+function toggleMyExam(name, url, accent, button, item) {
+
   const exams = getMyExams();
   const id = getExamId(name);
-  const existingIndex = exams.findIndex(exam => exam.id === id);
+
+  const existingIndex = exams.findIndex(
+    exam => exam.id === id
+  );
 
   if (existingIndex >= 0) {
+
     exams.splice(existingIndex, 1);
+
     button.textContent = "＋ Add to My Exam Space";
     button.classList.remove("saved");
+
   } else {
+
     exams.push({
-      id,
-      name,
-      url,
-      accent
+      id: id,
+      name: name,
+      url: url,
+      accent: accent
     });
 
     button.textContent = "✓ Added to My Exam Space";
@@ -545,6 +656,8 @@ function toggleMyExam(name, url, accent, button) {
   }
 
   saveMyExams(exams);
+
+  updateAllExamHighlights();
 }
 
 
@@ -562,7 +675,6 @@ document.querySelectorAll(".exam").forEach(item => {
 
   const examName = nameElement.textContent.trim();
 
-  // Give every exam a direct link
   if (!item.id) {
     item.id = "exam-" + getExamId(examName);
   }
@@ -602,12 +714,14 @@ document.querySelectorAll(".exam").forEach(item => {
     let resourceHTML = "";
 
     if (links) {
+
       resourceHTML = `
         <p class="detail-note">
-          Official Resources — ${escapeHTML(examName)}
+          Official Resources — ${examName}
         </p>
 
         <div class="detail-links">
+
           <a href="${links.website}" target="_blank" rel="noopener">
             Official Website
           </a>
@@ -627,12 +741,15 @@ document.querySelectorAll(".exam").forEach(item => {
           <a href="${links.apply}" target="_blank" rel="noopener">
             Apply Online
           </a>
+
         </div>
       `;
+
     } else {
+
       resourceHTML = `
         <p class="detail-note">
-          Official resources for ${escapeHTML(examName)} are being verified.
+          Official resources for ${examName} are being verified.
         </p>
       `;
     }
@@ -642,6 +759,7 @@ document.querySelectorAll(".exam").forEach(item => {
     const saveBtn = detail.querySelector("[data-exam-save]");
 
     saveBtn.addEventListener("click", event => {
+
       event.preventDefault();
       event.stopPropagation();
 
@@ -649,8 +767,10 @@ document.querySelectorAll(".exam").forEach(item => {
         examName,
         examURL,
         getExamAccent(item),
-        saveBtn
+        saveBtn,
+        item
       );
+
     });
 
   });
@@ -659,10 +779,12 @@ document.querySelectorAll(".exam").forEach(item => {
 
 
 // ======================================
-// OPEN EXAM DIRECTLY FROM MY EXAM SPACE
+// OPEN DIRECT EXAM FROM MY EXAM SPACE
 // ======================================
 
 window.addEventListener("load", () => {
+
+  updateAllExamHighlights();
 
   if (!window.location.hash) return;
 
@@ -673,6 +795,7 @@ window.addEventListener("load", () => {
   const button = target.querySelector(".exam-btn");
 
   if (button) {
+
     button.click();
 
     setTimeout(() => {
@@ -681,6 +804,7 @@ window.addEventListener("load", () => {
         block: "center"
       });
     }, 250);
+
   }
 
 });
@@ -715,10 +839,13 @@ if (searchInput) {
 
         if (match) {
           groupHasResult = true;
-          visibleCount++;
         } else {
           item.classList.remove("open");
         }
+
+        updateExamHighlight(item);
+
+        if (match) visibleCount++;
 
       });
 
@@ -734,6 +861,20 @@ if (searchInput) {
 
 }
 
+
+// ======================================
+// CROSS-TAB STORAGE SYNC
+// ======================================
+
+window.addEventListener("storage", event => {
+
+  if (event.key === MY_EXAMS_KEY) {
+    updateAllExamHighlights();
+  }
+
+});
+
 </script>
+
 </body>
 </html>

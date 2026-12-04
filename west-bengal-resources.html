@@ -1,0 +1,1416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070709">
+
+<title>West Bengal Government Resources | DIASI EXAMHUB</title>
+
+<meta name="description" content="Explore West Bengal government exam preparation resources, WBPSC, WBP, WBSSC, TET, previous year question papers, answer keys, study materials and mock tests.">
+
+<style>
+:root{
+ --bg:#070709;
+ --surface:#10121b;
+ --surface2:#171a26;
+ --text:#f7f8fc;
+ --muted:#b4bacb;
+ --cyan:#18e6ff;
+ --pink:#ff4fa3;
+ --green:#39ff88;
+ --gold:#ffe838;
+ --orange:#ff9b45;
+ --violet:#c84bff;
+ --blue:#528bff;
+ --red:#ff5757;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+ margin:0;
+ background:var(--bg);
+ color:var(--text);
+ font-family:Arial,Helvetica,sans-serif;
+ line-height:1.6;
+}
+
+a{color:inherit;text-decoration:none}
+
+header{
+ position:sticky;
+ top:0;
+ z-index:10;
+ background:#090a0ff2;
+ backdrop-filter:blur(14px);
+ border-bottom:1px solid #252938;
+ padding:14px 5%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+}
+
+.brand{
+ font-weight:900;
+ letter-spacing:1px;
+ font-size:19px;
+}
+
+.brand span{color:var(--cyan)}
+
+.brand small{
+ display:block;
+ color:var(--muted);
+ font-size:9px;
+ letter-spacing:2px;
+}
+
+.back{
+ border:1px solid #34394a;
+ border-radius:30px;
+ padding:8px 15px;
+ color:var(--cyan);
+ font-size:13px;
+ transition:.2s;
+}
+
+.back:hover{
+ background:#18e6ff12;
+ border-color:var(--cyan);
+}
+
+.hero{
+ text-align:center;
+ padding:65px 18px 42px;
+ background:radial-gradient(ellipse at 50% 0%,#301a3b 0%,transparent 65%);
+}
+
+.eyebrow{
+ color:var(--pink);
+ font-size:11px;
+ letter-spacing:3px;
+ font-weight:bold;
+}
+
+h1{
+ font-size:clamp(30px,6vw,52px);
+ line-height:1.15;
+ margin:14px 0;
+ font-weight:900;
+ letter-spacing:-1px;
+}
+
+h1 span{
+ background:linear-gradient(90deg,var(--pink),var(--cyan));
+ background-clip:text;
+ -webkit-background-clip:text;
+ color:transparent;
+}
+
+.hero p{
+ max-width:650px;
+ margin:12px auto;
+ color:var(--muted);
+}
+
+.search-wrap{
+ max-width:580px;
+ margin:25px auto 0;
+}
+
+input{
+ width:100%;
+ padding:16px 19px;
+ border-radius:14px;
+ border:1px solid #34394a;
+ background:#111522;
+ color:white;
+ font-size:15px;
+ outline:none;
+}
+
+input:focus{
+ border-color:var(--cyan);
+ box-shadow:0 0 15px #18e6ff22;
+}
+
+.quick{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:9px;
+ padding:0 15px 30px;
+}
+
+.quick a{
+ border:1px solid #34394a;
+ border-radius:30px;
+ padding:7px 13px;
+ color:var(--muted);
+ font-size:12px;
+ transition:.2s;
+}
+
+.quick a:hover{
+ border-color:var(--cyan);
+ color:var(--cyan);
+}
+
+main{
+ max-width:1100px;
+ margin:auto;
+ padding:0 17px 65px;
+}
+
+.group{
+ margin:28px 0 42px;
+ scroll-margin-top:90px;
+}
+
+.group-title{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ border-bottom:1px solid #292d3a;
+ padding-bottom:12px;
+ margin-bottom:17px;
+}
+
+.group-title h2{
+ font-size:23px;
+ margin:0;
+}
+
+.group-title .line{
+ height:3px;
+ flex:1;
+ border-radius:5px;
+}
+
+.exam-list{
+ display:grid;
+ gap:12px;
+}
+
+.exam{
+ background:var(--surface);
+ border:1px solid #282d3b;
+ border-radius:15px;
+ overflow:hidden;
+ transition:.2s;
+}
+
+.exam:hover{
+ transform:translateY(-2px);
+ border-color:#586176;
+}
+
+.exam summary{
+ list-style:none;
+ cursor:pointer;
+ padding:17px 18px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+}
+
+.exam summary::-webkit-details-marker{display:none}
+
+.exam-name{
+ font-weight:700;
+ font-size:15px;
+}
+
+.exam-meta{
+ display:flex;
+ gap:8px;
+ align-items:center;
+ flex-wrap:wrap;
+}
+
+.tag{
+ font-size:10px;
+ border:1px solid #454b5c;
+ color:var(--muted);
+ border-radius:20px;
+ padding:3px 9px;
+}
+
+.arrow{
+ color:var(--cyan);
+ font-size:20px;
+ transition:.2s;
+}
+
+details[open] .arrow{
+ transform:rotate(180deg);
+}
+
+.resources{
+ padding:4px 17px 18px;
+ border-top:1px solid #292d3a;
+}
+
+.resources h3{
+ font-size:13px;
+ color:var(--cyan);
+ margin:15px 0 10px;
+}
+
+.resource-grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:9px;
+}
+
+.resource{
+ background:var(--surface2);
+ border:1px solid #303647;
+ border-radius:10px;
+ padding:11px 12px;
+}
+
+.resource strong{
+ display:block;
+ font-size:13px;
+}
+
+.resource small{
+ display:block;
+ color:var(--muted);
+ font-size:11px;
+ margin-top:3px;
+}
+
+.status{color:var(--gold)!important}
+
+.note{
+ margin-top:13px;
+ padding:11px 13px;
+ border-left:3px solid var(--cyan);
+ background:#18e6ff0b;
+ color:var(--muted);
+ font-size:12px;
+}
+
+.empty{
+ display:none;
+ text-align:center;
+ padding:25px;
+ color:var(--muted);
+ background:var(--surface);
+ border-radius:12px;
+}
+
+footer{
+ border-top:1px solid #252938;
+ text-align:center;
+ padding:28px 15px;
+ color:var(--muted);
+ font-size:12px;
+}
+
+footer strong{color:var(--cyan)}
+
+@media(max-width:560px){
+ header{padding:12px 15px}
+ .brand{font-size:16px}
+ .hero{padding-top:48px}
+ .resource-grid{grid-template-columns:1fr}
+ .group-title h2{font-size:19px}
+ .exam summary{padding:15px 13px}
+}
+
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  scroll-behavior:auto!important;
+  transition:none!important;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <a class="brand" href="index.html">
+  DIASI <span>EXAMHUB</span>
+  <small>A DIVISION OF DIASI</small>
+ </a>
+
+ <a class="back" href="index.html">← Home</a>
+</header>
+
+<section class="hero">
+ <div class="eyebrow">WEST BENGAL GOVERNMENT EXAMINATIONS</div>
+
+ <h1>Exam <span>Resource Library</span></h1>
+
+ <p>
+  Explore preparation resources for West Bengal government examinations
+  in one organised place.
+ </p>
+
+ <div class="search-wrap">
+  <input
+   id="search"
+   type="search"
+   placeholder="Search exam or resource..."
+   aria-label="Search exams and resources">
+ </div>
+</section>
+
+<nav class="quick" aria-label="Exam groups">
+ <a href="#wbpsc">WBPSC</a>
+ <a href="#police">Police</a>
+ <a href="#school">School Education</a>
+ <a href="#college">College & University</a>
+ <a href="#health">Health</a>
+ <a href="#other">Other WB Exams</a>
+</nav>
+
+<main>
+
+<!-- WBPSC EXAMINATIONS -->
+
+<div class="group" id="wbpsc" data-group="wbpsc">
+
+ <div class="group-title">
+  <h2 style="color:var(--pink)">WBPSC Examinations</h2>
+  <div class="line" style="background:var(--pink)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Civil Service (WBCS)</span>
+    <span class="exam-meta">
+     <span class="tag">Graduate</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBCS">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Miscellaneous Services Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Graduate</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBPSC Miscellaneous">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Clerkship Examination</span>
+    <span class="exam-meta">
+     <span class="tag">10th Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBPSC Clerkship">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Food Sub-Inspector (Food SI)</span>
+    <span class="exam-meta">
+     <span class="tag">10th Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Food SI">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Assistant Engineer (AE)</span>
+    <span class="exam-meta">
+     <span class="tag">Engineering</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBPSC Assistant Engineer">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Junior Engineer (JE)</span>
+    <span class="exam-meta">
+     <span class="tag">Diploma / Technical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBPSC Junior Engineer">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Audit and Accounts Service</span>
+    <span class="exam-meta">
+     <span class="tag">Graduate</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Audit Accounts">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Assistant Director and Other WBPSC Posts</span>
+    <span class="exam-meta">
+     <span class="tag">Various Levels</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBPSC Other Posts">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- WEST BENGAL POLICE -->
+
+<div class="group" id="police" data-group="police">
+
+ <div class="group-title">
+  <h2 style="color:var(--green)">West Bengal Police Examinations</h2>
+  <div class="line" style="background:var(--green)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Police Constable</span>
+    <span class="exam-meta">
+     <span class="tag">10th Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Police Constable">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Police Sub-Inspector (SI)</span>
+    <span class="exam-meta">
+     <span class="tag">Graduate</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Police SI">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Kolkata Police Constable</span>
+    <span class="exam-meta">
+     <span class="tag">10th Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Kolkata Police Constable">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Kolkata Police Sub-Inspector (SI)</span>
+    <span class="exam-meta">
+     <span class="tag">Graduate</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Kolkata Police SI">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Police Wireless Operator</span>
+    <span class="exam-meta">
+     <span class="tag">Technical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Police Wireless Operator">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Police Wireless Supervisor</span>
+    <span class="exam-meta">
+     <span class="tag">Technical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Police Wireless Supervisor">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Jail Warder</span>
+    <span class="exam-meta">
+     <span class="tag">10th Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Jail Warder">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- SCHOOL EDUCATION & TEACHING EXAMINATIONS -->
+
+<div class="group" id="school" data-group="school">
+
+ <div class="group-title">
+  <h2 style="color:var(--gold)">School Education & Teaching</h2>
+  <div class="line" style="background:var(--gold)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WB Primary Teacher Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Teaching</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Primary Teacher Recruitment">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Primary TET</span>
+    <span class="exam-meta">
+     <span class="tag">TET</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Primary TET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBSSC SLST (Classes IX–X)</span>
+    <span class="exam-meta">
+     <span class="tag">Teaching</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSSC SLST IX X">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBSSC SLST (Classes XI–XII)</span>
+    <span class="exam-meta">
+     <span class="tag">Teaching</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSSC SLST XI XII">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBSSC Group C (Clerk)</span>
+    <span class="exam-meta">
+     <span class="tag">Group C</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSSC Group C Clerk">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBSSC Group D</span>
+    <span class="exam-meta">
+     <span class="tag">Group D</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSSC Group D">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">School Service Commission – Other Posts</span>
+    <span class="exam-meta">
+     <span class="tag">Various Posts</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSSC Other Posts">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- COLLEGE & UNIVERSITY RECRUITMENT -->
+
+<div class="group" id="college" data-group="college">
+
+ <div class="group-title">
+  <h2 style="color:var(--orange)">College & University Recruitment</h2>
+  <div class="line" style="background:var(--orange)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal College Service Commission (WBCSC)</span>
+    <span class="exam-meta">
+     <span class="tag">Higher Education</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBCSC">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal SET (WBSET)</span>
+    <span class="exam-meta">
+     <span class="tag">Assistant Professor</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">College Assistant Professor Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Teaching</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="College Assistant Professor">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Government College Non-Teaching Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Non-Teaching</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Government College Non Teaching">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">State University Non-Teaching Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Non-Teaching</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="University Non Teaching">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- HEALTH & MEDICAL RECRUITMENT -->
+
+<div class="group" id="health" data-group="health">
+
+ <div class="group-title">
+  <h2 style="color:var(--red)">Health & Medical Examinations</h2>
+  <div class="line" style="background:var(--red)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBHRB Staff Nurse Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Nursing</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBHRB Staff Nurse">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBHRB Medical Officer Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Medical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBHRB Medical Officer">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBHRB General Duty Medical Officer (GDMO)</span>
+    <span class="exam-meta">
+     <span class="tag">Medical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBHRB GDMO">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WB Health Pharmacist Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Pharmacy</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Health Pharmacist">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Health Department – Other Posts</span>
+    <span class="exam-meta">
+     <span class="tag">Various Posts</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Health Other Posts">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- TECHNICAL & ENGINEERING RECRUITMENT -->
+
+<div class="group" id="technical" data-group="technical">
+
+ <div class="group-title">
+  <h2 style="color:var(--blue)">Technical & Engineering Jobs</h2>
+  <div class="line" style="background:var(--blue)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBSEDCL Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Power Sector</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSEDCL">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBSETCL Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Technical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBSETCL">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBPDCL Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Power Sector</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBPDCL">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WB Municipal Engineering Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Engineering</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Municipal Engineering">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">State Government Technical Posts</span>
+    <span class="exam-meta">
+     <span class="tag">Technical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Technical Posts">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- MUNICIPAL & PANCHAYAT RECRUITMENT -->
+
+<div class="group" id="municipal" data-group="municipal">
+
+ <div class="group-title">
+  <h2 style="color:var(--cyan)">Municipal & Panchayat Recruitment</h2>
+  <div class="line" style="background:var(--cyan)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Municipal Service Commission (MSC)</span>
+    <span class="exam-meta">
+     <span class="tag">Various Posts</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Municipal Service Commission">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Kolkata Municipal Corporation (KMC) Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Municipal</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="KMC Recruitment">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Panchayat Executive Assistant</span>
+    <span class="exam-meta">
+     <span class="tag">Panchayat</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Panchayat Executive Assistant">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Panchayat Secretary</span>
+    <span class="exam-meta">
+     <span class="tag">Panchayat</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Panchayat Secretary">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Gram Panchayat Karmee</span>
+    <span class="exam-meta">
+     <span class="tag">Group D</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Gram Panchayat Karmee">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Panchayat Samiti & Zilla Parishad Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Various Posts</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Panchayat Samiti Zilla Parishad">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- JUDICIAL & COURT RECRUITMENT -->
+
+<div class="group" id="judicial" data-group="judicial">
+
+ <div class="group-title">
+  <h2 style="color:var(--violet)">Judicial & Court Recruitment</h2>
+  <div class="line" style="background:var(--violet)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Judicial Service Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Law Graduate</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Judicial Service">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Calcutta High Court Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Various Posts</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Calcutta High Court">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">District Court Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Court Jobs</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="District Court Recruitment">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Court LDC & Clerk Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Clerical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Court LDC Clerk">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Court Process Server & Group D Posts</span>
+    <span class="exam-meta">
+     <span class="tag">Group D</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Court Process Server Group D">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- OTHER WEST BENGAL GOVERNMENT EXAMINATIONS -->
+
+<div class="group" id="other" data-group="other">
+
+ <div class="group-title">
+  <h2 style="color:var(--orange)">Other West Bengal Government Jobs</h2>
+  <div class="line" style="background:var(--orange)"></div>
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WB Cooperative Bank Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Banking</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Cooperative Bank">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Excise Department Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Various Posts</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Excise Department">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Correctional Services Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Government Job</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Correctional Services">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Transport Department Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Transport</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Transport Department">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Agriculture Department Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Agriculture</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Agriculture Department">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Forest Department Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Forest</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Forest Department">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Fire Services Recruitment</span>
+    <span class="exam-meta">
+     <span class="tag">Fire Services</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Fire Services">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">West Bengal Departmental & Other Government Posts</span>
+    <span class="exam-meta">
+     <span class="tag">Various Levels</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WB Departmental Other Posts">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- EMPTY SEARCH MESSAGE -->
+
+<div class="empty" id="empty">
+ No matching exam or resource found.
+</div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+ <strong>DIASI EXAMHUB</strong><br>
+ A DIVISION OF DIASI<br><br>
+
+ West Bengal Government Exam Resource Library<br>
+ Find Your Exam. Build Your Future.<br><br>
+
+ <span>
+  Resource availability and official links will be added after verification.
+ </span>
+</footer>
+
+
+<!-- RESOURCE GENERATION & SEARCH SYSTEM -->
+
+<script>
+
+const resourceTypes=[
+
+ [
+  "Previous Year Question Papers (PYQ)",
+  "Past examination papers and practice material."
+ ],
+
+ [
+  "Answer Keys",
+  "Official or verified answer-key resources."
+ ],
+
+ [
+  "Study Materials",
+  "Subject-wise learning materials."
+ ],
+
+ [
+  "Notes",
+  "Topic-wise revision notes."
+ ],
+
+ [
+  "Practice Sets",
+  "Additional question practice."
+ ],
+
+ [
+  "Mock Tests",
+  "Exam-style practice tests."
+ ],
+
+ [
+  "Preparation Guides",
+  "Preparation strategy and guidance."
+ ]
+
+];
+
+
+// CREATE RESOURCE CARDS
+
+document.querySelectorAll(".resources").forEach(panel=>{
+
+ resourceTypes.forEach(([name,description])=>{
+
+  const item=document.createElement("div");
+
+  item.className="resource";
+
+  item.innerHTML=
+   "<strong></strong>"+
+   "<small></small>"+
+   "<small class='status'>Resources coming soon</small>";
+
+  item.querySelector("strong").textContent=name;
+
+  item.querySelectorAll("small")[0].textContent=description;
+
+  panel.appendChild(item);
+
+ });
+
+ panel.insertAdjacentHTML(
+  "beforeend",
+  '<div class="note">Verified resource links will be added here. Always check the relevant official examination website for authentic documents and updates.</div>'
+ );
+
+});
+
+
+// SEARCH SYSTEM
+
+const search=document.getElementById("search");
+
+const exams=[
+ ...document.querySelectorAll(".exam")
+];
+
+const groups=[
+ ...document.querySelectorAll(".group")
+];
+
+const empty=document.getElementById("empty");
+
+search.addEventListener("input",()=>{
+
+ const term=search.value.trim().toLowerCase();
+
+ let total=0;
+
+ exams.forEach(exam=>{
+
+  const match=exam.innerText.toLowerCase().includes(term);
+
+  exam.style.display=match?"":"none";
+
+  if(match){
+
+   total++;
+
+  }
+
+ });
+
+ groups.forEach(group=>{
+
+  const visible=[
+   ...group.querySelectorAll(".exam")
+  ].some(exam=>exam.style.display!=="none");
+
+  group.style.display=visible?"":"none";
+
+ });
+
+ empty.style.display=total?"none":"block";
+
+});
+
+
+// QUICK NAVIGATION SEARCH RESET
+
+document.querySelectorAll(".quick a").forEach(link=>{
+
+ link.addEventListener("click",()=>{
+
+  search.value="";
+
+  exams.forEach(exam=>{
+
+   exam.style.display="";
+
+  });
+
+  groups.forEach(group=>{
+
+   group.style.display="";
+
+  });
+
+  empty.style.display="none";
+
+ });
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1070,106 +1070,328 @@ footer strong{color:var(--cyan)}
 
 <script>
 /* EXAM ACCORDION */
+/* PART 2A - OFFICIAL RESOURCE DATA */
 
-const exams = document.querySelectorAll(".exam");
+const examResources = {
 
-exams.forEach(item => {
+  "Polytechnic & Diploma Admissions": {
+    website: "https://admission-tetsd.wb.gov.in/"
+  },
 
- const btn = item.querySelector(".exam-btn");
- const detail = item.querySelector(".exam-detail");
- const name = item.querySelector(".exam-name").textContent.trim();
+  "West Bengal Polytechnic Admission": {
+    website: "https://admission-tetsd.wb.gov.in/"
+  },
 
- detail.innerHTML = `
-  <p class="detail-note">
-   Explore the official information sections for ${name}.
-   Verified details and official links will be added here.
-  </p>
+  "ITI Admissions": {
+    website: "https://admission-tetsd.wb.gov.in/"
+  },
 
-  <div class="detail-links">
-   <span>Eligibility Criteria</span>
-   <span>Official Syllabus</span>
-   <span>Official Website</span>
-   <span>Official Notifications</span>
-   <span>Admission Process</span>
-   <span>Exam Pattern</span>
-   <span>Results & Updates</span>
-  </div>
- `;
+  "Other Diploma & Vocational Admissions": {
+    website: "https://admission-tetsd.wb.gov.in/"
+  },
 
- btn.setAttribute("aria-expanded","false");
+  "JEE Main": {
+    website: "https://jeemain.nta.nic.in/"
+  },
 
- btn.addEventListener("click",() => {
+  "JEE Advanced": {
+    website: "https://jeeadv.ac.in/"
+  },
 
-  const isOpen = item.classList.contains("open");
+  "WBJEE": {
+    website: "https://wbjeeb.nic.in/wbjee/"
+  },
 
-  item.classList.toggle("open",!isOpen);
+  "BITSAT": {
+    website: "https://www.bitsadmission.com/"
+  },
 
-  btn.setAttribute(
-   "aria-expanded",
-   String(!isOpen)
-  );
+  "VITEEE": {
+    website: "https://viteee.vit.ac.in/"
+  },
 
- });
+  "COMEDK UGET": {
+    website: "https://www.comedk.org/"
+  },
+
+  "State Engineering Entrance Examinations": {
+    website: "https://www.nta.ac.in/"
+  },
+
+  "NEET-UG": {
+    website: "https://neet.nta.nic.in/"
+  },
+
+  "JENPAS-UG": {
+    website: "https://wbjeeb.nic.in/jenpas-ug/"
+  },
+
+  "State Nursing & Paramedical Entrance Exams": {
+    website: "https://wbjeeb.nic.in/"
+  },
+
+  "Other Medical & Allied Health Admissions": {
+    website: "https://mcc.nic.in/"
+  }
+
+,
+  /* UNIVERSITY & GENERAL UG */
+
+  "CUET-UG": {
+    website: "https://cuet.nta.nic.in/"
+  },
+
+  "University-specific Entrance Examinations": {
+    website: "https://www.ugc.gov.in/"
+  },
+
+  "State University Admission Tests": {
+    website: "https://wbjeeb.nic.in/"
+  },
+
+  /* SCIENCE & RESEARCH */
+
+  "IISER Aptitude Test (IAT)": {
+    website: "https://iiseradmission.in/"
+  },
+
+  "NEST": {
+    website: "https://www.nestexam.in/"
+  },
+
+  "ISI Admission Test": {
+    website: "https://admission.isical.ac.in/"
+  },
+
+  "CMI Entrance Examination": {
+    website: "https://www.cmi.ac.in/admissions/"
+  },
+
+  /* OTHER PROFESSIONAL PATHWAYS */
+
+  "CLAT-UG": {
+    website: "https://consortiumofnlus.ac.in/"
+  },
+
+  "AILET": {
+    website: "https://nationallawuniversitydelhi.in/"
+  },
+
+  "NATA": {
+    website: "https://www.nata.in/"
+  },
+
+  "UCEED": {
+    website: "https://uceed.iitb.ac.in/"
+  },
+
+  "NID Design Aptitude Test (NID DAT)": {
+    website: "https://admissions.nid.edu/"
+  },
+
+  "National Defence Academy (NDA) & Naval Academy": {
+    website: "https://upsc.gov.in/examinations"
+  },
+
+  "Agriculture & Related Course Admissions": {
+    website: "https://icar.org.in/"
+  },
+
+  /* AFTER GRADUATION */
+
+  "IIT JAM": {
+    website: "https://jam2027.iitb.ac.in/"
+  },
+
+  "GATE": {
+    website: "https://gate2027.iisc.ac.in/"
+  },
+
+  "CUET-PG": {
+    website: "https://exams.nta.ac.in/CUET-PG/"
+  },
+
+  "CAT": {
+    website: "https://iimcat.ac.in/"
+  },
+
+  "XAT": {
+    website: "https://xatonline.in/"
+  },
+
+  "MAT": {
+    website: "https://mat.aima.in/"
+  },
+
+  "CLAT-PG": {
+    website: "https://consortiumofnlus.ac.in/"
+  },
+
+  "NEET-PG": {
+    website: "https://natboard.edu.in/"
+  },
+
+  "INI-CET": {
+    website: "https://www.aiimsexams.ac.in/"
+  },
+
+  "WB JECA": {
+    website: "https://wbjeeb.nic.in/jeca/"
+  },
+
+  "WB JELET": {
+    website: "https://wbjeeb.nic.in/jelet/"
+  },
+
+  "Other Postgraduate Entrance Examinations": {
+    website: "https://www.nta.ac.in/"
+  }
+
+};
+
+/* PART 2C - EXAM ACCORDION SYSTEM */
+
+const examCards = document.querySelectorAll(".exam");
+
+examCards.forEach(item => {
+
+  const btn = item.querySelector(".exam-btn");
+  const detail = item.querySelector(".exam-detail");
+  const nameElement = item.querySelector(".exam-name");
+
+  if (!btn || !detail || !nameElement) return;
+
+  const name = nameElement.textContent.trim();
+  const resource = examResources[name];
+
+  detail.innerHTML = "";
+
+  const note = document.createElement("p");
+  note.className = "detail-note";
+  note.textContent =
+    "Access official information and resources for " + name + ".";
+
+  detail.appendChild(note);
+
+  const links = document.createElement("div");
+  links.className = "detail-links";
+
+  if (resource && resource.website) {
+
+    const websiteLink = document.createElement("a");
+
+    websiteLink.href = resource.website;
+    websiteLink.target = "_blank";
+    websiteLink.rel = "noopener noreferrer";
+    websiteLink.textContent = "Official Website";
+
+    links.appendChild(websiteLink);
+
+  } else {
+
+    const unavailable = document.createElement("p");
+
+    unavailable.className = "detail-note";
+    unavailable.textContent =
+      "Official link will be added after verification.";
+
+    links.appendChild(unavailable);
+
+  }
+
+  detail.appendChild(links);
+
+  btn.setAttribute("aria-expanded", "false");
+
+  btn.addEventListener("click", () => {
+
+    const isOpen = item.classList.contains("open");
+
+    item.classList.toggle("open", !isOpen);
+
+    btn.setAttribute(
+      "aria-expanded",
+      String(!isOpen)
+    );
+
+  });
 
 });
 
 
 /* EXAM SEARCH */
 
-const search = document.getElementById("search");
-const groups = document.querySelectorAll(".group");
-const empty = document.getElementById("empty");
+const searchBox = document.getElementById("search");
+const examGroups = document.querySelectorAll(".group");
+const emptyMessage = document.getElementById("empty");
 
-search.addEventListener("input",() => {
+if (searchBox) {
 
- const query = search.value.toLowerCase().trim();
- let total = 0;
+  searchBox.addEventListener("input", () => {
 
- groups.forEach(group => {
+    const query = searchBox.value.toLowerCase().trim();
 
-  let count = 0;
+    let total = 0;
 
-  group.querySelectorAll(".exam").forEach(item => {
+    examGroups.forEach(group => {
 
-   const match = item.textContent.toLowerCase().includes(query);
+      let count = 0;
 
-   item.style.display = match ? "" : "none";
+      group.querySelectorAll(".exam").forEach(item => {
 
-   if(match) count++;
+        const match = item.textContent
+          .toLowerCase()
+          .includes(query);
+
+        item.style.display = match ? "" : "none";
+
+        if (match) count++;
+
+      });
+
+      group.style.display = count ? "" : "none";
+
+      total += count;
+
+    });
+
+    if (emptyMessage) {
+      emptyMessage.style.display =
+        total ? "none" : "block";
+    }
 
   });
 
-  group.style.display = count ? "" : "none";
-
-  total += count;
-
- });
-
- empty.style.display = total ? "none" : "block";
-
-});
+}
 
 
 /* QUICK NAVIGATION */
 
 document.querySelectorAll(".quick a").forEach(link => {
 
- link.addEventListener("click",() => {
+  link.addEventListener("click", event => {
 
-  const target = document.querySelector(
-   link.getAttribute("href")
-  );
+    const href = link.getAttribute("href");
 
-  if(target){
-   target.scrollIntoView({
-    behavior:"smooth",
-    block:"start"
-   });
-  }
+    if (!href || !href.startsWith("#")) return;
 
- });
+    const target = document.querySelector(href);
+
+    if (target) {
+
+      event.preventDefault();
+
+      target.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+
+    }
+
+  });
 
 });
+
 
 </script>
 

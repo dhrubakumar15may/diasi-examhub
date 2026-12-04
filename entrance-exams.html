@@ -1258,7 +1258,7 @@ const examResources = {
 
 /* PART 2 - EXAM ACCORDION SYSTEM */
 
-/* RESOURCE BUTTON LABELS */
+/* ALL RESOURCE BUTTONS */
 
 const resourceLabels = {
   website: "Official Website",
@@ -1288,62 +1288,50 @@ examCards.forEach(item => {
 
   detail.innerHTML = "";
 
-  /* DESCRIPTION */
-
   const note = document.createElement("p");
   note.className = "detail-note";
   note.textContent =
-    "Access official information and resources for " + name + ".";
+    "Explore all official resources for " + name +
+    ". If a direct resource link is unavailable, open the official portal to find it.";
 
   detail.appendChild(note);
-
-  /* RESOURCE BUTTON CONTAINER */
 
   const links = document.createElement("div");
   links.className = "detail-links";
 
-  let buttonCount = 0;
-
-  if (resource) {
+  if (resource && resource.website) {
 
     Object.entries(resourceLabels).forEach(([key, label]) => {
 
-      const url = resource[key];
+      const url = resource[key] || resource.website;
 
-      if (!url) return;
+      const a = document.createElement("a");
 
-      const websiteLink = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
 
-      websiteLink.href = url;
-      websiteLink.target = "_blank";
-      websiteLink.rel = "noopener noreferrer";
-      websiteLink.textContent = label;
+      a.textContent = resource[key]
+        ? label
+        : "Find " + label + " on Official Portal";
 
-      links.appendChild(websiteLink);
-
-      buttonCount++;
+      links.appendChild(a);
 
     });
 
-  }
-
-  /* NO RESOURCE MESSAGE */
-
-  if (buttonCount === 0) {
+  } else {
 
     const unavailable = document.createElement("p");
 
     unavailable.className = "detail-note";
     unavailable.textContent =
-      "Official resources will be added after verification.";
+      "Official website is not yet verified.";
 
     links.appendChild(unavailable);
 
   }
 
   detail.appendChild(links);
-
-  /* ACCESSIBILITY */
 
   btn.setAttribute("aria-expanded", "false");
 
@@ -1361,6 +1349,7 @@ examCards.forEach(item => {
   });
 
 });
+
 
 /* PART 3 - EXAM SEARCH */
 

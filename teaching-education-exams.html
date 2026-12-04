@@ -1,0 +1,1398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080914">
+<title>Teaching & Education Exams | DIASI EXAMHUB</title>
+<meta name="description" content="Explore teaching and education examinations in India including UGC NET, CSIR NET, CTET, State TET and teacher recruitment.">
+
+<style>
+:root{
+--bg:#080914;
+--panel:#111426;
+--text:#f4f5ff;
+--muted:#a6abc2;
+--line:rgba(255,255,255,.09);
+--pink:#ff5da8;
+--violet:#a78bfa;
+--cyan:#35d5f2;
+--green:#48d597;
+--gold:#f6c453;
+--orange:#ff9852;
+--blue:#66a8ff;
+--purple:#c18bff;
+--rose:#ff7d9d;
+--teal:#42d6c5;
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:90px;
+}
+
+body{
+background:
+radial-gradient(circle at 10% 0%,rgba(91,75,180,.17),transparent 30%),
+radial-gradient(circle at 90% 20%,rgba(0,190,220,.10),transparent 28%),
+var(--bg);
+color:var(--text);
+font-family:Arial,Helvetica,sans-serif;
+line-height:1.6;
+}
+
+a{
+color:inherit;
+text-decoration:none;
+}
+
+.topbar{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(8,9,20,.94);
+backdrop-filter:blur(16px);
+border-bottom:1px solid var(--line);
+}
+
+.nav{
+max-width:1180px;
+margin:auto;
+padding:12px 18px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:14px;
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:10px;
+min-width:0;
+}
+
+.logo{
+width:43px;
+height:43px;
+flex-shrink:0;
+display:grid;
+place-items:center;
+border-radius:14px;
+background:linear-gradient(135deg,#ff4fa3,#765cff,#25c9e8);
+color:white;
+font-weight:900;
+font-size:15px;
+}
+
+.brand-name{
+font-size:15px;
+font-weight:900;
+letter-spacing:1.1px;
+}
+
+.brand-sub{
+color:var(--muted);
+font-size:10px;
+letter-spacing:2px;
+}
+
+.nav-link{
+color:#d5d8e8;
+font-size:12px;
+font-weight:700;
+border:1px solid var(--line);
+padding:8px 12px;
+border-radius:30px;
+white-space:nowrap;
+}
+
+.container{
+max-width:1180px;
+margin:auto;
+padding:24px 18px 55px;
+}
+
+.hero{
+position:relative;
+overflow:hidden;
+padding:38px 25px;
+border:1px solid rgba(255,255,255,.10);
+border-radius:25px;
+background:
+linear-gradient(120deg,rgba(255,75,160,.13),rgba(106,89,255,.15),rgba(25,195,220,.10)),
+#111426;
+}
+
+.eyebrow{
+display:inline-block;
+color:#ffc2df;
+background:rgba(255,93,168,.12);
+border:1px solid rgba(255,93,168,.25);
+padding:6px 12px;
+border-radius:30px;
+font-size:10px;
+font-weight:800;
+letter-spacing:2px;
+margin-bottom:15px;
+}
+
+.hero h1{
+max-width:850px;
+font-size:clamp(30px,6vw,55px);
+line-height:1.12;
+font-weight:950;
+letter-spacing:-1.5px;
+background:linear-gradient(90deg,#fff,#ff9bc9,#b5a3ff,#65e4f4);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+
+.hero p{
+max-width:760px;
+margin-top:16px;
+color:#c1c6dc;
+font-size:14px;
+}
+
+.hero-tags{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin-top:22px;
+}
+
+.hero-tags span{
+padding:7px 11px;
+border:1px solid var(--line);
+border-radius:30px;
+background:rgba(255,255,255,.045);
+color:#e1e4f4;
+font-size:11px;
+font-weight:700;
+}
+
+.search-wrap{
+margin:22px 0 15px;
+}
+
+.search-box{
+width:100%;
+padding:15px 17px;
+border:1px solid rgba(255,255,255,.13);
+outline:none;
+border-radius:14px;
+background:#111426;
+color:white;
+font-size:14px;
+}
+
+.search-box:focus{
+border-color:#a78bfa;
+}
+
+.search-box::placeholder{
+color:#858ba6;
+}
+
+.quick-links{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin:16px 0 30px;
+}
+
+.quick-links a{
+font-size:11px;
+font-weight:800;
+color:#d9def2;
+border:1px solid var(--line);
+padding:8px 12px;
+border-radius:30px;
+background:#111426;
+}
+
+.section-title{
+margin:30px 0 14px;
+font-size:19px;
+font-weight:900;
+}
+
+.group{
+--accent:#a78bfa;
+margin:22px 0;
+border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);
+border-radius:19px;
+overflow:hidden;
+background:linear-gradient(145deg,
+color-mix(in srgb,var(--accent) 8%,#111426),
+#101323 65%);
+}
+
+.group-head{
+display:flex;
+align-items:center;
+gap:13px;
+padding:18px;
+border-bottom:1px solid var(--line);
+background:color-mix(in srgb,var(--accent) 9%,transparent);
+}
+
+.group-number{
+width:43px;
+height:43px;
+display:grid;
+place-items:center;
+flex-shrink:0;
+border-radius:13px;
+color:var(--accent);
+background:color-mix(in srgb,var(--accent) 15%,transparent);
+border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
+font-weight:950;
+font-size:14px;
+}
+
+.group-head h2{
+font-size:17px;
+line-height:1.3;
+color:var(--accent);
+}
+
+.group-head p{
+margin-top:4px;
+color:var(--muted);
+font-size:11px;
+}
+
+.exam-list{
+padding:12px;
+}
+
+.exam{
+margin:8px 0;
+border:1px solid var(--line);
+border-radius:12px;
+overflow:hidden;
+background:rgba(255,255,255,.025);
+}
+
+.exam summary{
+list-style:none;
+cursor:pointer;
+padding:14px 15px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
+font-size:13px;
+font-weight:800;
+color:#eef0ff;
+}
+
+.exam summary::-webkit-details-marker{
+display:none;
+}
+
+.exam summary:after{
+content:"+";
+color:var(--accent);
+font-size:21px;
+font-weight:500;
+}
+
+.exam[open] summary:after{
+content:"−";
+}
+
+.exam-detail{
+padding:0 15px 16px;
+border-top:1px solid var(--line);
+color:#bdc3d8;
+font-size:12px;
+}
+
+.exam-detail p{
+margin:12px 0;
+}
+
+.exam-detail strong{
+color:#f2f3ff;
+}
+
+.exam-detail ul{
+padding-left:18px;
+margin:8px 0 12px;
+}
+
+.exam-detail li{
+margin:5px 0;
+}
+
+.exam-links{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin-top:12px;
+}
+
+.exam-links a{
+display:inline-block;
+padding:8px 11px;
+border-radius:8px;
+color:#fff;
+background:color-mix(in srgb,var(--accent) 20%,#171b30);
+border:1px solid color-mix(in srgb,var(--accent) 38%,transparent);
+font-size:11px;
+font-weight:800;
+}
+
+.note{
+margin:15px 0 5px;
+padding:12px 14px;
+border-left:3px solid var(--accent);
+background:rgba(255,255,255,.035);
+border-radius:7px;
+color:#c0c6dc;
+font-size:11px;
+}
+
+.no-result{
+display:none;
+padding:22px;
+text-align:center;
+color:#ffb5cb;
+border:1px dashed rgba(255,100,150,.3);
+border-radius:12px;
+}
+
+@media(max-width:600px){
+.nav{padding:10px 13px}
+.brand-name{font-size:13px}
+.brand-sub{font-size:9px}
+.logo{width:39px;height:39px}
+.nav-link{font-size:10px;padding:7px 9px}
+.container{padding:17px 12px 40px}
+.hero{padding:29px 19px;border-radius:19px}
+.hero p{font-size:12px}
+.group-head{padding:14px}
+.group-head h2{font-size:15px}
+.exam-list{padding:8px}
+.exam summary{font-size:12px;padding:13px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<nav class="nav">
+<div class="brand">
+<div class="logo">D</div>
+<div>
+<div class="brand-name">DIASI EXAMHUB</div>
+<div class="brand-sub">LEARN • BUILD • GROW</div>
+</div>
+</div>
+<a class="nav-link" href="index.html">← MAIN WEBSITE</a>
+</nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+<div class="eyebrow">TEACHING • EDUCATION • ACADEMIC CAREER</div>
+<h1>Teaching & Education Exams</h1>
+<p>
+Explore teaching eligibility tests, school teacher recruitment,
+college and university teaching opportunities, research eligibility
+examinations and education-related entrance examinations across India.
+</p>
+<div class="hero-tags">
+<span>UGC NET</span>
+<span>CSIR NET</span>
+<span>CTET</span>
+<span>STATE TET</span>
+<span>TEACHER RECRUITMENT</span>
+<span>ACADEMIC CAREER</span>
+</div>
+</section>
+
+<div class="search-wrap">
+<input class="search-box" id="examSearch" type="search"
+placeholder="Search exams, eligibility tests, recruitment..."
+aria-label="Search teaching and education exams">
+</div>
+
+<div class="quick-links">
+<a href="#ugc">UGC NET</a>
+<a href="#csir">CSIR NET</a>
+<a href="#ctet">CTET</a>
+<a href="#state">STATE TET</a>
+<a href="#central">CENTRAL RECRUITMENT</a>
+<a href="#state-recruitment">STATE RECRUITMENT</a>
+</div>
+
+<h2 class="section-title">EXPLORE EXAM CATEGORIES</h2>
+
+<!-- CATEGORY 01: UGC NET & JRF -->
+<section class="group" id="ugc" style="--accent:#ff5da8">
+  <div class="group-head">
+    <div class="group-number">01</div>
+    <div>
+      <h2>UGC NET & JRF</h2>
+      <p>National Eligibility Test • Assistant Professor • Junior Research Fellowship</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>UGC NET – National Eligibility Test</summary>
+      <div class="exam-detail">
+        <p>UGC NET is conducted by the National Testing Agency (NTA) to determine eligibility for Assistant Professor and Junior Research Fellowship (JRF), according to the applicable notification.</p>
+        <ul>
+          <li>Assistant Professor eligibility</li>
+          <li>Junior Research Fellowship (JRF)</li>
+          <li>PhD admission eligibility category, as notified</li>
+          <li>Multiple subjects across Humanities, Commerce, Science and other disciplines</li>
+        </ul>
+        <p><strong>Note:</strong> Qualifying NET does not guarantee a job, fellowship award or PhD admission. Final eligibility and selection depend on the relevant rules and institutions.</p>
+        <div class="exam-links">
+          <a href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener">Official UGC NET Portal ↗</a>
+          <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">UGC Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>UGC NET – Junior Research Fellowship (JRF)</summary>
+      <div class="exam-detail">
+        <p>JRF is a research fellowship eligibility category awarded through UGC NET, subject to the current notification and applicable conditions.</p>
+        <ul>
+          <li>Research and fellowship opportunities</li>
+          <li>Subject-wise eligibility and merit criteria</li>
+          <li>Age limit and relaxation as per notification</li>
+          <li>Fellowship rules and joining conditions apply</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener">JRF Exam Updates ↗</a>
+          <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">UGC Rules & Regulations ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>UGC NET – Subject List & Eligibility</summary>
+      <div class="exam-detail">
+        <p>UGC NET is available in various subjects. Candidates should select a subject according to their postgraduate qualification and the latest official subject-selection rules.</p>
+        <ul>
+          <li>Mathematical Sciences-related subjects</li>
+          <li>Physical and Chemical Sciences</li>
+          <li>Commerce and Management</li>
+          <li>Humanities and Social Sciences</li>
+          <li>Education, Computer Science and other notified subjects</li>
+        </ul>
+        <p>Check the latest subject list, educational qualification, marks requirement and relaxation rules before applying.</p>
+        <div class="exam-links">
+          <a href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener">Subject List & Information Bulletin ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY 02: CSIR NET & RESEARCH -->
+<section class="group" id="csir" style="--accent:#a78bfa">
+  <div class="group-head">
+    <div class="group-number">02</div>
+    <div>
+      <h2>CSIR NET & Research Eligibility</h2>
+      <p>Science Research • JRF • Assistant Professor Eligibility</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>CSIR UGC NET – Joint CSIR-UGC NET</summary>
+      <div class="exam-detail">
+        <p>Joint CSIR-UGC NET is conducted by NTA for determining eligibility for Junior Research Fellowship (JRF), Assistant Professor and PhD admission categories, as specified in the current notification.</p>
+        <ul>
+          <li>Science and research-oriented examination</li>
+          <li>Subject-based examination pattern</li>
+          <li>Eligibility depends on educational qualification and notification rules</li>
+          <li>Age limits and relaxations apply as notified</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://csirnet.nta.nic.in/" target="_blank" rel="noopener">Official CSIR NET Portal ↗</a>
+          <a href="https://www.csir.res.in/" target="_blank" rel="noopener">CSIR Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CSIR NET – Mathematical Sciences</summary>
+      <div class="exam-detail">
+        <p>For candidates interested in Mathematics and related research fields. Check the current information bulletin for the accepted qualifications and subject-specific rules.</p>
+        <ul>
+          <li>Mathematics</li>
+          <li>Applied Mathematics</li>
+          <li>Statistics and related areas within the prescribed syllabus</li>
+          <li>Research fellowship and academic eligibility pathways</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://csirnet.nta.nic.in/" target="_blank" rel="noopener">Mathematical Sciences – Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CSIR NET – Physical Sciences</summary>
+      <div class="exam-detail">
+        <p>Designed for eligible candidates from Physics and related academic backgrounds who want to pursue research or academic careers.</p>
+        <div class="exam-links">
+          <a href="https://csirnet.nta.nic.in/" target="_blank" rel="noopener">Physical Sciences – Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CSIR NET – Chemical Sciences</summary>
+      <div class="exam-detail">
+        <p>Research and academic eligibility examination for candidates in Chemistry and related disciplines, subject to the current eligibility rules.</p>
+        <div class="exam-links">
+          <a href="https://csirnet.nta.nic.in/" target="_blank" rel="noopener">Chemical Sciences – Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CSIR NET – Life Sciences</summary>
+      <div class="exam-detail">
+        <p>Subject area for eligible candidates interested in biological and life-science research fields.</p>
+        <div class="exam-links">
+          <a href="https://csirnet.nta.nic.in/" target="_blank" rel="noopener">Life Sciences – Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CSIR NET – Earth, Atmospheric, Ocean & Planetary Sciences</summary>
+      <div class="exam-detail">
+        <p>Research-oriented subject covering Earth science and related areas. Refer to the latest notification for the detailed syllabus and eligibility requirements.</p>
+        <div class="exam-links">
+          <a href="https://csirnet.nta.nic.in/" target="_blank" rel="noopener">Earth Sciences – Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- CATEGORY 03: CTET -->
+<section class="group" id="ctet" style="--accent:#35d5f2">
+  <div class="group-head">
+    <div class="group-number">03</div>
+    <div>
+      <h2>CTET – Central Teacher Eligibility Test</h2>
+      <p>Central School Teaching Eligibility • Paper I • Paper II</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>CTET – Paper I (Classes I to V)</summary>
+      <div class="exam-detail">
+        <p>CTET Paper I is intended for candidates seeking eligibility to teach Classes I to V, subject to the applicable recruitment rules.</p>
+        <ul>
+          <li>Child Development and Pedagogy</li>
+          <li>Language I and Language II</li>
+          <li>Mathematics</li>
+          <li>Environmental Studies</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ctet.nic.in/" target="_blank" rel="noopener">Official CTET Portal ↗</a>
+          <a href="https://www.cbse.gov.in/" target="_blank" rel="noopener">CBSE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CTET – Paper II (Classes VI to VIII)</summary>
+      <div class="exam-detail">
+        <p>CTET Paper II is intended for candidates seeking eligibility to teach Classes VI to VIII.</p>
+        <ul>
+          <li>Child Development and Pedagogy</li>
+          <li>Language I and Language II</li>
+          <li>Mathematics and Science OR Social Studies/Social Science</li>
+          <li>Subject choice depends on the candidate's teaching area</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ctet.nic.in/" target="_blank" rel="noopener">Paper II – Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>CTET – Both Papers</summary>
+      <div class="exam-detail">
+        <p>Eligible candidates may apply for both Paper I and Paper II if they meet the prescribed requirements.</p>
+        <ul>
+          <li>Paper I: Primary level</li>
+          <li>Paper II: Upper-primary level</li>
+          <li>Check the current information bulletin for application rules and examination details</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ctet.nic.in/" target="_blank" rel="noopener">CTET Application & Updates ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY 04: STATE TET -->
+<section class="group" id="state" style="--accent:#48d597">
+  <div class="group-head">
+    <div class="group-number">04</div>
+    <div>
+      <h2>State TET – Teacher Eligibility Tests</h2>
+      <p>State-wise Primary & Upper Primary Teaching Eligibility</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>West Bengal TET – Primary</summary>
+      <div class="exam-detail">
+        <p>West Bengal Primary TET is conducted for determining eligibility for primary-level teaching in accordance with the rules and notifications issued by the competent authority.</p>
+        <ul>
+          <li>Primary teaching eligibility</li>
+          <li>Classes I to V</li>
+          <li>Educational qualification and training requirements apply</li>
+          <li>Recruitment is a separate process from TET qualification</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.wbbpe.org/" target="_blank" rel="noopener">West Bengal Board of Primary Education ↗</a>
+          <a href="https://www.westbengalssc.com/" target="_blank" rel="noopener">West Bengal School Service Commission ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>West Bengal Upper Primary TET</summary>
+      <div class="exam-detail">
+        <p>Upper-primary teacher eligibility and recruitment rules are notified by the relevant West Bengal authorities. Check official notifications for current examination status and eligibility.</p>
+        <div class="exam-links">
+          <a href="https://www.wbbpe.org/" target="_blank" rel="noopener">WBBPE Official Website ↗</a>
+          <a href="https://www.westbengalssc.com/" target="_blank" rel="noopener">WBSSC Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Bihar STET</summary>
+      <div class="exam-detail">
+        <p>Bihar Secondary Teacher Eligibility Test (STET) is associated with eligibility for secondary and higher-secondary teaching, as per the current notification.</p>
+        <div class="exam-links">
+          <a href="https://biharboardonline.bihar.gov.in/" target="_blank" rel="noopener">Bihar School Examination Board ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Uttar Pradesh UPTET</summary>
+      <div class="exam-detail">
+        <p>Uttar Pradesh Teacher Eligibility Test is a state-level teacher eligibility examination. Check the official state examination authority for the latest notification.</p>
+        <div class="exam-links">
+          <a href="https://updeled.gov.in/" target="_blank" rel="noopener">UP DElEd Official Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Rajasthan REET</summary>
+      <div class="exam-detail">
+        <p>Rajasthan Eligibility Examination for Teachers (REET) is conducted for teacher eligibility at the levels specified in the official notification.</p>
+        <div class="exam-links">
+          <a href="https://rajeduboard.rajasthan.gov.in/" target="_blank" rel="noopener">Rajasthan Board Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Other State TET Examinations</summary>
+      <div class="exam-detail">
+        <p>Different Indian states conduct their own teacher eligibility examinations. Names, eligibility, syllabus and schedules vary by state.</p>
+        <ul>
+          <li>Maharashtra TET (MAHA TET)</li>
+          <li>Kerala TET (KTET)</li>
+          <li>Tamil Nadu TET (TNTET)</li>
+          <li>Assam TET</li>
+          <li>Odisha TET (OTET)</li>
+          <li>Tripura TET (T-TET)</li>
+          <li>Jharkhand TET (JTET)</li>
+          <li>Haryana HTET</li>
+        </ul>
+        <p>Always verify the latest examination notice through the respective state's official education or examination authority.</p>
+        <div class="exam-links">
+          <a href="https://mahatet.in/" target="_blank" rel="noopener">Maharashtra TET ↗</a>
+          <a href="https://ktet.kerala.gov.in/" target="_blank" rel="noopener">Kerala TET ↗</a>
+          <a href="https://trb.tn.gov.in/" target="_blank" rel="noopener">Tamil Nadu TRB ↗</a>
+          <a href="https://www.bseodisha.ac.in/" target="_blank" rel="noopener">Odisha Board ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- CATEGORY 05: CENTRAL TEACHER RECRUITMENT -->
+<section class="group" id="central" style="--accent:#f5c451">
+  <div class="group-head">
+    <div class="group-number">05</div>
+    <div>
+      <h2>Central Government Teacher Recruitment</h2>
+      <p>Central Schools • Teaching Posts • National-Level Recruitment</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>KVS – Kendriya Vidyalaya Sangathan</summary>
+      <div class="exam-detail">
+        <p>KVS recruits eligible candidates for teaching and non-teaching posts in Kendriya Vidyalayas across India.</p>
+        <ul>
+          <li>Primary Teacher (PRT)</li>
+          <li>Trained Graduate Teacher (TGT)</li>
+          <li>Post Graduate Teacher (PGT)</li>
+          <li>Principal and Vice-Principal</li>
+          <li>Other notified posts</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://kvsangathan.nic.in/" target="_blank" rel="noopener">KVS Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>NVS – Navodaya Vidyalaya Samiti</summary>
+      <div class="exam-detail">
+        <p>NVS conducts recruitment for teaching and non-teaching positions in Jawahar Navodaya Vidyalayas.</p>
+        <ul>
+          <li>PGT and TGT</li>
+          <li>Principal and Vice-Principal</li>
+          <li>Miscellaneous teachers</li>
+          <li>Non-teaching positions</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://navodaya.gov.in/" target="_blank" rel="noopener">NVS Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>DSSSB – Delhi Subordinate Services Selection Board</summary>
+      <div class="exam-detail">
+        <p>DSSSB conducts recruitment examinations for various teaching and other government posts under the Government of NCT of Delhi.</p>
+        <ul>
+          <li>PRT and Assistant Teacher</li>
+          <li>TGT and PGT</li>
+          <li>Other education-related posts</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://dsssb.delhi.gov.in/" target="_blank" rel="noopener">DSSSB Official Website ↗</a>
+          <a href="https://dsssbonline.nic.in/" target="_blank" rel="noopener">DSSSB Application Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>EMRS – Eklavya Model Residential Schools</summary>
+      <div class="exam-detail">
+        <p>EMRS recruitment provides opportunities in teaching and non-teaching positions in Eklavya Model Residential Schools.</p>
+        <ul>
+          <li>Principal</li>
+          <li>PGT and TGT</li>
+          <li>Hostel Warden</li>
+          <li>Other notified posts</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://nests.tribal.gov.in/" target="_blank" rel="noopener">NESTS Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>AWES – Army Public School Recruitment</summary>
+      <div class="exam-detail">
+        <p>Army Welfare Education Society manages recruitment-related processes for teaching positions in Army Public Schools.</p>
+        <ul>
+          <li>PGT</li>
+          <li>TGT</li>
+          <li>PRT</li>
+          <li>Other school-level vacancies as notified</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.awesindia.com/" target="_blank" rel="noopener">AWES Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY 06: STATE TEACHER RECRUITMENT -->
+<section class="group" id="state-recruitment" style="--accent:#ff9b54">
+  <div class="group-head">
+    <div class="group-number">06</div>
+    <div>
+      <h2>State Government Teacher Recruitment</h2>
+      <p>Primary • Upper Primary • Secondary • Higher Secondary</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>West Bengal Primary Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>West Bengal primary teacher recruitment is conducted by the competent authority according to the applicable recruitment rules and official notifications.</p>
+        <ul>
+          <li>Primary Assistant Teacher</li>
+          <li>Eligibility and training requirements apply</li>
+          <li>TET qualification may be required as per rules</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.wbbpe.org/" target="_blank" rel="noopener">WBBPE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>West Bengal School Service Commission – WBSSC</summary>
+      <div class="exam-detail">
+        <p>WBSSC conducts recruitment processes for notified teaching and non-teaching posts in schools under its jurisdiction.</p>
+        <ul>
+          <li>Assistant Teacher – Classes IX to X</li>
+          <li>Assistant Teacher – Classes XI to XII</li>
+          <li>Headmaster and Headmistress posts, when notified</li>
+          <li>Other notified school posts</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.westbengalssc.com/" target="_blank" rel="noopener">WBSSC Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>West Bengal Public Service Commission – Education Posts</summary>
+      <div class="exam-detail">
+        <p>WBPSC may publish recruitment notifications for education-related positions under different government departments and institutions.</p>
+        <p>Post names, qualifications and selection procedures depend on individual advertisements.</p>
+        <div class="exam-links">
+          <a href="https://psc.wb.gov.in/" target="_blank" rel="noopener">WBPSC Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Bihar Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>Bihar conducts teacher recruitment through the relevant state authorities and recruitment notifications.</p>
+        <ul>
+          <li>Primary and middle school teachers</li>
+          <li>Secondary and higher-secondary teachers</li>
+          <li>Other notified education posts</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://bpsc.bihar.gov.in/" target="_blank" rel="noopener">BPSC Official Website ↗</a>
+          <a href="https://state.bihar.gov.in/education/" target="_blank" rel="noopener">Bihar Education Department ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Uttar Pradesh Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>Uttar Pradesh publishes teacher recruitment notifications through its relevant education and recruitment authorities.</p>
+        <div class="exam-links">
+          <a href="https://updeled.gov.in/" target="_blank" rel="noopener">UP DElEd Portal ↗</a>
+          <a href="https://uppsc.up.nic.in/" target="_blank" rel="noopener">UPPSC Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Rajasthan Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>Rajasthan conducts recruitment for various school teaching positions through the relevant state recruitment authorities.</p>
+        <div class="exam-links">
+          <a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="noopener">RPSC Official Website ↗</a>
+          <a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="noopener">RSSB Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Tamil Nadu Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>Tamil Nadu Teachers Recruitment Board conducts recruitment examinations for various teaching positions in the state.</p>
+        <div class="exam-links">
+          <a href="https://trb.tn.gov.in/" target="_blank" rel="noopener">Tamil Nadu TRB Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Other State Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>State education departments and recruitment commissions across India publish teaching vacancies from time to time.</p>
+        <ul>
+          <li>Assam</li>
+          <li>Odisha</li>
+          <li>Jharkhand</li>
+          <li>Haryana</li>
+          <li>Punjab</li>
+          <li>Maharashtra</li>
+          <li>Kerala</li>
+          <li>Andhra Pradesh and Telangana</li>
+        </ul>
+        <p>Always check the respective state government's official recruitment portal for current vacancies.</p>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY 07: ASSISTANT PROFESSOR & LECTURER -->
+<section class="group" id="assistant" style="--accent:#5da9ff">
+  <div class="group-head">
+    <div class="group-number">07</div>
+    <div>
+      <h2>Assistant Professor & Lecturer Recruitment</h2>
+      <p>College • University • Higher Education Teaching Careers</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>Assistant Professor – University & College</summary>
+      <div class="exam-detail">
+        <p>Universities and colleges recruit Assistant Professors according to UGC regulations and the applicable institutional or state recruitment rules.</p>
+        <ul>
+          <li>Postgraduate qualification in the relevant subject</li>
+          <li>NET, SET or SLET qualification where applicable</li>
+          <li>PhD-related exemptions only as permitted by current regulations</li>
+          <li>Additional selection criteria may apply</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">UGC Official Website ↗</a>
+          <a href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener">UGC NET Portal ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>SET / SLET – State Eligibility Tests</summary>
+      <div class="exam-detail">
+        <p>State Eligibility Tests are conducted by designated state agencies to determine eligibility for Assistant Professor positions, according to the relevant rules.</p>
+        <ul>
+          <li>West Bengal SET</li>
+          <li>Maharashtra SET</li>
+          <li>Kerala SET</li>
+          <li>Other state-level SET / SLET examinations</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.wbcsconline.in/" target="_blank" rel="noopener">West Bengal College Service Commission ↗</a>
+          <a href="https://setexam.unipune.ac.in/" target="_blank" rel="noopener">Maharashtra SET ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>College Lecturer & Subject Specialist Posts</summary>
+      <div class="exam-detail">
+        <p>Government colleges and higher education institutions may publish subject-specific teaching vacancies through public service commissions or their own recruitment portals.</p>
+        <ul>
+          <li>Mathematics Lecturer</li>
+          <li>Physics and Chemistry Lecturer</li>
+          <li>Commerce and Humanities Lecturer</li>
+          <li>Other subject-specific academic posts</li>
+        </ul>
+        <p>Qualifications and selection procedures vary by institution and advertisement.</p>
+        <div class="exam-links">
+          <a href="https://psc.wb.gov.in/" target="_blank" rel="noopener">WBPSC ↗</a>
+          <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">UGC ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY 08: SCHOOL & INSTITUTIONAL RECRUITMENT -->
+<section class="group" id="school" style="--accent:#b58cff">
+  <div class="group-head">
+    <div class="group-number">08</div>
+    <div>
+      <h2>School & Institutional Recruitment</h2>
+      <p>Private Schools • International Schools • Educational Institutions</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>Private School Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>Private schools recruit teachers through their own application and selection processes.</p>
+        <ul>
+          <li>Primary Teacher</li>
+          <li>Secondary Subject Teacher</li>
+          <li>Senior Secondary Subject Teacher</li>
+          <li>Academic Coordinator</li>
+        </ul>
+        <p>Eligibility, experience and salary depend on the institution.</p>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>International School & CBSE School Recruitment</summary>
+      <div class="exam-detail">
+        <p>CBSE-affiliated and international schools may recruit teachers and academic staff through individual school advertisements.</p>
+        <ul>
+          <li>Subject Teachers</li>
+          <li>Academic Coordinators</li>
+          <li>Special Educators</li>
+          <li>School Administrators</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.cbse.gov.in/" target="_blank" rel="noopener">CBSE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Coaching Institute & Competitive Exam Faculty</summary>
+      <div class="exam-detail">
+        <p>Coaching institutes and educational organisations recruit subject faculty, tutors, mentors and academic content developers.</p>
+        <ul>
+          <li>Mathematics Faculty</li>
+          <li>Science Faculty</li>
+          <li>Reasoning and General Studies Faculty</li>
+          <li>Online Educator and Academic Mentor</li>
+        </ul>
+        <p>Selection may involve subject tests, demo classes and interviews.</p>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Educational NGO & Learning Programme Jobs</summary>
+      <div class="exam-detail">
+        <p>Educational organisations and NGOs may recruit for teaching, training, learning support and academic programme roles.</p>
+        <ul>
+          <li>Education Programme Associate</li>
+          <li>Learning Facilitator</li>
+          <li>Academic Content Developer</li>
+          <li>Teacher Trainer</li>
+        </ul>
+        <p>Check each organisation's official careers page for vacancies and eligibility.</p>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- CATEGORY 09: B.Ed, M.Ed & D.El.Ed ENTRANCE -->
+<section class="group" id="bed" style="--accent:#ff6f91">
+  <div class="group-head">
+    <div class="group-number">09</div>
+    <div>
+      <h2>B.Ed, M.Ed & D.El.Ed Entrance</h2>
+      <p>Teacher Training • Professional Education Courses • Admission</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>B.Ed Admission & Entrance Examinations</summary>
+      <div class="exam-detail">
+        <p>B.Ed is a professional teacher education programme. Admission procedures differ between universities and states.</p>
+        <ul>
+          <li>University-level B.Ed entrance examinations</li>
+          <li>State-level admission processes</li>
+          <li>Merit-based admission where applicable</li>
+          <li>Eligibility depends on the relevant university and NCTE rules</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ncte.gov.in/" target="_blank" rel="noopener">NCTE Official Website ↗</a>
+          <a href="https://www.wbjeeb.nic.in/" target="_blank" rel="noopener">WBJEEB Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>M.Ed Admission & Entrance Examinations</summary>
+      <div class="exam-detail">
+        <p>M.Ed is a postgraduate professional programme in education. Admission is conducted by universities according to their eligibility and selection rules.</p>
+        <ul>
+          <li>University-level entrance tests</li>
+          <li>Merit-based admission</li>
+          <li>Relevant B.Ed or equivalent qualification as prescribed</li>
+          <li>Course duration and eligibility depend on applicable regulations</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ncte.gov.in/" target="_blank" rel="noopener">NCTE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>D.El.Ed Admission & Entrance</summary>
+      <div class="exam-detail">
+        <p>Diploma in Elementary Education (D.El.Ed) is a teacher education programme for elementary-level teaching preparation.</p>
+        <ul>
+          <li>State-level admission processes</li>
+          <li>Merit-based or entrance-based selection as notified</li>
+          <li>Eligibility and admission rules vary by state</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://www.wbbpe.org/" target="_blank" rel="noopener">WBBPE Official Website ↗</a>
+          <a href="https://ncte.gov.in/" target="_blank" rel="noopener">NCTE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Integrated Teacher Education Programme – ITEP</summary>
+      <div class="exam-detail">
+        <p>ITEP is an integrated teacher education programme. Admission routes and participating institutions are announced through the applicable official admission notifications.</p>
+        <ul>
+          <li>Integrated teacher education pathway</li>
+          <li>Participating institutions as notified</li>
+          <li>Admission requirements depend on the current admission process</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://exams.nta.ac.in/" target="_blank" rel="noopener">NTA Examination Portal ↗</a>
+          <a href="https://ncte.gov.in/" target="_blank" rel="noopener">NCTE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY 10: OTHER EDUCATION EXAMS -->
+<section class="group" id="other-education" style="--accent:#36cfc9">
+  <div class="group-head">
+    <div class="group-number">10</div>
+    <div>
+      <h2>Other Teaching & Education Exams</h2>
+      <p>Academic Administration • Educational Research • Professional Opportunities</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <details class="exam">
+      <summary>National Council of Educational Research and Training – NCERT</summary>
+      <div class="exam-detail">
+        <p>NCERT publishes recruitment notifications for academic, research, teaching, technical and administrative positions.</p>
+        <ul>
+          <li>Professor and Associate Professor</li>
+          <li>Assistant Professor</li>
+          <li>Academic and Research Posts</li>
+          <li>Non-academic and Technical Posts</li>
+        </ul>
+        <div class="exam-links">
+          <a href="https://ncert.nic.in/" target="_blank" rel="noopener">NCERT Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>National Institute of Educational Planning and Administration – NIEPA</summary>
+      <div class="exam-detail">
+        <p>NIEPA works in educational planning, administration, policy research and professional development. Recruitment notices are published for different academic and administrative roles.</p>
+        <div class="exam-links">
+          <a href="https://niepa.ac.in/" target="_blank" rel="noopener">NIEPA Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Education Research & Academic Project Recruitment</summary>
+      <div class="exam-detail">
+        <p>Universities, research institutions and government-supported projects may recruit project staff and research professionals.</p>
+        <ul>
+          <li>Project Assistant</li>
+          <li>Research Assistant</li>
+          <li>Project Associate</li>
+          <li>Academic Research Staff</li>
+        </ul>
+        <p>Vacancies and eligibility are institution-specific.</p>
+        <div class="exam-links">
+          <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">UGC Official Website ↗</a>
+          <a href="https://www.csir.res.in/" target="_blank" rel="noopener">CSIR Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Educational Administration & Academic Coordinator Jobs</summary>
+      <div class="exam-detail">
+        <p>Educational institutions recruit professionals for academic management, examination coordination and institutional administration.</p>
+        <ul>
+          <li>Academic Coordinator</li>
+          <li>Examination Coordinator</li>
+          <li>Education Programme Officer</li>
+          <li>Academic Administrator</li>
+        </ul>
+        <p>Check the individual institution's official recruitment notice for requirements.</p>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Special Educator Recruitment</summary>
+      <div class="exam-detail">
+        <p>Special educator vacancies are published by schools, government departments and other institutions. Required qualifications and professional registration depend on the post and applicable regulations.</p>
+        <div class="exam-links">
+          <a href="https://rehabcouncil.nic.in/" target="_blank" rel="noopener">Rehabilitation Council of India ↗</a>
+          <a href="https://ncte.gov.in/" target="_blank" rel="noopener">NCTE Official Website ↗</a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- IMPORTANT INFORMATION -->
+<section class="group" id="important" style="--accent:#f5c451">
+  <div class="group-head">
+    <div class="group-number">!</div>
+    <div>
+      <h2>Important Information</h2>
+      <p>Read before applying for any examination or recruitment</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+    <details class="exam">
+      <summary>Eligibility & Qualification</summary>
+      <div class="exam-detail">
+        <p>Educational qualifications, age limits, subject requirements, training certificates and reservation rules vary by examination and recruitment notification. Always read the latest official notification before applying.</p>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>TET Qualification vs Teacher Recruitment</summary>
+      <div class="exam-detail">
+        <p>TET or CTET qualification is an eligibility requirement for certain teaching recruitments. Qualifying an eligibility test does not automatically provide a teaching job. Candidates must separately apply for recruitment when vacancies are announced.</p>
+      </div>
+    </details>
+
+    <details class="exam">
+      <summary>Official Website & Application Safety</summary>
+      <div class="exam-detail">
+        <p>Use official government and institutional websites for notifications, applications, admit cards, answer keys and results. Verify website addresses before submitting personal information or making payments.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+
+<!-- NO SEARCH RESULTS MESSAGE -->
+<div id="noResults" class="no-result" style="display:none;">
+  <h3>No matching exam found</h3>
+  <p>Try another exam name, category or keyword.</p>
+</div>
+
+
+<!-- FOOTER -->
+<footer style="text-align:center;padding:35px 15px;margin-top:35px;border-top:1px solid rgba(255,255,255,.12);">
+  <div style="font-size:22px;font-weight:900;letter-spacing:2px;">
+    DIASI <span style="color:#35d5f2;">EXAMHUB</span>
+  </div>
+  <p style="color:#a5a5b5;font-size:13px;margin:10px 0;">
+    Your Gateway to Teaching & Education Career Opportunities
+  </p>
+  <p style="color:#858595;font-size:12px;">
+    Learn • Build • Grow
+  </p>
+  <p style="color:#777;font-size:11px;margin-top:18px;">
+    © 2026 DIASI EXAMHUB. All Rights Reserved.
+  </p>
+  <p style="color:#777;font-size:11px;">
+    This website is an informational resource and is not an official government website.
+  </p>
+  <a href="index.html" style="display:inline-block;margin-top:12px;color:#35d5f2;text-decoration:none;">
+    ← Back to Main Website
+  </a>
+</footer>
+
+</main>
+
+
+<!-- SEARCH FUNCTION -->
+<script>
+(function () {
+  const searchInput = document.getElementById("examSearch");
+  const examItems = document.querySelectorAll(".exam");
+  const groups = document.querySelectorAll(".group");
+  const noResults = document.getElementById("noResults");
+
+  if (!searchInput) return;
+
+  searchInput.addEventListener("input", function () {
+    const query = this.value.toLowerCase().trim();
+    let totalVisible = 0;
+
+    examItems.forEach(function (exam) {
+      const matches = exam.textContent.toLowerCase().includes(query);
+      exam.style.display = matches ? "" : "none";
+
+      if (matches) {
+        totalVisible++;
+      }
+    });
+
+    groups.forEach(function (group) {
+      const visibleExams = group.querySelectorAll(
+        ".exam:not([style*='display: none'])"
+      );
+
+      group.style.display = visibleExams.length > 0 ? "" : "none";
+    });
+
+    if (noResults) {
+      noResults.style.display =
+        totalVisible === 0 ? "block" : "none";
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

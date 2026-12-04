@@ -476,6 +476,79 @@ addExam(["ESIC Recruitment", "ESIC"], ...Object.values(esic));
 
 
 // ======================================
+// MY EXAM SPACE - LOCAL STORAGE
+// ======================================
+
+const MY_EXAMS_KEY = "diasiMyExamSpace";
+
+function getMyExams() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(MY_EXAMS_KEY));
+    return Array.isArray(saved) ? saved : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function saveMyExams(exams) {
+  localStorage.setItem(MY_EXAMS_KEY, JSON.stringify(exams));
+}
+
+function getExamId(name) {
+  return normalizeExamName(name);
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+function getExamAccent(item) {
+  const group = item.closest(".group");
+
+  return (
+    getComputedStyle(item).getPropertyValue("--accent").trim() ||
+    (group && getComputedStyle(group).getPropertyValue("--accent").trim()) ||
+    "#18e6ff"
+  );
+}
+
+function isExamSaved(name) {
+  const id = getExamId(name);
+  return getMyExams().some(exam => exam.id === id);
+}
+
+function toggleMyExam(name, url, accent, button) {
+  const exams = getMyExams();
+  const id = getExamId(name);
+  const existingIndex = exams.findIndex(exam => exam.id === id);
+
+  if (existingIndex >= 0) {
+    exams.splice(existingIndex, 1);
+    button.textContent = "＋ Add to My Exam Space";
+    button.classList.remove("saved");
+  } else {
+    exams.push({
+      id,
+      name,
+      url,
+      accent
+    });
+
+    button.textContent = "✓ Added to My Exam Space";
+    button.classList.add("saved");
+  }
+
+  saveMyExams(exams);
+}
+
+
+// ======================================
 // EXAM BUTTON CLICK SYSTEM
 // ======================================
 
@@ -487,60 +560,128 @@ document.querySelectorAll(".exam").forEach(item => {
 
   if (!btn || !detail || !nameElement) return;
 
+  const examName = nameElement.textContent.trim();
+
+  // Give every exam a direct link
+  if (!item.id) {
+    item.id = "exam-" + getExamId(examName);
+  }
+
+  const examURL =
+    window.location.pathname.split("/").pop() +
+    "#" + item.id;
+
   btn.addEventListener("click", () => {
 
     const wasOpen = item.classList.contains("open");
 
-    // Close other exams
     document.querySelectorAll(".exam.open").forEach(openItem => {
       openItem.classList.remove("open");
     });
 
     if (wasOpen) return;
 
-    const examName = nameElement.textContent.trim();
     const links = examResources[normalizeExamName(examName)];
 
     item.classList.add("open");
 
-    if (!links) {
-      detail.innerHTML = `
-        <p class="detail-note">
-          Official resources for ${examName} are being verified.
-        </p>
-      `;
-      return;
-    }
+    const saved = isExamSaved(examName);
 
-    detail.innerHTML = `
-      <p class="detail-note">
-        Official Resources — ${examName}
-      </p>
-
-      <div class="detail-links">
-        <a href="${links.website}" target="_blank" rel="noopener">
-          Official Website
-        </a>
-
-        <a href="${links.syllabus}" target="_blank" rel="noopener">
-          Official Syllabus / Exam Scheme
-        </a>
-
-        <a href="${links.notification}" target="_blank" rel="noopener">
-          Official Notification
-        </a>
-
-        <a href="${links.papers}" target="_blank" rel="noopener">
-          Previous Papers / Archive
-        </a>
-
-        <a href="${links.apply}" target="_blank" rel="noopener">
-          Apply Online
-        </a>
+    const saveButton = `
+      <div class="exam-save-row">
+        <button
+          type="button"
+          class="exam-save-btn ${saved ? "saved" : ""}"
+          data-exam-save
+        >
+          ${saved ? "✓ Added to My Exam Space" : "＋ Add to My Exam Space"}
+        </button>
       </div>
     `;
 
+    let resourceHTML = "";
+
+    if (links) {
+      resourceHTML = `
+        <p class="detail-note">
+          Official Resources — ${escapeHTML(examName)}
+        </p>
+
+        <div class="detail-links">
+          <a href="${links.website}" target="_blank" rel="noopener">
+            Official Website
+          </a>
+
+          <a href="${links.syllabus}" target="_blank" rel="noopener">
+            Official Syllabus / Exam Scheme
+          </a>
+
+          <a href="${links.notification}" target="_blank" rel="noopener">
+            Official Notification
+          </a>
+
+          <a href="${links.papers}" target="_blank" rel="noopener">
+            Previous Papers / Archive
+          </a>
+
+          <a href="${links.apply}" target="_blank" rel="noopener">
+            Apply Online
+          </a>
+        </div>
+      `;
+    } else {
+      resourceHTML = `
+        <p class="detail-note">
+          Official resources for ${escapeHTML(examName)} are being verified.
+        </p>
+      `;
+    }
+
+    detail.innerHTML = saveButton + resourceHTML;
+
+    const saveBtn = detail.querySelector("[data-exam-save]");
+
+    saveBtn.addEventListener("click", event => {
+      event.preventDefault();
+      event.stopPropagation();
+
+      toggleMyExam(
+        examName,
+        examURL,
+        getExamAccent(item),
+        saveBtn
+      );
+    });
+
   });
+
+});
+
+
+// ======================================
+// OPEN EXAM DIRECTLY FROM MY EXAM SPACE
+// ======================================
+
+window.addEventListener("load", () => {
+
+  if (!window.location.hash) return;
+
+  const target = document.querySelector(window.location.hash);
+
+  if (!target || !target.classList.contains("exam")) return;
+
+  const button = target.querySelector(".exam-btn");
+
+  if (button) {
+    button.click();
+
+    setTimeout(() => {
+      target.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }, 250);
+  }
 
 });
 
@@ -592,7 +733,6 @@ if (searchInput) {
   });
 
 }
-
 
 </script>
 </body>

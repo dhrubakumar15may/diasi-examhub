@@ -1,0 +1,2009 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d12">
+
+<title>Defence & Uniformed Services Exams | DIASI EXAMHUB</title>
+
+<meta name="description" content="Explore Indian Army, Navy, Air Force, Coast Guard, CAPF, Assam Rifles, DRDO and defence civilian recruitment examinations with DIASI EXAMHUB.">
+
+<meta name="keywords" content="Defence Exams, Indian Army Recruitment, Indian Navy Recruitment, Air Force, Agniveer, AFCAT, CAPF, SSC GD, Coast Guard, DRDO, Defence Jobs">
+
+<style>
+:root {
+  --bg: #080d12;
+  --surface: #101923;
+  --surface2: #152230;
+  --border: rgba(255,255,255,.09);
+  --text: #edf4f8;
+  --muted: #9aabb9;
+  --gold: #e8bd62;
+  --cyan: #39d9e8;
+  --green: #8bcf76;
+  --blue: #63aaff;
+  --purple: #b99aff;
+  --orange: #ffad70;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(48,105,88,.13), transparent 35%),
+    radial-gradient(ellipse at 90% 10%, rgba(42,103,150,.12), transparent 35%),
+    var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* HEADER */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,13,18,.94);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  color: #fff;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+.header-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  max-width: 1200px;
+  margin: 35px auto 25px;
+  padding: 65px 6%;
+  border: 1px solid rgba(232,189,98,.2);
+  border-radius: 25px;
+  background:
+    linear-gradient(115deg, rgba(14,34,32,.97), rgba(12,24,38,.94)),
+    var(--surface);
+}
+
+.hero::before {
+  content: "DEFENCE";
+  position: absolute;
+  right: -15px;
+  bottom: -30px;
+  font-size: clamp(65px, 13vw, 155px);
+  font-weight: 900;
+  color: rgba(255,255,255,.035);
+  letter-spacing: 5px;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 7px 13px;
+  border: 1px solid rgba(232,189,98,.4);
+  border-radius: 30px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 62px);
+  line-height: 1.12;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: #b7c7d1;
+  font-size: 15px;
+  max-width: 650px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 19px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .7px;
+  transition: .25s;
+}
+
+.hero-btn.primary {
+  background: var(--gold);
+  color: #15130d;
+}
+
+.hero-btn.secondary {
+  border: 1px solid rgba(255,255,255,.22);
+  color: #fff;
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* PAGE WRAPPER */
+
+.page-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 5% 55px;
+}
+
+/* SEARCH */
+
+.search-section {
+  margin: 28px 0;
+}
+
+.search-label {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 17px 20px 17px 48px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  outline: none;
+  background: var(--surface);
+  color: white;
+  font-size: 14px;
+  transition: .25s;
+}
+
+.search-box input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(232,189,98,.08);
+}
+
+.search-icon {
+  position: absolute;
+  left: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 17px;
+}
+
+.search-empty {
+  display: none;
+  padding: 25px;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+/* QUICK NAVIGATION */
+
+.quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0 45px;
+}
+
+.quick-nav a {
+  padding: 8px 13px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.035);
+  color: #c5d2dc;
+  font-size: 11px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.quick-nav a:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* GROUP SECTION */
+
+.exam-group {
+  --accent: var(--gold);
+  margin: 35px 0;
+  border: 1px solid var(--border);
+  border-radius: 19px;
+  overflow: hidden;
+  background: rgba(16,25,35,.75);
+  scroll-margin-top: 90px;
+}
+
+.exam-group.army { --accent: #9acb70; }
+.exam-group.navy { --accent: #59aaff; }
+.exam-group.airforce { --accent: #55d8ed; }
+.exam-group.coastguard { --accent: #44d6ce; }
+.exam-group.capf { --accent: #b99aff; }
+.exam-group.otherforces { --accent: #ffad70; }
+.exam-group.technical { --accent: #e8bd62; }
+
+.group-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background:
+    linear-gradient(105deg, color-mix(in srgb, var(--accent) 12%, transparent), transparent 75%);
+  border-bottom: 1px solid var(--border);
+}
+
+.group-number {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: color-mix(in srgb, var(--accent) 17%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.group-heading-text {
+  flex: 1;
+}
+
+.group-tag {
+  display: block;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+.group-heading h2 {
+  font-size: clamp(19px, 3vw, 27px);
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.group-heading p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.group-icon {
+  font-size: 35px;
+  opacity: .9;
+}
+
+/* EXAM ACCORDION */
+
+.exam-list {
+  padding: 12px;
+}
+
+.exam-card {
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  margin: 9px 0;
+  overflow: hidden;
+  background: rgba(255,255,255,.018);
+  transition: border-color .2s;
+}
+
+.exam-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.exam-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 17px;
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.exam-name {
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.exam-arrow {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+  color: var(--accent);
+  font-size: 19px;
+}
+
+.exam-toggle[aria-expanded="true"] .exam-name {
+  color: var(--accent);
+}
+
+.exam-detail {
+  display: none;
+  padding: 0 17px 18px;
+}
+
+.exam-detail.active {
+  display: block;
+}
+
+.detail-content {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.detail-block {
+  margin: 13px 0;
+}
+
+.detail-block h4 {
+  color: var(--accent);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.detail-block p {
+  color: #b5c3ce;
+  font-size: 12px;
+}
+
+.official-link {
+  display: inline-block;
+  color: var(--cyan);
+  font-weight: 800;
+  border-bottom: 1px dashed currentColor;
+  padding: 3px 0;
+}
+
+.detail-warning {
+  padding: 12px;
+  border-radius: 9px;
+  background: rgba(232,189,98,.07);
+  border: 1px solid rgba(232,189,98,.18);
+  color: #d9c99f;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+/* IMPORTANT INFORMATION */
+
+.important-section,
+.portal-section {
+  margin: 55px 0;
+}
+
+.important-heading,
+.portal-heading {
+  margin-bottom: 22px;
+}
+
+.important-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.important-icon {
+  font-size: 30px;
+}
+
+.important-heading h2,
+.portal-heading h2 {
+  font-size: clamp(22px, 4vw, 30px);
+}
+
+.important-grid,
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.important-card {
+  padding: 19px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.important-card h3 {
+  font-size: 13px;
+  margin-bottom: 7px;
+  color: var(--gold);
+}
+
+.important-card p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* OFFICIAL PORTAL CARDS */
+
+.portal-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.portal-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: .25s;
+}
+
+.portal-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  background: var(--surface2);
+}
+
+.portal-card > span {
+  font-size: 25px;
+}
+
+.portal-card div {
+  flex: 1;
+}
+
+.portal-card h3 {
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.portal-card p {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.portal-card b {
+  color: var(--gold);
+  font-size: 18px;
+}
+
+/* FOOTER */
+
+.page-footer {
+  padding: 42px 5% 22px;
+  text-align: center;
+  background: #060a0e;
+  border-top: 1px solid var(--border);
+}
+
+.footer-brand {
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.footer-brand span {
+  color: var(--gold);
+}
+
+.page-footer > p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.footer-note {
+  max-width: 700px;
+  margin: 15px auto !important;
+}
+
+.back-home {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 10px 17px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.copyright {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: #71808d;
+  font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+  .header-inner {
+    padding: 13px 5%;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .header-label {
+    font-size: 8px;
+  }
+
+  .hero {
+    margin: 18px 12px;
+    padding: 42px 23px;
+    border-radius: 17px;
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+
+  .page-container {
+    padding: 0 12px 40px;
+  }
+
+  .group-heading {
+    padding: 18px 14px;
+    gap: 11px;
+  }
+
+  .group-number {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+
+  .group-icon {
+    font-size: 25px;
+  }
+
+  .group-heading p {
+    font-size: 11px;
+  }
+
+  .exam-list {
+    padding: 8px;
+  }
+
+  .exam-toggle {
+    padding: 14px 12px;
+  }
+
+  .exam-name {
+    font-size: 12px;
+  }
+
+  .important-grid,
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-nav {
+    gap: 7px;
+    margin-bottom: 30px;
+  }
+
+  .quick-nav a {
+    font-size: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">DIASI <span>EXAMHUB</span></a>
+    <div class="header-label">DEFENCE CAREER RESOURCE LIBRARY</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+
+    <span class="hero-tag">DEFENCE • SECURITY • UNIFORMED SERVICES</span>
+
+    <h1>
+      DEFENCE &<br>
+      <span>UNIFORMED SERVICES</span>
+    </h1>
+
+    <p>
+      Explore recruitment examinations and career opportunities
+      across the Indian Army, Navy, Air Force, Coast Guard,
+      Central Armed Police Forces and Defence organisations.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#exam-directory" class="hero-btn primary">
+        EXPLORE EXAMS ↓
+      </a>
+
+      <a href="#official-portals" class="hero-btn secondary">
+        OFFICIAL WEBSITES ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<main class="page-container" id="exam-directory">
+
+  <section class="search-section">
+    <label class="search-label" for="examSearch">
+      SEARCH DEFENCE EXAMS & RECRUITMENT
+    </label>
+
+    <div class="search-box">
+      <span class="search-icon">⌕</span>
+      <input
+        type="search"
+        id="examSearch"
+        placeholder="Search Army, Navy, Agniveer, AFCAT, SSC GD, DRDO..."
+        autocomplete="off"
+      >
+    </div>
+
+    <div class="search-empty" id="searchEmpty">
+      No matching exams found. Try another keyword.
+    </div>
+  </section>
+
+  <!-- QUICK NAVIGATION -->
+
+  <nav class="quick-nav" aria-label="Defence exam categories">
+    <a href="#army">01 Army</a>
+    <a href="#navy">02 Navy</a>
+    <a href="#airforce">03 Air Force</a>
+    <a href="#coastguard">04 Coast Guard</a>
+    <a href="#capf">05 CAPF</a>
+    <a href="#otherforces">06 Other Forces</a>
+    <a href="#technical">07 Technical & Civilian</a>
+  </nav>
+
+
+  <!-- =====================================================
+       GROUP 01 : INDIAN ARMY
+  ===================================================== -->
+
+  <section class="exam-group army" id="army">
+
+    <div class="group-heading">
+
+      <div class="group-number">01</div>
+
+      <div class="group-heading-text">
+        <span class="group-tag">LAND DEFENCE FORCE</span>
+        <h2>Indian Army</h2>
+        <p>Explore soldier, officer, technical and other Army entry opportunities.</p>
+      </div>
+
+      <div class="group-icon">🪖</div>
+
+    </div>
+
+    <div class="exam-list">
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Agniveer General Duty (GD)</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="General Duty recruitment under the Agnipath scheme. Candidates must meet the educational, age, physical and medical conditions stated in the current notification."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Agniveer Technical</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Technical entry under the Agnipath scheme for candidates with the prescribed science and mathematics qualifications. Exact subject and marks requirements are notification-specific."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Agniveer Office Assistant / Store Keeper Technical</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Clerical and store-management related Agniveer entry. Educational subjects, marks, typing or other requirements must be checked in the current notification."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Agniveer Tradesmen</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Tradesman entry under the Agnipath scheme. The required educational qualification may differ by trade and category."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">10+2 Technical Entry Scheme (TES)</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Officer-entry pathway for eligible 10+2 candidates with the prescribed Physics, Chemistry and Mathematics background. Shortlisting, SSB and medical requirements are governed by the official notification."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Technical Graduate Course (TGC)</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Technical officer-entry opportunity for eligible engineering graduates in notified disciplines. Selection generally involves shortlisting, SSB assessment and medical examination."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Short Service Commission (Technical)</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Technical officer-entry opportunity for eligible engineering graduates. Vacancies, disciplines and entry details are announced through official notifications."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Army JAG Entry</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Judge Advocate General officer-entry route for eligible law graduates meeting the prescribed academic, age and other conditions."></div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       GROUP 02 : INDIAN NAVY
+  ===================================================== -->
+
+  <section class="exam-group navy" id="navy">
+
+    <div class="group-heading">
+
+      <div class="group-number">02</div>
+
+      <div class="group-heading-text">
+        <span class="group-tag">MARITIME DEFENCE FORCE</span>
+        <h2>Indian Navy</h2>
+        <p>Explore Agniveer, officer, technical and civilian Navy opportunities.</p>
+      </div>
+
+      <div class="group-icon">⚓</div>
+
+    </div>
+
+    <div class="exam-list">
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Agniveer SSR</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Senior Secondary Recruit entry under the Agnipath scheme. Prescribed subjects, marks, age and medical standards are specified in the current Navy notification."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Agniveer MR</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Matric Recruit entry under the Agnipath scheme for eligible candidates meeting the notified Class 10, age and medical requirements."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">10+2 B.Tech Cadet Entry</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Officer-entry pathway for eligible 10+2 candidates with the prescribed Physics, Chemistry and Mathematics background. Shortlisting and SSB requirements are stated in the official advertisement."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Indian Navy SSC Officer Entry</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Short Service Commission officer recruitment in branches such as Executive, Technical and Education, depending on notified vacancies and qualifications."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Indian Navy Officer Entry</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Officer recruitment through different notified entry schemes. Eligibility, branch, educational requirements and selection stages vary by entry type."></div>
+      </article>
+
+      <article class="exam-card">
+        <button class="exam-toggle" aria-expanded="false">
+          <span class="exam-name">Indian Navy Civilian Recruitment</span>
+          <span class="exam-arrow">＋</span>
+        </button>
+        <div class="exam-detail" data-description="Civilian recruitment may include technical, administrative, tradesman and other support positions. These are civilian jobs and are separate from uniformed Navy entries."></div>
+      </article>
+
+    </div>
+  </section>
+
+
+
+<!-- ==========================================
+     GROUP 03: INDIAN AIR FORCE
+========================================== -->
+
+<section class="exam-group airforce" id="airforce">
+
+  <div class="group-heading">
+    <span class="group-number">03</span>
+    <div>
+      <h2>Indian Air Force</h2>
+      <p>Explore Air Force officer, Agniveervayu and other recruitment opportunities.</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <article class="exam-card" data-search="agniveervayu indian air force science subjects">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Agniveervayu – Science Subjects</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Indian Air Force Agniveervayu recruitment for candidates from eligible science backgrounds. Educational subjects, age, medical standards and selection stages are specified in each official notification.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="agniveervayu other than science subjects">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Agniveervayu – Other Than Science Subjects</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Agniveervayu entry for eligible candidates from non-science educational backgrounds. Check the current notification for accepted qualifications, subject requirements and selection procedure.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="afcat air force common admission test">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Air Force Common Admission Test (AFCAT)</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="AFCAT is an officer-entry examination for eligible branches of the Indian Air Force. Branch-wise educational qualifications, age limits and selection stages are published in the official notification.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="ncc special entry air force">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>NCC Special Entry – Flying Branch</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Eligible NCC Air Wing Senior Division C certificate holders may apply for the Flying Branch through the notified NCC Special Entry route. Check the current AFCAT notification for requirements and application details.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="indian air force civilian recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Indian Air Force Civilian Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Civilian vacancies may include administrative, technical and support posts. Recruitment method, qualifications and application instructions depend on the specific vacancy notification.">
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     GROUP 04: INDIAN COAST GUARD
+========================================== -->
+
+<section class="exam-group coastguard" id="coastguard">
+
+  <div class="group-heading">
+    <span class="group-number">04</span>
+    <div>
+      <h2>Indian Coast Guard</h2>
+      <p>Explore Navik, Yantrik and Assistant Commandant recruitment.</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <article class="exam-card" data-search="coast guard navik general duty gd">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Coast Guard Navik – General Duty (GD)</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Navik GD is an enrolled personnel entry in the Indian Coast Guard. Educational qualifications, age, medical standards and selection stages are determined by the recruitment notification.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="coast guard navik domestic branch db">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Coast Guard Navik – Domestic Branch (DB)</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Navik DB recruitment is for eligible candidates meeting the educational and other conditions mentioned in the official notification.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="coast guard yantrik mechanical electrical electronics">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Coast Guard Yantrik</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Yantrik recruitment is for eligible technical diploma holders in notified engineering disciplines such as Mechanical, Electrical or Electronics. Exact diploma requirements must be checked in the current notification.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="coast guard assistant commandant officer">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Assistant Commandant – Officer Entry</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Assistant Commandant is an officer-level entry in the Indian Coast Guard. General Duty, Technical and other branches may be notified separately with specific degree, age and selection requirements.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="coast guard civilian recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Indian Coast Guard Civilian Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="The Indian Coast Guard may recruit civilian staff for technical, administrative and support roles. Vacancies and selection methods vary by post.">
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     GROUP 05: CAPF & PARAMILITARY FORCES
+========================================== -->
+
+<section class="exam-group capf" id="capf">
+
+  <div class="group-heading">
+    <span class="group-number">05</span>
+    <div>
+      <h2>CAPF & Paramilitary Forces</h2>
+      <p>Explore Central Armed Police Forces recruitment and uniformed service opportunities.</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <!-- SSC GD -->
+
+    <article class="exam-card" data-search="ssc gd constable bs f crpf cisf itbp ssb ssf">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>SSC GD Constable</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="SSC GD Constable recruitment may cover vacancies in BSF, CISF, CRPF, ITBP, SSB, SSF and Assam Rifles, as specified in the notification. Eligibility, age relaxation, physical standards and selection stages must be checked in the official notice.">
+      </div>
+    </article>
+
+    <!-- BSF -->
+
+    <article class="exam-card" data-search="border security force bsf constable tradesman head constable asi si">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Border Security Force (BSF) Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="BSF recruitment may include Constable, Tradesman, Head Constable, Assistant Sub-Inspector and other notified posts. Some vacancies are filled through SSC or other recruiting agencies.">
+      </div>
+    </article>
+
+    <!-- CRPF -->
+
+    <article class="exam-card" data-search="central reserve police force crpf constable tradesman asi si">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Central Reserve Police Force (CRPF) Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="CRPF recruits for various posts including Constable, Tradesman, Technical, Head Constable, ASI and other notified roles. Recruitment routes and qualifications vary by post.">
+      </div>
+    </article>
+
+    <!-- CISF -->
+
+    <article class="exam-card" data-search="central industrial security force cisf constable fire tradesman head constable asi si">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Central Industrial Security Force (CISF) Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="CISF recruitment may include Constable, Fire, Tradesman, Head Constable, ASI, Sub-Inspector and other posts. Check the official notification for post-wise eligibility and selection details.">
+      </div>
+    </article>
+
+    <!-- ITBP -->
+
+    <article class="exam-card" data-search="indo tibetan border police itbp constable head constable asi si">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Indo-Tibetan Border Police (ITBP) Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="ITBP recruitment may include Constable, Head Constable, ASI, Sub-Inspector, technical and other posts. Qualifications and physical requirements differ by vacancy.">
+      </div>
+    </article>
+
+    <!-- SSB -->
+
+    <article class="exam-card" data-search="sashastra seema bal ssb constable head constable asi si">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Sashastra Seema Bal (SSB) Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="SSB recruitment may include Constable, Head Constable, ASI, Sub-Inspector and other technical or non-technical posts. Recruitment conditions depend on the official vacancy notice.">
+      </div>
+    </article>
+
+    <!-- CAPF AC -->
+
+    <article class="exam-card" data-search="upsc capf assistant commandant ac examination">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>UPSC CAPF Assistant Commandant (AC) Examination</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="UPSC conducts the Central Armed Police Forces Assistant Commandant examination for officer-level recruitment. The examination may cover BSF, CRPF, CISF, ITBP and SSB. Degree, age, physical standards and selection stages are given in the UPSC notification.">
+      </div>
+    </article>
+
+    <!-- CISF ASI -->
+
+    <article class="exam-card" data-search="cisf asi executive departmental recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>CISF ASI – Executive (Departmental)</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="CISF may conduct departmental recruitment for eligible serving personnel to ASI Executive posts when notified. This is not a general open-entry examination; check the relevant official notice.">
+      </div>
+    </article>
+
+    <!-- Other CAPF -->
+
+    <article class="exam-card" data-search="capf head constable ministerial stenographer recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>CAPF Ministerial & Stenographer Posts</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Various forces may notify Head Constable Ministerial, Stenographer, ASI Stenographer and related posts. Typing or shorthand tests may apply depending on the post.">
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     GROUP 06: ASSAM RIFLES & OTHER FORCES
+========================================== -->
+
+<section class="exam-group otherforces" id="otherforces">
+
+  <div class="group-heading">
+    <span class="group-number">06</span>
+    <div>
+      <h2>Assam Rifles & Other Forces</h2>
+      <p>Explore other central uniformed services and specialised recruitment opportunities.</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <article class="exam-card" data-search="assam rifles rifleman riflewoman general duty gd">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Assam Rifles – Rifleman / Riflewoman GD</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Assam Rifles GD vacancies may be filled through SSC GD or other notified recruitment processes. Check the relevant notification for eligibility, force allocation and selection details.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="assam rifles technical tradesman recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Assam Rifles – Technical & Tradesman</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Assam Rifles may recruit technical and tradesman personnel for different trades. Educational qualifications, trade tests and other conditions depend on the vacancy notification.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="assam rifles clerk administrative recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Assam Rifles – Clerk & Administrative Posts</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Clerical and administrative vacancies may be announced from time to time. Check the official recruitment notice for post availability, typing requirements and qualifications.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="ssf secretariat security force constable gd">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Secretariat Security Force (SSF) – Constable GD</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="SSF Constable GD vacancies may be included in SSC GD recruitment notifications. Check the current SSC notice for vacancy details and force allocation.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="nia national investigation agency recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>National Investigation Agency (NIA) Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="NIA recruits for different posts through notifications, deputation and other specified recruitment routes. There is no single common NIA entrance examination for all posts.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="nsg national security guard recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>National Security Guard (NSG) Opportunities</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Many NSG operational opportunities are filled through deputation from eligible forces and services. It is not a general open-entry examination for all candidates. Check official notices for available civilian or other posts.">
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     GROUP 07: DEFENCE TECHNICAL & CIVILIAN
+========================================== -->
+
+<section class="exam-group technical" id="technical">
+
+  <div class="group-heading">
+    <span class="group-number">07</span>
+    <div>
+      <h2>Defence Technical & Civilian Careers</h2>
+      <p>Explore research, engineering, technical and civilian opportunities connected with India's defence sector.</p>
+    </div>
+  </div>
+
+  <div class="exam-list">
+
+    <article class="exam-card" data-search="drdo ceptam recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>DRDO CEPTAM Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="DRDO CEPTAM conducts recruitment for notified technical and administrative posts. Post-wise qualifications and selection procedures are published in the official advertisement.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="drdo senior technical assistant b sta b">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>DRDO Senior Technical Assistant-B</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Senior Technical Assistant-B is a technical post recruited through notified DRDO recruitment processes. Relevant diploma or degree disciplines and other eligibility conditions depend on the advertisement.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="drdo technician a recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>DRDO Technician-A</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Technician-A is a technical support post in DRDO. Required ITI trade, educational qualification and selection stages are specified in the official recruitment notice.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="drdo scientist b rac gate">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>DRDO Scientist-B Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="DRDO Scientist-B recruitment is handled through the Recruitment and Assessment Centre (RAC). GATE scores and other selection methods may apply according to the relevant notification and discipline.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="defence civilian recruitment ministry of defence">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Ministry of Defence – Civilian Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Various defence establishments may recruit civilian staff for administrative, technical, clerical and support roles. Recruitment authority and application process vary by post.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="indian army civilian recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Indian Army – Civilian Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="The Indian Army and its establishments may announce civilian vacancies such as clerical, technical and support posts. Follow the specific official vacancy notice for application details.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="indian navy civilian recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Indian Navy – Civilian Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Indian Navy civilian recruitment may include trades, technical, administrative and support posts. Qualifications and selection methods depend on the notified vacancy.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="indian air force civilian recruitment">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Indian Air Force – Civilian Recruitment</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Civilian vacancies in the Indian Air Force may include technical, clerical and support positions. Check the official notice for recruitment details and application instructions.">
+      </div>
+    </article>
+
+    <article class="exam-card" data-search="defence psu jobs bel hal bdl mdl grse engineering">
+      <button class="exam-toggle" aria-expanded="false">
+        <span>Defence PSU & Engineering Careers</span>
+        <span class="toggle-icon">＋</span>
+      </button>
+      <div class="exam-detail"
+        data-description="Defence-related public sector companies such as BEL, HAL, BDL, MDL and GRSE recruit engineers, technicians, apprentices and other civilian employees. These are company jobs, not uniformed military recruitment.">
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     IMPORTANT RECRUITMENT INFORMATION
+========================================== -->
+
+<section class="important-section" id="important-information">
+
+  <div class="section-heading">
+    <h2>Important Recruitment Information</h2>
+    <p>Check these points before applying for any defence or uniformed service vacancy.</p>
+  </div>
+
+  <div class="important-grid">
+
+    <div class="important-card">
+      <h3>🎓 Educational Qualification</h3>
+      <p>Posts may require Madhyamik, Higher Secondary, ITI, Diploma, Graduation or a specific professional degree. Always check the post-wise eligibility.</p>
+    </div>
+
+    <div class="important-card">
+      <h3>📅 Age Limit</h3>
+      <p>Age criteria differ by post and recruitment authority. Category-wise relaxation is available only as specified in the official notification.</p>
+    </div>
+
+    <div class="important-card">
+      <h3>🏃 Physical Standards</h3>
+      <p>Some uniformed posts require physical measurements, fitness tests and medical examinations. Standards vary across forces and categories.</p>
+    </div>
+
+    <div class="important-card">
+      <h3>📝 Selection Process</h3>
+      <p>Selection may include a written examination, computer-based test, physical test, skill or trade test, interview, document verification or medical examination.</p>
+    </div>
+
+    <div class="important-card">
+      <h3>📢 Official Notifications</h3>
+      <p>Vacancies, dates, eligibility, fees and selection rules can change. Read the latest official notification before submitting an application.</p>
+    </div>
+
+    <div class="important-card">
+      <h3>⚠️ Avoid Fake Websites</h3>
+      <p>Use official recruitment portals only. Do not trust unofficial agents or anyone promising guaranteed selection in exchange for money.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     OFFICIAL RECRUITMENT WEBSITES
+========================================== -->
+
+<section class="portal-section" id="official-portals">
+
+  <div class="section-heading">
+    <h2>Official Recruitment Websites</h2>
+    <p>Visit official portals for notifications, applications and recruitment updates.</p>
+  </div>
+
+  <div class="portal-grid">
+
+    <a class="portal-card" href="https://joinindianarmy.nic.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Indian Army</h3>
+      <p>Army recruitment and career notifications</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://www.joinindiannavy.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Indian Navy</h3>
+      <p>Navy officer and Agniveer recruitment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://agnipathvayu.cdac.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Indian Air Force – Agniveervayu</h3>
+      <p>Agniveervayu recruitment portal</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://afcat.cdac.in/" target="_blank" rel="noopener noreferrer">
+      <h3>AFCAT</h3>
+      <p>Air Force officer-entry examination</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://joinindiancoastguard.cdac.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Indian Coast Guard</h3>
+      <p>Navik, Yantrik and officer recruitment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>UPSC</h3>
+      <p>CAPF Assistant Commandant examination</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://ssc.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Staff Selection Commission</h3>
+      <p>SSC GD and other central recruitment exams</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://rectt.bsf.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Border Security Force</h3>
+      <p>BSF recruitment portal</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://rect.crpf.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>CRPF</h3>
+      <p>Central Reserve Police Force recruitment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://cisfrectt.cisf.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>CISF</h3>
+      <p>Central Industrial Security Force recruitment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://recruitment.itbpolice.nic.in/" target="_blank" rel="noopener noreferrer">
+      <h3>ITBP</h3>
+      <p>Indo-Tibetan Border Police recruitment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://ssbrectt.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>SSB</h3>
+      <p>Sashastra Seema Bal recruitment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://www.assamrifles.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Assam Rifles</h3>
+      <p>Assam Rifles recruitment information</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://drdo.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>DRDO</h3>
+      <p>Defence research and technical careers</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://rac.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>DRDO RAC</h3>
+      <p>Scientist recruitment and assessment</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://nia.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>NIA</h3>
+      <p>National Investigation Agency</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://nsg.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>NSG</h3>
+      <p>National Security Guard information</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://mod.gov.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Ministry of Defence</h3>
+      <p>Defence ministry and official updates</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+    <a class="portal-card" href="https://indianairforce.nic.in/" target="_blank" rel="noopener noreferrer">
+      <h3>Indian Air Force</h3>
+      <p>Air Force information and civilian updates</p>
+      <span>VISIT OFFICIAL WEBSITE ↗</span>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="site-footer">
+
+  <div class="footer-content">
+
+    <h2>DIASI EXAMHUB</h2>
+
+    <p>
+      Explore Opportunities. Prepare with Confidence.
+      Build Your Future.
+    </p>
+
+    <div class="footer-links">
+      <a href="index.html">HOME</a>
+      <a href="#exam-directory">EXAM DIRECTORY</a>
+      <a href="#official-portals">OFFICIAL WEBSITES</a>
+    </div>
+
+    <p class="footer-note">
+      DIASI EXAMHUB is an independent educational information platform.
+      It is not affiliated with any government department or recruitment agency.
+      Always verify recruitment details through official notifications.
+    </p>
+
+    <p class="copyright">
+      © 2026 DIASI EXAMHUB. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+
+<!-- ==========================================
+     JAVASCRIPT: ACCORDION + SEARCH
+========================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* =================================
+     ACCORDION SYSTEM
+  ================================= */
+
+  const examCards = document.querySelectorAll(".exam-card");
+
+  function getOfficialPortal(groupId, examName) {
+
+    const name = examName.toLowerCase();
+
+    if (name.includes("civilian")) {
+
+      if (groupId === "army") {
+        return {
+          label: "Indian Army Official Website",
+          url: "https://joinindianarmy.nic.in/"
+        };
+      }
+
+      if (groupId === "navy") {
+        return {
+          label: "Indian Navy Official Website",
+          url: "https://www.joinindiannavy.gov.in/"
+        };
+      }
+
+      if (groupId === "airforce") {
+        return {
+          label: "Indian Air Force Official Website",
+          url: "https://indianairforce.nic.in/"
+        };
+      }
+    }
+
+    if (groupId === "army") {
+      return {
+        label: "Indian Army Recruitment Portal",
+        url: "https://joinindianarmy.nic.in/"
+      };
+    }
+
+    if (groupId === "navy") {
+      return {
+        label: "Indian Navy Recruitment Portal",
+        url: "https://www.joinindiannavy.gov.in/"
+      };
+    }
+
+    if (groupId === "airforce") {
+
+      if (name.includes("afcat") || name.includes("ncc")) {
+        return {
+          label: "AFCAT Official Portal",
+          url: "https://afcat.cdac.in/"
+        };
+      }
+
+      return {
+        label: "Agniveervayu Official Portal",
+        url: "https://agnipathvayu.cdac.in/"
+      };
+    }
+
+    if (groupId === "coastguard") {
+      return {
+        label: "Indian Coast Guard Recruitment Portal",
+        url: "https://joinindiancoastguard.cdac.in/"
+      };
+    }
+
+    if (groupId === "capf") {
+
+      if (name.includes("assistant commandant")) {
+        return {
+          label: "UPSC Official Website",
+          url: "https://upsc.gov.in/"
+        };
+      }
+
+      if (name.includes("bsf")) {
+        return {
+          label: "BSF Recruitment Portal",
+          url: "https://rectt.bsf.gov.in/"
+        };
+      }
+
+      if (name.includes("crpf")) {
+        return {
+          label: "CRPF Recruitment Portal",
+          url: "https://rect.crpf.gov.in/"
+        };
+      }
+
+      if (name.includes("cisf")) {
+        return {
+          label: "CISF Recruitment Portal",
+          url: "https://cisfrectt.cisf.gov.in/"
+        };
+      }
+
+      if (name.includes("itbp")) {
+        return {
+          label: "ITBP Recruitment Portal",
+          url: "https://recruitment.itbpolice.nic.in/"
+        };
+      }
+
+      if (name.includes("ssb")) {
+        return {
+          label: "SSB Recruitment Portal",
+          url: "https://ssbrectt.gov.in/"
+        };
+      }
+
+      return {
+        label: "SSC Official Website",
+        url: "https://ssc.gov.in/"
+      };
+    }
+
+    if (groupId === "otherforces") {
+
+      if (name.includes("assam rifles")) {
+        return {
+          label: "Assam Rifles Official Website",
+          url: "https://www.assamrifles.gov.in/"
+        };
+      }
+
+      if (name.includes("nia")) {
+        return {
+          label: "NIA Official Website",
+          url: "https://nia.gov.in/"
+        };
+      }
+
+      if (name.includes("nsg")) {
+        return {
+          label: "NSG Official Website",
+          url: "https://nsg.gov.in/"
+        };
+      }
+
+      return {
+        label: "SSC Official Website",
+        url: "https://ssc.gov.in/"
+      };
+    }
+
+    if (groupId === "technical") {
+
+      if (name.includes("scientist")) {
+        return {
+          label: "DRDO RAC Official Website",
+          url: "https://rac.gov.in/"
+        };
+      }
+
+      if (name.includes("drdo")) {
+        return {
+          label: "DRDO Official Website",
+          url: "https://drdo.gov.in/"
+        };
+      }
+
+      if (name.includes("army")) {
+        return {
+          label: "Indian Army Official Website",
+          url: "https://joinindianarmy.nic.in/"
+        };
+      }
+
+      if (name.includes("navy")) {
+        return {
+          label: "Indian Navy Official Website",
+          url: "https://www.joinindiannavy.gov.in/"
+        };
+      }
+
+      if (name.includes("air force")) {
+        return {
+          label: "Indian Air Force Official Website",
+          url: "https://indianairforce.nic.in/"
+        };
+      }
+
+      return {
+        label: "Ministry of Defence Official Website",
+        url: "https://mod.gov.in/"
+      };
+    }
+
+    return {
+      label: "Official Recruitment Information",
+      url: "https://mod.gov.in/"
+    };
+
+  }
+
+
+  examCards.forEach(function (card) {
+
+    const button = card.querySelector(".exam-toggle");
+    const detail = card.querySelector(".exam-detail");
+
+    if (!button || !detail) return;
+
+    const icon = button.querySelector(".toggle-icon");
+
+    button.addEventListener("click", function () {
+
+      const isOpen =
+        button.getAttribute("aria-expanded") === "true";
+
+      /* Close all cards */
+
+      examCards.forEach(function (otherCard) {
+
+        const otherButton =
+          otherCard.querySelector(".exam-toggle");
+
+        const otherDetail =
+          otherCard.querySelector(".exam-detail");
+
+        const otherIcon = otherButton
+          ? otherButton.querySelector(".toggle-icon")
+          : null;
+
+        if (otherButton && otherDetail) {
+
+          otherButton.setAttribute("aria-expanded", "false");
+
+          otherDetail.classList.remove("active");
+          otherDetail.style.display = "none";
+
+          if (otherIcon) {
+            otherIcon.textContent = "＋";
+          }
+
+        }
+
+      });
+
+
+      /* Open selected card */
+
+      if (!isOpen) {
+
+        const description =
+          detail.getAttribute("data-description") || "";
+
+        const group = card.closest(".exam-group");
+
+        const groupId = group ? group.id : "";
+
+        const nameElement = button.querySelector("span");
+
+        const examName = nameElement
+          ? nameElement.textContent.trim()
+          : button.textContent.trim();
+
+        const portal =
+          getOfficialPortal(groupId, examName);
+
+        detail.replaceChildren();
+
+        const paragraph = document.createElement("p");
+        paragraph.textContent = description;
+
+        detail.appendChild(paragraph);
+
+        const link = document.createElement("a");
+
+        link.href = portal.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        link.textContent =
+          "VISIT " + portal.label.toUpperCase() + " ↗";
+
+        detail.appendChild(link);
+
+        button.setAttribute("aria-expanded", "true");
+
+        detail.classList.add("active");
+        detail.style.display = "block";
+
+        if (icon) {
+          icon.textContent = "－";
+        }
+
+      }
+
+    });
+
+  });
+
+
+  /* =================================
+     LIVE EXAM SEARCH SYSTEM
+  ================================= */
+
+  const searchInput =
+    document.getElementById("examSearch");
+
+  const searchEmpty =
+    document.getElementById("searchEmpty");
+
+  const groups =
+    document.querySelectorAll(".exam-group");
+
+
+  if (searchInput) {
+
+    searchInput.addEventListener("input", function () {
+
+      const query = searchInput.value
+        .toLowerCase()
+        .trim();
+
+      let totalMatches = 0;
+
+
+      groups.forEach(function (group) {
+
+        const cards =
+          group.querySelectorAll(".exam-card");
+
+        let groupMatches = 0;
+
+
+        cards.forEach(function (card) {
+
+          const searchText = (
+            card.textContent + " " +
+            (card.getAttribute("data-search") || "")
+          ).toLowerCase();
+
+          const matched =
+            searchText.includes(query);
+
+          card.style.display =
+            matched ? "" : "none";
+
+
+          if (matched) {
+
+            groupMatches++;
+            totalMatches++;
+
+          } else {
+
+            const button =
+              card.querySelector(".exam-toggle");
+
+            const detail =
+              card.querySelector(".exam-detail");
+
+            if (button && detail) {
+
+              button.setAttribute("aria-expanded", "false");
+
+              detail.classList.remove("active");
+              detail.style.display = "none";
+
+              const icon =
+                button.querySelector(".toggle-icon");
+
+              if (icon) {
+                icon.textContent = "＋";
+              }
+
+            }
+
+          }
+
+        });
+
+
+        group.style.display =
+          groupMatches > 0 ? "" : "none";
+
+      });
+
+
+      if (searchEmpty) {
+
+        searchEmpty.style.display =
+          totalMatches === 0 ? "block" : "none";
+
+      }
+
+    });
+
+  }
+
+});
+
+</script>
+
+
+<!-- ==========================================
+     END OF PAGE
+========================================== -->
+
+</main>
+
+</body>
+</html>

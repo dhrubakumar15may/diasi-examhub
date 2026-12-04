@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhrubakumar15may.github.io/diasi-examhub/sitemap.xml

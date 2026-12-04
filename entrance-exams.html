@@ -1,0 +1,1141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070709">
+
+<title>Entrance Exam Information | DIASI EXAMHUB</title>
+<meta name="description" content="Explore entrance exams after Class 10, Class 12 and Graduation, including engineering, medical, university and postgraduate admissions.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --bg:#070709;
+ --surface:#10131c;
+ --text:#f7f8fc;
+ --muted:#aeb6c8;
+ --pink:#ff4fa3;
+ --green:#39ff88;
+ --gold:#ffe838;
+ --orange:#ff9b45;
+ --violet:#c84bff;
+ --cyan:#18e6ff;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{
+ scroll-behavior:smooth;
+ scroll-padding-top:90px;
+}
+
+body{
+ font-family:'Space Grotesk',sans-serif;
+ color:var(--text);
+ background:
+ radial-gradient(ellipse at 5% 0%,#211329 0,transparent 36%),
+ radial-gradient(ellipse at 95% 35%,#102333 0,transparent 35%),
+ var(--bg);
+ line-height:1.6;
+}
+
+a{color:inherit;text-decoration:none}
+
+header{
+ position:sticky;
+ top:0;
+ z-index:20;
+ background:#070709ef;
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #292d39;
+}
+
+.nav{
+ max-width:1100px;
+ margin:auto;
+ padding:13px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+}
+
+.brand{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ font-weight:900;
+ font-family:'Audiowide',sans-serif;
+ font-size:14px;
+}
+
+.logo{
+ width:44px;
+ height:44px;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ color:var(--pink);
+ font-family:'Orbitron',sans-serif;
+ font-size:12px;
+ border:2px solid transparent;
+ background:
+ linear-gradient(#08080b,#08080b) padding-box,
+ linear-gradient(135deg,var(--pink),var(--violet),var(--cyan),var(--green),var(--gold)) border-box;
+ box-shadow:0 0 16px #18e6ff33;
+}
+
+.brand small{
+ display:block;
+ font-family:'Orbitron',sans-serif;
+ font-size:8px;
+ letter-spacing:2px;
+ color:var(--cyan);
+ margin-top:4px;
+}
+
+.back{
+ border:1px solid #18e6ff66;
+ border-radius:30px;
+ padding:8px 14px;
+ color:var(--cyan);
+ font-size:12px;
+ font-weight:600;
+ transition:.25s;
+}
+
+.back:hover{
+ background:#18e6ff12;
+ border-color:var(--cyan);
+}
+
+.hero{
+ text-align:center;
+ max-width:950px;
+ margin:auto;
+ padding:65px 20px 38px;
+}
+
+.eyebrow{
+ color:var(--cyan);
+ font-family:'Orbitron',sans-serif;
+ font-size:10px;
+ letter-spacing:3px;
+ font-weight:700;
+}
+
+h1{
+ font-family:'Audiowide',sans-serif;
+ font-size:clamp(29px,7vw,55px);
+ line-height:1.25;
+ margin:17px 0;
+ background:linear-gradient(100deg,#fff,var(--cyan),var(--pink));
+ color:transparent;
+ background-clip:text;
+ -webkit-background-clip:text;
+}
+
+.hero p{
+ max-width:700px;
+ margin:auto;
+ color:var(--muted);
+ font-size:14px;
+}
+
+.search-wrap{
+ max-width:570px;
+ margin:27px auto 0;
+ position:relative;
+}
+
+.search-wrap input{
+ width:100%;
+ padding:15px 18px 15px 47px;
+ background:#111722;
+ border:1px solid #394457;
+ border-radius:14px;
+ color:white;
+ outline:none;
+ font-family:'Space Grotesk',sans-serif;
+ font-size:14px;
+}
+
+.search-wrap input:focus{
+ border-color:var(--cyan);
+ box-shadow:0 0 18px #18e6ff22;
+}
+
+.search-wrap input::placeholder{
+ color:#929bad;
+}
+
+.search-icon{
+ position:absolute;
+ left:16px;
+ top:9px;
+ font-size:22px;
+ color:var(--cyan);
+}
+
+.quick{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:9px;
+ margin-top:21px;
+}
+
+.quick a{
+ border:1px solid #34394a;
+ background:#11141d;
+ padding:8px 13px;
+ border-radius:30px;
+ font-size:11px;
+ color:#dce4f3;
+ transition:.25s;
+}
+
+.quick a:hover{
+ border-color:var(--cyan);
+ color:var(--cyan);
+ transform:translateY(-2px);
+}
+
+.container{
+ max-width:1000px;
+ margin:auto;
+ padding:8px 20px 65px;
+}
+
+.group{
+ margin:36px 0;
+ scroll-margin-top:90px;
+ animation:rise .6s both;
+}
+
+.group-head{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ margin-bottom:15px;
+}
+
+.group-number{
+ width:42px;
+ height:42px;
+ flex-shrink:0;
+ border-radius:12px;
+ display:grid;
+ place-items:center;
+ font-family:'Orbitron',sans-serif;
+ font-size:13px;
+ font-weight:800;
+ color:var(--accent);
+ background:var(--badge);
+ border:1px solid var(--accent);
+}
+
+.group-title{
+ font-family:'Exo 2',sans-serif;
+ font-size:21px;
+ font-weight:900;
+ color:var(--accent);
+ line-height:1.3;
+}
+
+.group-sub{
+ font-family:'Orbitron',sans-serif;
+ font-size:9px;
+ color:var(--muted);
+ letter-spacing:1px;
+ margin-top:4px;
+}
+
+.exam-list{
+ border:1px solid var(--line);
+ border-radius:17px;
+ overflow:hidden;
+ background:linear-gradient(145deg,var(--panel),#0b0d13);
+ box-shadow:0 8px 30px #0003;
+}
+
+.exam{
+ border-bottom:1px solid var(--line);
+}
+
+.exam:last-child{border-bottom:0}
+
+.exam-btn{
+ width:100%;
+ padding:15px 17px;
+ background:transparent;
+ border:0;
+ color:var(--text);
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ text-align:left;
+ cursor:pointer;
+ transition:background .2s;
+}
+
+.exam-btn:hover{background:var(--hover)}
+
+.exam-name{
+ font-family:'Exo 2',sans-serif;
+ font-size:14px;
+ font-weight:800;
+}
+
+.exam-type{
+ display:block;
+ color:var(--muted);
+ font-size:11px;
+ margin-top:3px;
+}
+
+.arrow{
+ font-size:19px;
+ color:var(--accent);
+ transition:transform .25s;
+}
+
+.exam.open .arrow{transform:rotate(45deg)}
+
+.exam-detail{
+ display:none;
+ padding:2px 17px 17px;
+ background:#090b10;
+}
+
+.exam.open .exam-detail{
+ display:block;
+ animation:rise .25s;
+}
+
+.detail-note{
+ font-size:12px;
+ color:var(--muted);
+ margin:6px 0 12px;
+}
+
+.detail-links{
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+}
+
+.detail-links span{
+ border:1px solid var(--line);
+ border-radius:8px;
+ padding:7px 10px;
+ font-size:11px;
+ color:#e8edf7;
+}
+
+.detail-links span:before{
+ content:"› ";
+ color:var(--accent);
+ font-weight:bold;
+}
+
+.empty{
+ display:none;
+ text-align:center;
+ padding:35px;
+ color:var(--muted);
+}
+
+footer{
+ border-top:1px solid #252a38;
+ text-align:center;
+ padding:30px 15px;
+ color:var(--muted);
+ font-size:12px;
+}
+
+footer strong{color:var(--cyan)}
+
+@keyframes rise{
+ from{opacity:0;transform:translateY(13px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:600px){
+ .hero{padding-top:45px}
+ .group-title{font-size:18px}
+ .group-sub{font-size:8px}
+ .exam-btn{padding:14px}
+ .nav{padding:11px 14px}
+ .logo{width:40px;height:40px}
+ .brand{font-size:12px}
+}
+
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  animation-duration:.01ms!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="nav">
+
+ <a class="brand" href="index.html">
+  <span class="logo">D80</span>
+  <span>
+   DIASI EXAMHUB
+   <small>A DIVISION OF DIASI</small>
+  </span>
+ </a>
+
+ <a class="back" href="index.html">← Back to Home</a>
+
+</nav>
+</header>
+
+<section class="hero">
+
+ <div class="eyebrow">EXPLORE • DISCOVER • PREPARE</div>
+
+ <h1>Entrance Exam</h1>
+
+ <p>
+ Explore admission opportunities after Class 10, Class 12
+ and Graduation — including Engineering, Medical,
+ University, Science, Research and Postgraduate pathways.
+ </p>
+
+ <div class="search-wrap">
+  <span class="search-icon">⌕</span>
+  <input
+   id="search"
+   type="search"
+   placeholder="Search any entrance examination..."
+   aria-label="Search entrance examinations">
+ </div>
+
+ <div class="quick">
+  <a href="#class10">After Class 10</a>
+  <a href="#engineering">Engineering</a>
+  <a href="#medical">Medical</a>
+  <a href="#university">University</a>
+  <a href="#science">Science & Research</a>
+  <a href="#professional">Other Pathways</a>
+  <a href="#postgraduate">After Graduation</a>
+ </div>
+
+</section>
+
+<main class="container">
+
+
+<!-- 01 AFTER CLASS 10: PINK -->
+<section class="group" id="class10"
+ style="--accent:#ff4fa3;--badge:#4b1733;--line:#8a315c66;--panel:#291323;--hover:#421b30">
+
+ <div class="group-head">
+  <div class="group-number">01</div>
+  <div>
+   <div class="group-title">AFTER CLASS 10</div>
+   <div class="group-sub">POLYTECHNIC • DIPLOMA • VOCATIONAL ADMISSIONS</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Polytechnic & Diploma Admissions</span>
+     <span class="exam-type">After Madhyamik / Class 10 • Technical Education</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Polytechnic Admission</span>
+     <span class="exam-type">West Bengal • Diploma Courses</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ITI Admissions</span>
+     <span class="exam-type">After Class 10 • Industrial Training</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Other Diploma & Vocational Admissions</span>
+     <span class="exam-type">Institution / State-specific Admission</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 02 ENGINEERING: GREEN -->
+<section class="group" id="engineering"
+ style="--accent:#39ff88;--badge:#123e29;--line:#287a4b66;--panel:#11291e;--hover:#193e2c">
+
+ <div class="group-head">
+  <div class="group-number">02</div>
+  <div>
+   <div class="group-title">ENGINEERING & TECHNOLOGY</div>
+   <div class="group-sub">B.TECH • B.E. • B.ARCH • TECHNICAL ADMISSIONS</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">JEE Main</span>
+     <span class="exam-type">Class 12 Level • National Engineering Entrance</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">JEE Advanced</span>
+     <span class="exam-type">Class 12 Level • IIT Admission</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">WBJEE</span>
+     <span class="exam-type">West Bengal • Engineering & Technology</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BITSAT</span>
+     <span class="exam-type">Class 12 Level • BITS Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">VITEEE</span>
+     <span class="exam-type">Class 12 Level • VIT Engineering Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">COMEDK UGET</span>
+     <span class="exam-type">Class 12 Level • Karnataka Engineering Colleges</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">State Engineering Entrance Examinations</span>
+     <span class="exam-type">State-level B.E. / B.Tech Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 03 MEDICAL: GOLD -->
+<section class="group" id="medical"
+ style="--accent:#ffe838;--badge:#4b4210;--line:#82732666;--panel:#302b12;--hover:#49401a">
+
+ <div class="group-head">
+  <div class="group-number">03</div>
+  <div>
+   <div class="group-title">MEDICAL & HEALTH SCIENCES</div>
+   <div class="group-sub">MEDICINE • DENTAL • NURSING • ALLIED HEALTH</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NEET-UG</span>
+     <span class="exam-type">Class 12 Level • MBBS / BDS / Other Medical Courses</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">JENPAS-UG</span>
+     <span class="exam-type">West Bengal • Nursing & Allied Health Courses</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">State Nursing & Paramedical Entrance Exams</span>
+     <span class="exam-type">State-specific Health Science Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Other Medical & Allied Health Admissions</span>
+     <span class="exam-type">Course / Institution-specific Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 04 UNIVERSITY: ORANGE -->
+<section class="group" id="university"
+ style="--accent:#ff9b45;--badge:#593019;--line:#88502b66;--panel:#302015;--hover:#482b19">
+
+ <div class="group-head">
+  <div class="group-number">04</div>
+  <div>
+   <div class="group-title">UNIVERSITY & GENERAL UG ADMISSIONS</div>
+   <div class="group-sub">CENTRAL UNIVERSITIES • COLLEGES • UNDERGRADUATE COURSES</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CUET-UG</span>
+     <span class="exam-type">Class 12 Level • Central & Participating Universities</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">University-specific Entrance Examinations</span>
+     <span class="exam-type">Undergraduate • Institution-specific</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">State University Admission Tests</span>
+     <span class="exam-type">Undergraduate • State-specific</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 05 SCIENCE & RESEARCH: VIOLET -->
+<section class="group" id="science"
+ style="--accent:#c84bff;--badge:#42205c;--line:#753c9466;--panel:#261638;--hover:#38204f">
+
+ <div class="group-head">
+  <div class="group-number">05</div>
+  <div>
+   <div class="group-title">SCIENCE & RESEARCH</div>
+   <div class="group-sub">PURE SCIENCE • INTEGRATED SCIENCE • RESEARCH EDUCATION</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">IISER Aptitude Test (IAT)</span>
+     <span class="exam-type">Class 12 Level • IISER Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NEST</span>
+     <span class="exam-type">Class 12 Level • NISER & CEBS Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ISI Admission Test</span>
+     <span class="exam-type">Mathematics • Statistics • Data Science</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CMI Entrance Examination</span>
+     <span class="exam-type">Mathematics • Computer Science • Physics</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 06 OTHER PROFESSIONAL PATHWAYS: CYAN -->
+<section class="group" id="professional"
+ style="--accent:#18e6ff;--badge:#12414a;--line:#28747c66;--panel:#122c32;--hover:#19434b">
+
+ <div class="group-head">
+  <div class="group-number">06</div>
+  <div>
+   <div class="group-title">OTHER PROFESSIONAL PATHWAYS</div>
+   <div class="group-sub">LAW • DEFENCE • ARCHITECTURE • DESIGN • AGRICULTURE</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CLAT-UG</span>
+     <span class="exam-type">Class 12 Level • National Law Universities</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">AILET</span>
+     <span class="exam-type">Class 12 Level • National Law University Delhi</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NATA</span>
+     <span class="exam-type">Architecture • B.Arch Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">UCEED</span>
+     <span class="exam-type">Design • Undergraduate Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NID Design Aptitude Test (NID DAT)</span>
+     <span class="exam-type">Design • Undergraduate Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">National Defence Academy (NDA) & Naval Academy</span>
+     <span class="exam-type">Class 12 Level • Defence Academy Entry</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Agriculture & Related Course Admissions</span>
+     <span class="exam-type">Agriculture • Allied Sciences • University-specific</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 07 AFTER GRADUATION: PINK -->
+<section class="group" id="postgraduate"
+ style="--accent:#ff4fa3;--badge:#4b1733;--line:#8a315c66;--panel:#291323;--hover:#421b30">
+
+ <div class="group-head">
+  <div class="group-number">07</div>
+  <div>
+   <div class="group-title">AFTER GRADUATION</div>
+   <div class="group-sub">POSTGRADUATE • PROFESSIONAL • ADVANCED STUDIES</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">IIT JAM</span>
+     <span class="exam-type">Science Graduates • M.Sc. & Related PG Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">GATE</span>
+     <span class="exam-type">Engineering / Science • PG & Other Opportunities</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CUET-PG</span>
+     <span class="exam-type">Postgraduate • Participating Universities</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CAT</span>
+     <span class="exam-type">Management • MBA / PGDM Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">XAT</span>
+     <span class="exam-type">Management • MBA / PGDM Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">MAT</span>
+     <span class="exam-type">Management • MBA / PGDM Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CLAT-PG</span>
+     <span class="exam-type">Law Graduates • LL.M. Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NEET-PG</span>
+     <span class="exam-type">Medical Graduates • Postgraduate Medical Courses</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">INI-CET</span>
+     <span class="exam-type">Medical Graduates • PG Medical Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">WB JECA</span>
+     <span class="exam-type">West Bengal • MCA Admission</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">WB JELET</span>
+     <span class="exam-type">West Bengal • Lateral Entry to Engineering Courses</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Other Postgraduate Entrance Examinations</span>
+     <span class="exam-type">University / Course-specific PG Admissions</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+<div class="empty" id="empty">
+ No matching entrance examination found. Try another search.
+</div>
+
+</main>
+
+
+<footer>
+ <strong>DIASI EXAMHUB</strong><br>
+ A DIVISION OF DIASI<br>
+ FIND YOUR EXAM. BUILD YOUR FUTURE.<br><br>
+ Always verify admission eligibility, dates and requirements
+ through the respective official notifications.
+</footer>
+
+<script>
+/* EXAM ACCORDION */
+
+const exams = document.querySelectorAll(".exam");
+
+exams.forEach(item => {
+
+ const btn = item.querySelector(".exam-btn");
+ const detail = item.querySelector(".exam-detail");
+ const name = item.querySelector(".exam-name").textContent.trim();
+
+ detail.innerHTML = `
+  <p class="detail-note">
+   Explore the official information sections for ${name}.
+   Verified details and official links will be added here.
+  </p>
+
+  <div class="detail-links">
+   <span>Eligibility Criteria</span>
+   <span>Official Syllabus</span>
+   <span>Official Website</span>
+   <span>Official Notifications</span>
+   <span>Admission Process</span>
+   <span>Exam Pattern</span>
+   <span>Results & Updates</span>
+  </div>
+ `;
+
+ btn.setAttribute("aria-expanded","false");
+
+ btn.addEventListener("click",() => {
+
+  const isOpen = item.classList.contains("open");
+
+  item.classList.toggle("open",!isOpen);
+
+  btn.setAttribute(
+   "aria-expanded",
+   String(!isOpen)
+  );
+
+ });
+
+});
+
+
+/* EXAM SEARCH */
+
+const search = document.getElementById("search");
+const groups = document.querySelectorAll(".group");
+const empty = document.getElementById("empty");
+
+search.addEventListener("input",() => {
+
+ const query = search.value.toLowerCase().trim();
+ let total = 0;
+
+ groups.forEach(group => {
+
+  let count = 0;
+
+  group.querySelectorAll(".exam").forEach(item => {
+
+   const match = item.textContent.toLowerCase().includes(query);
+
+   item.style.display = match ? "" : "none";
+
+   if(match) count++;
+
+  });
+
+  group.style.display = count ? "" : "none";
+
+  total += count;
+
+ });
+
+ empty.style.display = total ? "none" : "block";
+
+});
+
+
+/* QUICK NAVIGATION */
+
+document.querySelectorAll(".quick a").forEach(link => {
+
+ link.addEventListener("click",() => {
+
+  const target = document.querySelector(
+   link.getAttribute("href")
+  );
+
+  if(target){
+   target.scrollIntoView({
+    behavior:"smooth",
+    block:"start"
+   });
+  }
+
+ });
+
+});
+
+</script>
+
+</body>
+</html>

@@ -100,11 +100,32 @@ h1{
 .exam.open .exam-detail{display:block;animation:rise .25s}
 .detail-note{font-size:12px;color:var(--muted);margin:6px 0 12px}
 .detail-links{display:flex;flex-wrap:wrap;gap:8px}
-.detail-links span{
- border:1px solid var(--line);border-radius:8px;
- padding:7px 10px;font-size:11px;color:#e8edf7;
+.detail-links a{
+ display:inline-flex;
+ align-items:center;
+ gap:5px;
+ border:1px solid var(--line);
+ border-radius:8px;
+ padding:9px 11px;
+ font-size:11px;
+ color:#e8edf7;
+ background:#111722;
+ text-decoration:none;
+ transition:.25s;
 }
-.detail-links span:before{content:"› ";color:var(--accent);font-weight:bold}
+
+.detail-links a:before{
+ content:"↗";
+ color:var(--accent);
+ font-weight:bold;
+}
+
+.detail-links a:hover{
+ border-color:var(--accent);
+ color:var(--accent);
+ background:var(--hover);
+ transform:translateY(-2px);
+}
 .empty{display:none;text-align:center;padding:35px;color:var(--muted)}
 footer{
  border-top:1px solid #252a38;text-align:center;
@@ -270,54 +291,123 @@ footer strong{color:var(--cyan)}
 </footer>
 
 <script>
-const exams=document.querySelectorAll(".exam");
 
-exams.forEach(item=>{
- const btn=item.querySelector(".exam-btn");
- const detail=item.querySelector(".exam-detail");
- const name=item.querySelector(".exam-name").textContent;
+const examResources = {
 
- detail.innerHTML=`
- <p class="detail-note">
- Explore the official information sections for ${name}.
- Verified content and official links will be added here.
- </p>
- <div class="detail-links">
-  <span>Eligibility Criteria</span>
-  <span>Official Syllabus</span>
-  <span>Official Website</span>
-  <span>Official Notifications</span>
-  <span>Exam Pattern</span>
-  <span>Results & Updates</span>
- </div>`;
+  "civil services examination": {
+    aliases: ["upsc cse", "ias", "civil services", "civil services examination"],
+    website: "https://upsc.gov.in/",
+    syllabus: "https://cms.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf",
+    notification: "https://upsc.gov.in/",
+    papers: "https://upsc.gov.in/",
+    apply: "https://upsconline.nic.in/"
+  },
 
- btn.setAttribute("aria-expanded","false");
- btn.addEventListener("click",()=>{
-  const open=item.classList.contains("open");
-  item.classList.toggle("open",!open);
-  btn.setAttribute("aria-expanded",String(!open));
- });
-});
+  "ssc cgl": {
+    aliases: ["cgl", "combined graduate level", "ssc combined graduate level"],
+    website: "https://ssc.gov.in/",
+    syllabus: "https://www.sscner.org.in/en/syllabus.php",
+    notification: "https://ssc.gov.in/",
+    papers: "https://ssc.gov.in/",
+    apply: "https://ssc.gov.in/"
+  },
 
-const search=document.getElementById("search");
-const groups=document.querySelectorAll(".group");
-const empty=document.getElementById("empty");
+  "ssc chsl": {
+    aliases: ["chsl", "combined higher secondary level", "ssc combined higher secondary level"],
+    website: "https://ssc.gov.in/",
+    syllabus: "https://www.sscner.org.in/en/syllabus.php",
+    notification: "https://ssc.gov.in/",
+    papers: "https://ssc.gov.in/",
+    apply: "https://ssc.gov.in/"
+  }
 
-search.addEventListener("input",()=>{
- const q=search.value.toLowerCase().trim();
- let total=0;
- groups.forEach(group=>{
-  let count=0;
-  group.querySelectorAll(".exam").forEach(item=>{
-   const match=item.textContent.toLowerCase().includes(q);
-   item.style.display=match?"":"none";
-   if(match)count++;
+};
+
+// Normalize exam names
+function normalizeExamName(name) {
+  return name
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]/g, "");
+}
+
+// Find matching exam
+function findExamResource(name) {
+  const searchName = normalizeExamName(name);
+
+  for (const [key, data] of Object.entries(examResources)) {
+
+    const names = [key, ...data.aliases];
+
+    if (names.some(alias =>
+      normalizeExamName(alias) === searchName
+    )) {
+      return data;
+    }
+  }
+
+  return null;
+}
+
+// Connect all exam buttons
+document.querySelectorAll(".exam").forEach(item => {
+
+  const btn = item.querySelector(".exam-btn");
+  const detail = item.querySelector(".exam-detail");
+  const nameElement = item.querySelector(".exam-name");
+
+  if (!btn || !detail || !nameElement) return;
+
+  const examName = nameElement.textContent.trim();
+
+  btn.addEventListener("click", () => {
+
+    const links = findExamResource(examName);
+
+    if (!links) {
+      detail.innerHTML = `
+        <p class="detail-note">
+          Official resources for ${examName}
+          are being verified and updated.
+        </p>
+      `;
+      return;
+    }
+
+    detail.innerHTML = `
+      <p class="detail-note">
+        Official Resources — ${examName}
+      </p>
+
+      <div class="exam-resource-links">
+
+        <a href="${links.website}" target="_blank" rel="noopener">
+          🌐 Official Website →
+        </a>
+
+        <a href="${links.syllabus}" target="_blank" rel="noopener">
+          📘 Official Syllabus →
+        </a>
+
+        <a href="${links.notification}" target="_blank" rel="noopener">
+          📢 Official Notification →
+        </a>
+
+        <a href="${links.papers}" target="_blank" rel="noopener">
+          📄 Previous Year Papers →
+        </a>
+
+        <a href="${links.apply}" target="_blank" rel="noopener">
+          📝 Apply Online →
+        </a>
+
+      </div>
+    `;
+
   });
-  group.style.display=count?"":"none";
-  total+=count;
- });
- empty.style.display=total?"none":"block";
+
 });
+
 </script>
 </body>
 </html>

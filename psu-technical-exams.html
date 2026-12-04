@@ -1,0 +1,1423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070709">
+
+<title>PSU & Technical Exams | DIASI EXAMHUB</title>
+
+<meta name="description" content="Explore PSU recruitment, GATE-based jobs, engineering, ISRO, DRDO, BARC, scientific and technical government examinations in India.">
+
+<style>
+:root{
+ --bg:#070709;
+ --surface:#10131c;
+ --text:#f7f8fc;
+ --muted:#aeb6c8;
+ --pink:#ff4fa3;
+ --green:#39ff88;
+ --gold:#ffe838;
+ --orange:#ff9b45;
+ --violet:#c84bff;
+ --cyan:#18e6ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+ font-family:Arial,Helvetica,sans-serif;
+ color:var(--text);
+ background:
+ radial-gradient(ellipse at 5% 0%,#211329 0,transparent 36%),
+ radial-gradient(ellipse at 95% 35%,#102333 0,transparent 35%),
+ var(--bg);
+ line-height:1.6;
+}
+
+a{color:inherit;text-decoration:none}
+
+header{
+ position:sticky;
+ top:0;
+ z-index:20;
+ background:#070709ef;
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #292d39;
+}
+
+.nav{
+ max-width:1100px;
+ margin:auto;
+ padding:13px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+}
+
+.brand{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ font-weight:900;
+}
+
+.logo{
+ width:42px;
+ height:42px;
+ border-radius:50%;
+ border:2px solid var(--cyan);
+ display:grid;
+ place-items:center;
+ color:var(--pink);
+ font-size:11px;
+ box-shadow:0 0 16px #18e6ff44;
+}
+
+.brand small{
+ display:block;
+ font-size:9px;
+ letter-spacing:2px;
+ color:var(--cyan);
+}
+
+.back{
+ border:1px solid #18e6ff66;
+ border-radius:30px;
+ padding:8px 14px;
+ color:var(--cyan);
+ font-size:12px;
+}
+
+.back:hover{
+ background:#18e6ff15;
+}
+
+.hero{
+ text-align:center;
+ max-width:950px;
+ margin:auto;
+ padding:58px 20px 35px;
+}
+
+.eyebrow{
+ color:var(--cyan);
+ font-size:11px;
+ letter-spacing:3px;
+ font-weight:bold;
+}
+
+h1{
+ font-size:clamp(32px,7vw,58px);
+ line-height:1.15;
+ margin:14px 0;
+ background:linear-gradient(100deg,#fff,var(--cyan),var(--pink));
+ color:transparent;
+ background-clip:text;
+ -webkit-background-clip:text;
+}
+
+.hero p{
+ max-width:700px;
+ margin:auto;
+ color:var(--muted);
+ font-size:14px;
+}
+
+.search-wrap{
+ max-width:570px;
+ margin:25px auto 0;
+ position:relative;
+}
+
+.search-wrap input{
+ width:100%;
+ padding:15px 18px 15px 45px;
+ background:#111722;
+ border:1px solid #394457;
+ border-radius:14px;
+ color:white;
+ outline:none;
+}
+
+.search-wrap input:focus{
+ border-color:var(--cyan);
+ box-shadow:0 0 18px #18e6ff22;
+}
+
+.search-icon{
+ position:absolute;
+ left:16px;
+ top:10px;
+ font-size:21px;
+}
+
+.quick{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:8px;
+ margin-top:18px;
+}
+
+.quick a{
+ border:1px solid #34394a;
+ background:#11141d;
+ padding:7px 12px;
+ border-radius:30px;
+ font-size:12px;
+ color:#dce4f3;
+}
+
+.quick a:hover{
+ border-color:var(--cyan);
+ color:var(--cyan);
+}
+
+.container{
+ max-width:1000px;
+ margin:auto;
+ padding:8px 20px 65px;
+}
+
+.group{
+ margin:35px 0;
+ scroll-margin-top:85px;
+ animation:rise .6s both;
+}
+
+.group-head{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ margin-bottom:14px;
+}
+
+.group-number{
+ width:40px;
+ height:40px;
+ border-radius:12px;
+ display:grid;
+ place-items:center;
+ font-weight:900;
+ color:var(--accent);
+ background:var(--badge);
+ border:1px solid var(--accent);
+}
+
+.group-title{
+ font-size:21px;
+ font-weight:900;
+ color:var(--accent);
+}
+
+.group-sub{
+ font-size:10px;
+ color:var(--muted);
+ letter-spacing:1px;
+}
+
+.exam-list{
+ border:1px solid var(--line);
+ border-radius:17px;
+ overflow:hidden;
+ background:linear-gradient(145deg,var(--panel),#0b0d13);
+ box-shadow:0 8px 30px #0003;
+}
+
+.exam{
+ border-bottom:1px solid var(--line);
+}
+
+.exam:last-child{border-bottom:0}
+
+.exam-btn{
+ width:100%;
+ padding:15px 17px;
+ background:transparent;
+ border:0;
+ color:var(--text);
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ text-align:left;
+ cursor:pointer;
+ transition:background .2s;
+}
+
+.exam-btn:hover{background:var(--hover)}
+
+.exam-name{
+ font-size:14px;
+ font-weight:700;
+}
+
+.exam-type{
+ display:block;
+ color:var(--muted);
+ font-size:11px;
+ margin-top:3px;
+}
+
+.arrow{
+ font-size:19px;
+ color:var(--accent);
+ transition:transform .25s;
+}
+
+.exam.open .arrow{transform:rotate(45deg)}
+
+.exam-detail{
+ display:none;
+ padding:5px 17px 18px;
+ background:#090b10;
+}
+
+.exam.open .exam-detail{
+ display:block;
+ animation:rise .25s;
+}
+
+.detail-note{
+ font-size:12px;
+ color:var(--muted);
+ margin:6px 0 12px;
+}
+
+.detail-heading{
+ color:var(--accent);
+ font-size:12px;
+ font-weight:bold;
+ margin:12px 0 5px;
+}
+
+.detail-links{
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+}
+
+.detail-links span,
+.detail-links a{
+ border:1px solid var(--line);
+ border-radius:8px;
+ padding:7px 10px;
+ font-size:11px;
+ color:#e8edf7;
+}
+
+.detail-links span:before,
+.detail-links a:before{
+ content:"› ";
+ color:var(--accent);
+ font-weight:bold;
+}
+
+.detail-links a:hover{
+ border-color:var(--accent);
+ color:var(--accent);
+}
+
+.empty{
+ display:none;
+ text-align:center;
+ padding:35px;
+ color:var(--muted);
+}
+
+footer{
+ border-top:1px solid #252a38;
+ text-align:center;
+ padding:30px 15px;
+ color:var(--muted);
+ font-size:12px;
+}
+
+footer strong{color:var(--cyan)}
+
+@keyframes rise{
+ from{opacity:0;transform:translateY(13px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:600px){
+ .hero{padding-top:44px}
+ .group-title{font-size:18px}
+ .exam-btn{padding:14px}
+ .nav{padding:11px 14px}
+ .group-sub{font-size:9px}
+}
+
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  animation-duration:.01ms!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="nav">
+ <a class="brand" href="index.html">
+  <span class="logo">DIASI</span>
+  <span>DIASI EXAMHUB
+   <small>A DIVISION OF DIASI</small>
+  </span>
+ </a>
+ <a class="back" href="index.html">← Back to Home</a>
+</nav>
+</header>
+
+<section class="hero">
+
+ <div class="eyebrow">ENGINEERING • TECHNOLOGY • INNOVATION</div>
+
+ <h1>PSU & Technical Exams</h1>
+
+ <p>
+ Explore Public Sector Undertaking recruitment, engineering jobs,
+ GATE-based opportunities, scientific organisations and technical
+ government examinations across India.
+ </p>
+
+ <div class="search-wrap">
+  <span class="search-icon">⌕</span>
+  <input id="search" type="search"
+   placeholder="Search PSU or technical examination..."
+   aria-label="Search examinations">
+ </div>
+
+ <div class="quick">
+  <a href="#gate">GATE & PSU</a>
+  <a href="#engineering">Engineering</a>
+  <a href="#space">ISRO & Space</a>
+  <a href="#research">Research</a>
+  <a href="#energy">Energy</a>
+  <a href="#technical">Technical Jobs</a>
+ </div>
+
+</section>
+
+<main class="container">
+
+<!-- 01 GATE & PSU : PINK -->
+
+<section class="group" id="gate"
+ style="--accent:#ff4fa3;--badge:#4b1733;--line:#8a315c66;--panel:#291323;--hover:#421b30">
+
+ <div class="group-head">
+  <div class="group-number">01</div>
+  <div>
+   <div class="group-title">GATE & PSU RECRUITMENT</div>
+   <div class="group-sub">GRADUATE APTITUDE TEST IN ENGINEERING & PUBLIC SECTOR UNDERTAKINGS</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="Graduate engineering recruitment through GATE score or organisation-specific selection. Disciplines and eligibility depend on the recruitment notification." data-url="https://gate2026.iitg.ac.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">GATE Examination</span>
+     <span class="exam-type">Engineering / Science • Graduate Level</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment opportunities in Oil and Natural Gas Corporation. Engineering, technical and other posts may have different selection procedures." data-url="https://ongcindia.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ONGC Recruitment</span>
+     <span class="exam-type">Oil & Natural Gas • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Power sector recruitment for engineering, executive and other posts. GATE-based recruitment is announced separately when applicable." data-url="https://www.ntpc.co.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NTPC Recruitment</span>
+     <span class="exam-type">Power Generation • Engineering / Executive</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Power Grid Corporation for engineering and other professional positions. Selection method varies by post." data-url="https://www.powergrid.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">POWERGRID Recruitment</span>
+     <span class="exam-type">Power Transmission • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Bharat Heavy Electricals Limited for engineering, supervisor, apprentice and other posts as notified." data-url="https://www.bhel.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BHEL Recruitment</span>
+     <span class="exam-type">Heavy Electrical Engineering • Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Indian Oil Corporation for engineers, officers, technicians and apprentices. Entry routes vary by vacancy." data-url="https://iocl.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">IOCL Recruitment</span>
+     <span class="exam-type">Oil & Gas • Engineering / Apprentice</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Bharat Petroleum for engineering, management, technical and other professional positions." data-url="https://www.bharatpetroleum.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BPCL Recruitment</span>
+     <span class="exam-type">Petroleum • Engineering / Professional</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Hindustan Petroleum for engineers, officers and technical positions through notified selection procedures." data-url="https://www.hindustanpetroleum.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">HPCL Recruitment</span>
+     <span class="exam-type">Petroleum • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in GAIL for executive, engineering, technical and other professional posts." data-url="https://gailonline.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">GAIL Recruitment</span>
+     <span class="exam-type">Natural Gas • Engineering / Executive</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Coal India and its subsidiaries for management trainees, technical and other vacancies." data-url="https://www.coalindia.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Coal India Recruitment</span>
+     <span class="exam-type">Mining • Engineering / Management</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 02 ENGINEERING : GREEN -->
+
+<section class="group" id="engineering"
+ style="--accent:#39ff88;--badge:#123e29;--line:#287a4b66;--panel:#11291e;--hover:#193e2c">
+
+ <div class="group-head">
+  <div class="group-number">02</div>
+  <div>
+   <div class="group-title">ENGINEERING & TECHNICAL RECRUITMENT</div>
+   <div class="group-sub">CENTRAL ENGINEERING ORGANISATIONS & TECHNICAL POSTS</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="Engineering Services recruitment conducted by UPSC for eligible engineering graduates in notified engineering disciplines." data-url="https://upsc.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">UPSC Engineering Services Examination (ESE)</span>
+     <span class="exam-type">Graduate Engineering • Group A Services</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="SSC Junior Engineer recruitment for eligible diploma and engineering degree holders in notified disciplines and departments." data-url="https://ssc.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">SSC Junior Engineer (JE)</span>
+     <span class="exam-type">Diploma / Engineering Degree</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Railway Junior Engineer recruitment for eligible engineering diploma and degree candidates in notified technical disciplines." data-url="https://www.rrbcdg.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">RRB Junior Engineer (JE)</span>
+     <span class="exam-type">Railway • Diploma / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment for engineering, scientific and technical positions in Airports Authority of India. Qualification and selection vary by post." data-url="https://www.aai.aero/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">AAI Junior Executive & Technical Recruitment</span>
+     <span class="exam-type">Airport Authority • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in the Central Public Works Department for engineering and technical positions through applicable recruitment channels." data-url="https://cpwd.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CPWD Engineering Recruitment</span>
+     <span class="exam-type">Civil / Electrical / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Engineering and technical recruitment in Central Water Commission through notified government recruitment processes." data-url="https://cwc.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Central Water Commission Recruitment</span>
+     <span class="exam-type">Civil / Water Resources / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Technical and engineering vacancies in National Highways Authority of India. Post-specific qualifications and recruitment methods apply." data-url="https://www.nhai.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NHAI Recruitment</span>
+     <span class="exam-type">Highways • Civil Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Bureau of Indian Standards for scientific, engineering, technical and other notified positions." data-url="https://www.bis.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BIS Scientist & Technical Recruitment</span>
+     <span class="exam-type">Standards • Science / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 03 SPACE & ISRO : GOLD -->
+
+<section class="group" id="space"
+ style="--accent:#ffe838;--badge:#4b4210;--line:#82732666;--panel:#302b12;--hover:#49401a">
+
+ <div class="group-head">
+  <div class="group-number">03</div>
+  <div>
+   <div class="group-title">SPACE & ISRO RECRUITMENT</div>
+   <div class="group-sub">INDIAN SPACE RESEARCH ORGANISATION & SPACE SECTOR</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="ISRO Scientist/Engineer recruitment for eligible engineering graduates in notified disciplines. Selection may involve written examination or other notified methods." data-url="https://www.isro.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ISRO Scientist / Engineer</span>
+     <span class="exam-type">Engineering Degree • Scientific Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Technical Assistant recruitment for eligible diploma holders in specified engineering disciplines at ISRO centres." data-url="https://www.isro.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ISRO Technical Assistant</span>
+     <span class="exam-type">Engineering Diploma • Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Scientific Assistant recruitment for candidates with the required science qualifications in notified disciplines." data-url="https://www.isro.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ISRO Scientific Assistant</span>
+     <span class="exam-type">Science Graduate • Scientific Support</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Technician and Draughtsman recruitment for candidates with prescribed ITI and technical qualifications." data-url="https://www.isro.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ISRO Technician & Draughtsman</span>
+     <span class="exam-type">ITI / Trade Qualification</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Apprenticeship opportunities at ISRO centres for eligible graduates, diploma holders and ITI candidates as notified." data-url="https://www.isro.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ISRO Apprentice Recruitment</span>
+     <span class="exam-type">Graduate / Diploma / ITI Apprentice</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment at Vikram Sarabhai Space Centre for scientific, engineering, technical and support posts." data-url="https://www.vssc.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">VSSC Recruitment</span>
+     <span class="exam-type">Space Technology • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment at Satish Dhawan Space Centre for engineering, technical and other notified positions." data-url="https://www.shar.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">SDSC SHAR Recruitment</span>
+     <span class="exam-type">Space Centre • Technical / Scientific</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 04 DEFENCE R&D : ORANGE -->
+
+<section class="group" id="research"
+ style="--accent:#ff9b45;--badge:#593019;--line:#88502b66;--panel:#302015;--hover:#482b19">
+
+ <div class="group-head">
+  <div class="group-number">04</div>
+  <div>
+   <div class="group-title">DEFENCE R&D & SCIENTIFIC RECRUITMENT</div>
+   <div class="group-sub">DEFENCE RESEARCH & DEVELOPMENT ORGANISATION</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="DRDO Scientist B recruitment for eligible engineering and science graduates. GATE score and interview or other selection stages may apply as notified." data-url="https://www.drdo.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">DRDO Scientist B</span>
+     <span class="exam-type">Engineering / Science • Graduate Level</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment for Senior Technical Assistant-B in specified technical and scientific disciplines under DRDO." data-url="https://www.drdo.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">DRDO Senior Technical Assistant-B (STA-B)</span>
+     <span class="exam-type">Diploma / Science Qualification as notified</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Technician-A recruitment for eligible ITI-qualified candidates in specified trades." data-url="https://www.drdo.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">DRDO Technician-A</span>
+     <span class="exam-type">10th + ITI / Trade Qualification</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Apprenticeship opportunities in DRDO laboratories for eligible graduates, diploma holders and ITI candidates." data-url="https://www.drdo.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">DRDO Apprentice Recruitment</span>
+     <span class="exam-type">Graduate / Diploma / ITI Apprentice</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment for scientific and technical positions in Defence Research and Development Establishments and laboratories." data-url="https://www.drdo.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">DRDO Other Scientific & Technical Posts</span>
+     <span class="exam-type">Science / Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment opportunities in Defence Public Sector Undertakings for engineering, management and technical roles." data-url="https://ddpdoo.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Defence PSU Recruitment</span>
+     <span class="exam-type">Engineering / Manufacturing / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 05 NUCLEAR & RESEARCH : VIOLET -->
+
+<section class="group" id="nuclear"
+ style="--accent:#c84bff;--badge:#42205c;--line:#753c9466;--panel:#261638;--hover:#38204f">
+
+ <div class="group-head">
+  <div class="group-number">05</div>
+  <div>
+   <div class="group-title">NUCLEAR & ATOMIC ENERGY RECRUITMENT</div>
+   <div class="group-sub">DEPARTMENT OF ATOMIC ENERGY & SCIENTIFIC INSTITUTIONS</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="BARC Scientific Officer recruitment through the OCES and DGFS programmes for eligible science and engineering graduates. Eligibility depends on discipline and programme rules." data-url="https://www.barc.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BARC OCES / DGFS</span>
+     <span class="exam-type">Scientific Officer • Science / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="BARC recruitment for Scientific Officer, Technical Officer and other posts according to individual vacancy notifications." data-url="https://www.barc.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BARC Direct Recruitment</span>
+     <span class="exam-type">Scientific / Technical / Professional Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Nuclear Power Corporation recruitment for engineering, executive, scientific and technical posts through notified selection procedures." data-url="https://www.npcil.nic.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NPCIL Executive Trainee & Recruitment</span>
+     <span class="exam-type">Nuclear Power • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in the Department of Atomic Energy and its units for scientific, technical and administrative vacancies." data-url="https://dae.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">DAE Recruitment</span>
+     <span class="exam-type">Atomic Energy • Scientific / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Indira Gandhi Centre for Atomic Research for scientific and technical positions as notified." data-url="https://www.igcar.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">IGCAR Recruitment</span>
+     <span class="exam-type">Atomic Research • Science / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Heavy Water Board for scientific, technical and other posts according to notified qualifications." data-url="https://www.hwb.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Heavy Water Board Recruitment</span>
+     <span class="exam-type">Nuclear Sector • Technical / Scientific</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 06 ENERGY & INFRASTRUCTURE : CYAN -->
+
+<section class="group" id="energy"
+ style="--accent:#18e6ff;--badge:#12414a;--line:#28747c66;--panel:#122c32;--hover:#19434b">
+
+ <div class="group-head">
+  <div class="group-number">06</div>
+  <div>
+   <div class="group-title">ENERGY & INFRASTRUCTURE SECTOR</div>
+   <div class="group-sub">POWER • RENEWABLE ENERGY • INDUSTRIAL DEVELOPMENT</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="Recruitment in NHPC for engineering, officer, trainee and technical vacancies as announced in official notifications." data-url="https://www.nhpcindia.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NHPC Recruitment</span>
+     <span class="exam-type">Hydropower • Engineering / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in SJVN for engineering, executive and technical positions. Selection requirements vary by vacancy." data-url="https://sjvn.nic.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">SJVN Recruitment</span>
+     <span class="exam-type">Power Sector • Engineering / Executive</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Power Finance Corporation for finance, engineering, management and professional positions." data-url="https://www.pfcindia.com/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">PFC Recruitment</span>
+     <span class="exam-type">Power Finance • Professional / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in REC Limited for engineering, finance, management and other professional roles." data-url="https://recindia.nic.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">REC Limited Recruitment</span>
+     <span class="exam-type">Energy Finance • Engineering / Professional</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Solar Energy Corporation of India for engineering, renewable energy and professional posts." data-url="https://www.seci.co.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">SECI Recruitment</span>
+     <span class="exam-type">Renewable Energy • Solar / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Indian Renewable Energy Development Agency for technical, finance and management vacancies." data-url="https://www.ireda.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">IREDA Recruitment</span>
+     <span class="exam-type">Renewable Energy • Technical / Finance</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+</main>
+
+<!-- 07 IT & COMPUTER SCIENCE : BLUE -->
+
+<section class="group" id="technical"
+ style="--accent:#5595ff;--badge:#172e59;--line:#365b9b66;--panel:#14213a;--hover:#1c3152">
+
+ <div class="group-head">
+  <div class="group-number">07</div>
+  <div>
+   <div class="group-title">IT & COMPUTER SCIENCE RECRUITMENT</div>
+   <div class="group-sub">INFORMATION TECHNOLOGY • SOFTWARE • DIGITAL SERVICES</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="NIC recruitment for Scientist-B, Scientific Officer and other IT and technical posts. Qualifications and selection procedures depend on the notification." data-url="https://www.nic.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NIC Scientist-B & Technical Recruitment</span>
+     <span class="exam-type">Computer Science / IT / Electronics</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment and project opportunities in Centre for Development of Advanced Computing for software, computing, electronics and research professionals." data-url="https://www.cdac.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">C-DAC Recruitment</span>
+     <span class="exam-type">Computer Science / Software / Electronics</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="NIELIT recruitment for scientific, technical, programming and administrative positions as notified." data-url="https://www.nielit.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NIELIT Scientific & Technical Recruitment</span>
+     <span class="exam-type">IT / Computer Science / Electronics</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Centre for Railway Information Systems for technical, IT and other professional positions." data-url="https://cris.org.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CRIS Recruitment</span>
+     <span class="exam-type">Railway IT • Software / Technical</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in National Informatics Centre Services Incorporated for IT, software and technical projects. Check individual vacancy requirements." data-url="https://nicsi.nic.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NICSI Recruitment & Project Jobs</span>
+     <span class="exam-type">IT / Software / Digital Projects</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Technical and scientific recruitment opportunities in national laboratories and technology organisations under notified recruitment processes." data-url="https://www.csir.res.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">CSIR Technical & Scientific Posts</span>
+     <span class="exam-type">Science / Computer / Engineering</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Electronics Corporation of India for engineering, electronics, IT and technical positions." data-url="https://www.ecil.co.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ECIL Recruitment</span>
+     <span class="exam-type">Electronics / ECE / Electrical / IT</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Recruitment in Bharat Electronics Limited for engineering, electronics, software and technical positions." data-url="https://bel-india.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">BEL Recruitment</span>
+     <span class="exam-type">Electronics / ECE / Computer Science</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- 08 APPRENTICESHIP & INDUSTRIAL TRAINING : SILVER -->
+
+<section class="group" id="apprentice"
+ style="--accent:#d5dbe8;--badge:#303745;--line:#69748766;--panel:#202632;--hover:#303949">
+
+ <div class="group-head">
+  <div class="group-number">08</div>
+  <div>
+   <div class="group-title">APPRENTICESHIP & INDUSTRIAL TRAINING</div>
+   <div class="group-sub">SKILL DEVELOPMENT • INDUSTRY EXPERIENCE • TRAINING OPPORTUNITIES</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam" data-info="National Apprenticeship Training Scheme provides apprenticeship opportunities for eligible graduate and diploma candidates through participating organisations." data-url="https://nats.education.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NATS Apprenticeship</span>
+     <span class="exam-type">Graduate / Diploma Apprenticeship</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="National Apprenticeship Promotion Scheme provides apprenticeship opportunities for eligible candidates through registered establishments." data-url="https://www.apprenticeshipindia.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">NAPS Apprenticeship</span>
+     <span class="exam-type">ITI / Trade / Apprenticeship</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Training and apprenticeship opportunities in public sector enterprises and government organisations. Vacancies and eligibility are organisation-specific." data-url="https://www.apprenticeshipindia.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">PSU Apprentice Recruitment</span>
+     <span class="exam-type">Graduate / Diploma / ITI</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam" data-info="Trade apprenticeship opportunities in railway workshops and other railway establishments through official recruitment notices." data-url="https://www.rrbcdg.gov.in/">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Railway Apprentice Recruitment</span>
+     <span class="exam-type">ITI / Trade Qualification</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- IMPORTANT INFORMATION -->
+
+<section class="group" id="important"
+ style="--accent:#18e6ff;--badge:#12414a;--line:#28747c66;--panel:#122c32;--hover:#19434b">
+
+ <div class="group-head">
+  <div class="group-number">!</div>
+  <div>
+   <div class="group-title">IMPORTANT INFORMATION</div>
+   <div class="group-sub">READ BEFORE APPLYING</div>
+  </div>
+ </div>
+
+ <div class="exam-list" style="padding:18px">
+
+  <p class="detail-note">
+   <strong style="color:#18e6ff">1. Eligibility:</strong>
+   Educational qualifications, age limits, experience and subject requirements
+   differ between organisations and individual posts.
+  </p>
+
+  <p class="detail-note">
+   <strong style="color:#18e6ff">2. GATE:</strong>
+   A GATE score does not guarantee PSU employment. Each organisation
+   decides whether to recruit through GATE or through its own selection process.
+  </p>
+
+  <p class="detail-note">
+   <strong style="color:#18e6ff">3. B.Sc. Candidates:</strong>
+   Many engineering PSU posts require a specific engineering degree.
+   Some scientific, research and other posts accept relevant B.Sc.,
+   M.Sc. or equivalent qualifications. Always check the exact notification.
+  </p>
+
+  <p class="detail-note">
+   <strong style="color:#18e6ff">4. Diploma / ITI:</strong>
+   Several technical, apprentice and technician opportunities are
+   available for eligible diploma and ITI candidates.
+  </p>
+
+  <p class="detail-note">
+   <strong style="color:#18e6ff">5. Official Sources:</strong>
+   Always check the organisation's official recruitment or careers page
+   for application dates, syllabus, fees, vacancies and results.
+  </p>
+
+ </div>
+</section>
+
+
+<div class="empty" id="empty">
+ No matching examination found. Try another search.
+</div>
+
+</main>
+
+
+<footer>
+ <strong>DIASI EXAMHUB</strong><br>
+ A DIVISION OF DIASI<br>
+ FIND YOUR EXAM. BUILD YOUR FUTURE.<br><br>
+ Explore • Learn • Prepare • Succeed<br><br>
+ Always verify eligibility, vacancies and recruitment details
+ through official notifications.
+</footer>
+
+
+<script>
+
+"use strict";
+
+/* =====================================
+   EXAM ACCORDION
+===================================== */
+
+const exams = document.querySelectorAll(".exam");
+
+exams.forEach(item => {
+
+ const btn = item.querySelector(".exam-btn");
+ const detail = item.querySelector(".exam-detail");
+
+ const name = item.querySelector(".exam-name").textContent.trim();
+
+ const info = item.dataset.info ||
+  "Check the official recruitment notification for complete details.";
+
+ const url = item.dataset.url;
+
+ detail.innerHTML = `
+
+  <p class="detail-note">${info}</p>
+
+  <div class="detail-heading">EXAM INFORMATION</div>
+
+  <div class="detail-links">
+   <span>Eligibility Criteria</span>
+   <span>Educational Qualification</span>
+   <span>Age Limit</span>
+   <span>Selection Process</span>
+  </div>
+
+  <div class="detail-heading">EXAM RESOURCES</div>
+
+  <div class="detail-links">
+   <span>Exam Pattern</span>
+   <span>Official Syllabus</span>
+   <span>Previous Papers</span>
+   <span>Preparation Resources</span>
+  </div>
+
+  <div class="detail-heading">RECRUITMENT UPDATES</div>
+
+  <div class="detail-links">
+   <span>Recruitment Notifications</span>
+   <span>Application Details</span>
+   <span>Admit Card</span>
+   <span>Results & Updates</span>
+  </div>
+
+  <div class="detail-heading">OFFICIAL SOURCE</div>
+
+  <div class="detail-links">
+   <a href="${url}"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Visit official website of ${name}">
+      Official Website
+   </a>
+  </div>
+
+ `;
+
+ btn.setAttribute("aria-expanded","false");
+
+ detail.setAttribute("aria-label",name + " information");
+
+ btn.addEventListener("click",() => {
+
+  const isOpen = item.classList.contains("open");
+
+  // Close all other examination details
+  exams.forEach(other => {
+
+   other.classList.remove("open");
+
+   other.querySelector(".exam-btn")
+    .setAttribute("aria-expanded","false");
+
+  });
+
+  // Toggle selected examination
+  if(!isOpen){
+
+   item.classList.add("open");
+
+   btn.setAttribute("aria-expanded","true");
+
+  }
+
+ });
+
+});
+
+
+/* =====================================
+   LIVE EXAM SEARCH
+===================================== */
+
+const search = document.getElementById("search");
+
+const groups = document.querySelectorAll(".group");
+
+const empty = document.getElementById("empty");
+
+search.addEventListener("input",() => {
+
+ const q = search.value.toLowerCase().trim();
+
+ let total = 0;
+
+ groups.forEach(group => {
+
+  const items = group.querySelectorAll(".exam");
+
+  let count = 0;
+
+  items.forEach(item => {
+
+   const match = item.textContent
+    .toLowerCase()
+    .includes(q);
+
+   item.style.display = match ? "" : "none";
+
+   if(match){
+
+    count++;
+
+   }else{
+
+    item.classList.remove("open");
+
+    item.querySelector(".exam-btn")
+     .setAttribute("aria-expanded","false");
+
+   }
+
+  });
+
+  // Preserve the important information section
+  if(group.id === "important" && q === ""){
+
+   group.style.display = "";
+
+  }else{
+
+   group.style.display = count ? "" : "none";
+
+  }
+
+  total += count;
+
+ });
+
+ empty.style.display = total ? "none" : "block";
+
+});
+
+
+/* =====================================
+   QUICK NAVIGATION
+===================================== */
+
+document.querySelectorAll(".quick a").forEach(link => {
+
+ link.addEventListener("click",() => {
+
+  search.value = "";
+
+  search.dispatchEvent(new Event("input"));
+
+ });
+
+});
+
+
+/* =====================================
+   END OF DIASI EXAMHUB PAGE
+===================================== */
+
+</script>
+
+</body>
+</html>

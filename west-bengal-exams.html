@@ -1,0 +1,1105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070709">
+
+<title>West Bengal Government Exams | DIASI EXAMHUB</title>
+<meta name="description" content="Explore West Bengal government examinations including WBPSC, WBP, WBPRB, WBSSC, Primary TET and other state recruitment exams.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --bg:#070709;
+ --surface:#10131c;
+ --text:#f7f8fc;
+ --muted:#aeb6c8;
+ --pink:#ff4fa3;
+ --green:#39ff88;
+ --gold:#ffe838;
+ --orange:#ff9b45;
+ --violet:#c84bff;
+ --cyan:#18e6ff;
+ --heading:'Audiowide',sans-serif;
+ --tech:'Orbitron',sans-serif;
+ --cardfont:'Exo 2',sans-serif;
+ --bodyfont:'Space Grotesk',sans-serif;
+}
+
+*{
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
+}
+
+html{
+ scroll-behavior:smooth;
+ scroll-padding-top:90px;
+}
+
+body{
+ font-family:var(--bodyfont);
+ color:var(--text);
+ background:
+ radial-gradient(ellipse at 5% 0%,#211329 0,transparent 36%),
+ radial-gradient(ellipse at 95% 35%,#102333 0,transparent 35%),
+ var(--bg);
+ line-height:1.6;
+ overflow-x:hidden;
+}
+
+a{
+ color:inherit;
+ text-decoration:none;
+}
+
+button,input{
+ font:inherit;
+}
+
+header{
+ position:sticky;
+ top:0;
+ z-index:100;
+ background:rgba(7,7,9,.94);
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #292d39;
+}
+
+.nav{
+ max-width:1100px;
+ margin:auto;
+ padding:13px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+}
+
+.brand{
+ display:flex;
+ align-items:center;
+ gap:11px;
+ font-family:var(--heading);
+ font-size:14px;
+ font-weight:900;
+ letter-spacing:.5px;
+}
+
+.logo{
+ width:44px;
+ height:44px;
+ flex-shrink:0;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ color:var(--pink);
+ font-family:var(--tech);
+ font-size:11px;
+ border:2px solid transparent;
+ background:
+ linear-gradient(#08080b,#08080b) padding-box,
+ linear-gradient(135deg,var(--pink),var(--violet),var(--cyan),var(--green),var(--gold)) border-box;
+ box-shadow:0 0 16px #18e6ff33;
+}
+
+.brand small{
+ display:block;
+ font-family:var(--tech);
+ font-size:8px;
+ letter-spacing:2px;
+ color:var(--cyan);
+ margin-top:3px;
+}
+
+.back{
+ border:1px solid #18e6ff66;
+ border-radius:30px;
+ padding:8px 15px;
+ color:var(--cyan);
+ font-size:12px;
+ font-weight:600;
+ transition:.25s;
+}
+
+.back:hover{
+ background:#18e6ff12;
+ box-shadow:0 0 15px #18e6ff22;
+}
+
+/* HERO */
+
+.hero{
+ text-align:center;
+ max-width:950px;
+ margin:auto;
+ padding:65px 20px 35px;
+}
+
+.eyebrow{
+ display:inline-block;
+ color:var(--cyan);
+ font-family:var(--tech);
+ font-size:10px;
+ letter-spacing:3px;
+ font-weight:700;
+}
+
+h1{
+ font-family:var(--heading);
+ font-size:clamp(28px,7vw,55px);
+ line-height:1.25;
+ margin:17px 0;
+ background:linear-gradient(100deg,#fff,var(--cyan),var(--pink));
+ color:transparent;
+ background-clip:text;
+ -webkit-background-clip:text;
+}
+
+.hero p{
+ max-width:690px;
+ margin:auto;
+ color:var(--muted);
+ font-size:14px;
+}
+
+/* SEARCH */
+
+.search-wrap{
+ max-width:570px;
+ margin:27px auto 0;
+ position:relative;
+}
+
+.search-wrap input{
+ width:100%;
+ padding:15px 18px 15px 47px;
+ background:#111722;
+ border:1px solid #394457;
+ border-radius:13px;
+ color:white;
+ outline:none;
+ font-size:14px;
+ transition:.25s;
+}
+
+.search-wrap input:focus{
+ border-color:var(--cyan);
+ box-shadow:0 0 18px #18e6ff22;
+}
+
+.search-wrap input::placeholder{
+ color:#8992a5;
+}
+
+.search-icon{
+ position:absolute;
+ left:16px;
+ top:8px;
+ color:var(--cyan);
+ font-size:23px;
+}
+
+/* QUICK NAVIGATION */
+
+.quick{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:9px;
+ margin-top:20px;
+}
+
+.quick a{
+ border:1px solid #34394a;
+ background:#11141d;
+ padding:7px 13px;
+ border-radius:30px;
+ font-size:11px;
+ color:#dce4f3;
+ transition:.2s;
+}
+
+.quick a:hover{
+ border-color:var(--cyan);
+ color:var(--cyan);
+ transform:translateY(-2px);
+}
+
+/* MAIN CONTENT */
+
+.container{
+ max-width:1000px;
+ margin:auto;
+ padding:8px 20px 65px;
+}
+
+.group{
+ margin:38px 0;
+ scroll-margin-top:90px;
+ animation:rise .6s both;
+}
+
+.group-head{
+ display:flex;
+ align-items:center;
+ gap:13px;
+ margin-bottom:15px;
+}
+
+.group-number{
+ width:43px;
+ height:43px;
+ flex-shrink:0;
+ border-radius:12px;
+ display:grid;
+ place-items:center;
+ font-family:var(--tech);
+ font-size:13px;
+ font-weight:900;
+ color:var(--accent);
+ background:var(--badge);
+ border:1px solid var(--accent);
+}
+
+.group-title{
+ font-family:var(--cardfont);
+ font-size:22px;
+ font-weight:900;
+ color:var(--accent);
+ line-height:1.3;
+}
+
+.group-sub{
+ font-family:var(--tech);
+ font-size:9px;
+ color:var(--muted);
+ letter-spacing:1.2px;
+ margin-top:4px;
+}
+
+/* EXAM LIST */
+
+.exam-list{
+ border:1px solid var(--line);
+ border-radius:16px;
+ overflow:hidden;
+ background:linear-gradient(145deg,var(--panel),#0b0d13);
+ box-shadow:0 8px 30px #0003;
+}
+
+.exam{
+ border-bottom:1px solid var(--line);
+}
+
+.exam:last-child{
+ border-bottom:0;
+}
+
+.exam-btn{
+ width:100%;
+ padding:16px 18px;
+ background:transparent;
+ border:0;
+ color:var(--text);
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ text-align:left;
+ cursor:pointer;
+ transition:background .2s;
+}
+
+.exam-btn:hover{
+ background:var(--hover);
+}
+
+.exam-name{
+ font-family:var(--cardfont);
+ font-size:15px;
+ font-weight:800;
+ display:block;
+}
+
+.exam-type{
+ display:block;
+ color:var(--muted);
+ font-size:11px;
+ margin-top:4px;
+}
+
+.arrow{
+ flex-shrink:0;
+ font-size:21px;
+ color:var(--accent);
+ transition:transform .25s;
+}
+
+.exam.open .arrow{
+ transform:rotate(45deg);
+}
+
+/* EXPANDABLE DETAILS */
+
+.exam-detail{
+ display:none;
+ padding:3px 18px 18px;
+ background:#090b10;
+}
+
+.exam.open .exam-detail{
+ display:block;
+ animation:rise .25s;
+}
+
+.detail-note{
+ font-size:12px;
+ color:var(--muted);
+ margin:7px 0 13px;
+}
+
+.detail-links{
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+}
+
+.detail-links span{
+ border:1px solid var(--line);
+ border-radius:8px;
+ padding:7px 10px;
+ font-size:11px;
+ color:#e8edf7;
+}
+
+.detail-links span:before{
+ content:"› ";
+ color:var(--accent);
+ font-weight:bold;
+}
+
+/* EMPTY SEARCH RESULT */
+
+.empty{
+ display:none;
+ text-align:center;
+ padding:35px 15px;
+ color:var(--muted);
+ font-size:13px;
+}
+
+/* FOOTER */
+
+footer{
+ border-top:1px solid #252a38;
+ text-align:center;
+ padding:30px 15px;
+ color:var(--muted);
+ font-size:12px;
+}
+
+footer strong{
+ color:var(--cyan);
+ font-family:var(--heading);
+}
+
+/* ANIMATION */
+
+@keyframes rise{
+ from{
+  opacity:0;
+  transform:translateY(13px);
+ }
+ to{
+  opacity:1;
+  transform:translateY(0);
+ }
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+ .hero{
+  padding:48px 18px 30px;
+ }
+
+ .group-title{
+  font-size:18px;
+ }
+
+ .group-sub{
+  font-size:8px;
+  letter-spacing:.8px;
+ }
+
+ .exam-btn{
+  padding:14px;
+ }
+
+ .exam-name{
+  font-size:14px;
+ }
+
+ .nav{
+  padding:11px 14px;
+ }
+
+ .logo{
+  width:40px;
+  height:40px;
+ }
+
+ .back{
+  padding:7px 11px;
+  font-size:11px;
+ }
+}
+
+@media(prefers-reduced-motion:reduce){
+ *,
+ *::before,
+ *::after{
+  animation-duration:.01ms!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="nav">
+
+ <a class="brand" href="index.html">
+  <span class="logo">D80</span>
+  <span>
+   DIASI EXAMHUB
+   <small>A DIVISION OF DIASI</small>
+  </span>
+ </a>
+
+ <a class="back" href="index.html">← Back to Home</a>
+
+</nav>
+</header>
+
+<section class="hero">
+
+ <div class="eyebrow">WEST BENGAL • EXAM DIRECTORY</div>
+
+ <h1>West Bengal Exams</h1>
+
+ <p>
+ Explore West Bengal Government examinations in one organised
+ directory. Discover recruitment categories, qualification
+ levels and important examination information.
+ </p>
+
+ <div class="search-wrap">
+  <span class="search-icon">⌕</span>
+  <input
+   id="search"
+   type="search"
+   placeholder="Search any West Bengal examination..."
+   aria-label="Search West Bengal examinations">
+ </div>
+
+ <div class="quick">
+  <a href="#wbpsc">WBPSC</a>
+  <a href="#police">WBP & WBPRB</a>
+  <a href="#wbssc">WBSSC</a>
+  <a href="#tet">Primary TET</a>
+  <a href="#other">Other WB Exams</a>
+ </div>
+
+</section>
+
+
+<main class="container">
+
+
+<!-- ================================== -->
+<!-- 01. WBPSC : NEON PINK              -->
+<!-- ================================== -->
+
+<section class="group" id="wbpsc"
+ style="--accent:#ff4fa3;
+ --badge:#4b1733;
+ --line:#8a315c66;
+ --panel:#291323;
+ --hover:#421b30">
+
+ <div class="group-head">
+  <div class="group-number">01</div>
+  <div>
+   <div class="group-title">WBPSC EXAMINATIONS</div>
+   <div class="group-sub">WEST BENGAL PUBLIC SERVICE COMMISSION</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Civil Service (WBCS)</span>
+     <span class="exam-type">Graduate Level • Civil Services</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">WBPSC Clerkship Examination</span>
+     <span class="exam-type">Clerical Recruitment • Group C</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Miscellaneous Services Recruitment</span>
+     <span class="exam-type">Graduate Level • Various Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Food Sub-Inspector (Food SI)</span>
+     <span class="exam-type">Food & Supplies Department</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">ICDS Supervisor Recruitment</span>
+     <span class="exam-type">Women & Child Development</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Audit & Accounts Service</span>
+     <span class="exam-type">Graduate Level • Accounts & Finance</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Judicial Service</span>
+     <span class="exam-type">Law Graduate • Judicial Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- ================================== -->
+<!-- 02. WBP & WBPRB : NEON GREEN       -->
+<!-- ================================== -->
+
+<section class="group" id="police"
+ style="--accent:#39ff88;
+ --badge:#123e29;
+ --line:#287a4b66;
+ --panel:#11291e;
+ --hover:#193e2c">
+
+ <div class="group-head">
+  <div class="group-number">02</div>
+  <div>
+   <div class="group-title">WBP & WBPRB EXAMINATIONS</div>
+   <div class="group-sub">WEST BENGAL POLICE RECRUITMENT</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Police Constable</span>
+     <span class="exam-type">Madhyamik Level • Police Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Police Lady Constable</span>
+     <span class="exam-type">Madhyamik Level • Police Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Police Sub-Inspector (SI)</span>
+     <span class="exam-type">Graduate Level • Unarmed / Armed Branch</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Kolkata Police Constable</span>
+     <span class="exam-type">Police Recruitment • Constable</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Kolkata Police Sub-Inspector</span>
+     <span class="exam-type">Graduate Level • Police Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Excise Constable Recruitment</span>
+     <span class="exam-type">Uniformed Service • State Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Correctional Services Warder</span>
+     <span class="exam-type">Correctional Administration</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Wireless Operator Recruitment</span>
+     <span class="exam-type">Technical • Police Communication</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- ================================== -->
+<!-- 03. WBSSC : NEON GOLD              -->
+<!-- ================================== -->
+
+<section class="group" id="wbssc"
+ style="--accent:#ffe838;
+ --badge:#4b4210;
+ --line:#82732666;
+ --panel:#302b12;
+ --hover:#49401a">
+
+ <div class="group-head">
+  <div class="group-number">03</div>
+  <div>
+   <div class="group-title">WBSSC EXAMINATIONS</div>
+   <div class="group-sub">WEST BENGAL STAFF SELECTION COMMISSION</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">SLST Assistant Teacher (Class IX–X)</span>
+     <span class="exam-type">Graduate / Postgraduate • Secondary Teaching</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">SLST Assistant Teacher (Class XI–XII)</span>
+     <span class="exam-type">Postgraduate • Higher Secondary Teaching</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Upper Primary Assistant Teacher Recruitment</span>
+     <span class="exam-type">Teacher Recruitment • As Notified</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Group C Non-Teaching Recruitment</span>
+     <span class="exam-type">Clerk & Other Non-Teaching Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Group D Non-Teaching Recruitment</span>
+     <span class="exam-type">Non-Teaching Staff Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+<!-- ================================== -->
+<!-- 04. PRIMARY TET : NEON ORANGE      -->
+<!-- ================================== -->
+
+<section class="group" id="tet"
+ style="--accent:#ff9b45;
+ --badge:#593019;
+ --line:#88502b66;
+ --panel:#302015;
+ --hover:#482b19">
+
+ <div class="group-head">
+  <div class="group-number">04</div>
+  <div>
+   <div class="group-title">PRIMARY TET</div>
+   <div class="group-sub">WEST BENGAL BOARD OF PRIMARY EDUCATION</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Primary TET</span>
+     <span class="exam-type">Teacher Eligibility Test • Primary Level</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">Primary Teacher Recruitment</span>
+     <span class="exam-type">Primary School • Teacher Recruitment</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+
+</main>
+
+<!-- ================================== -->
+<!-- 05. OTHER WB EXAMS : CYAN          -->
+<!-- ================================== -->
+
+<main class="container">
+
+<section class="group" id="other"
+ style="--accent:#18e6ff;
+ --badge:#12414a;
+ --line:#28747c66;
+ --panel:#122c32;
+ --hover:#19434b">
+
+ <div class="group-head">
+  <div class="group-number">05</div>
+  <div>
+   <div class="group-title">OTHER WB EXAMINATIONS</div>
+   <div class="group-sub">OTHER WEST BENGAL GOVERNMENT RECRUITMENTS</div>
+  </div>
+ </div>
+
+ <div class="exam-list">
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">WBHRB Recruitment</span>
+     <span class="exam-type">Health Department • Medical & Healthcare Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Municipal Service Recruitment</span>
+     <span class="exam-type">Municipal Administration • Various Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Cooperative Service Recruitment</span>
+     <span class="exam-type">Cooperative Institutions • Various Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">District-Level Government Recruitment</span>
+     <span class="exam-type">District Administration • Departmental Posts</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+  <div class="exam">
+   <button class="exam-btn">
+    <span>
+     <span class="exam-name">West Bengal Departmental Recruitment</span>
+     <span class="exam-type">Various State Government Departments</span>
+    </span>
+    <span class="arrow">＋</span>
+   </button>
+   <div class="exam-detail"></div>
+  </div>
+
+ </div>
+</section>
+
+</main>
+
+
+<!-- NO RESULTS MESSAGE -->
+
+<div class="container">
+ <div class="empty" id="empty">
+  No matching examination found. Try another search.
+ </div>
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+ <strong>DIASI EXAMHUB</strong><br>
+
+ A DIVISION OF DIASI<br>
+
+ FIND YOUR EXAM. BUILD YOUR FUTURE.<br><br>
+
+ <span>
+ Always verify eligibility, recruitment details and important
+ dates through the respective official notifications.
+ </span>
+
+ <br><br>
+
+ <a href="index.html"
+ style="color:var(--cyan);font-weight:700">
+ ← Back to Homepage
+ </a>
+
+ <br><br>
+
+ © <span id="currentYear"></span> DIASI EXAMHUB.
+ All Rights Reserved.
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* =================================
+   EXAM DETAILS: EXPAND / COLLAPSE
+================================= */
+
+const exams = document.querySelectorAll(".exam");
+
+exams.forEach(item => {
+
+ const btn = item.querySelector(".exam-btn");
+ const detail = item.querySelector(".exam-detail");
+
+ const name = item.querySelector(".exam-name").textContent;
+
+ detail.innerHTML = `
+  <p class="detail-note">
+   Explore important information about ${name}.
+   Official details and verified links will be added
+   according to the relevant recruitment notification.
+  </p>
+
+  <div class="detail-links">
+   <span>Eligibility Criteria</span>
+   <span>Official Syllabus</span>
+   <span>Official Website</span>
+   <span>Official Notifications</span>
+   <span>Exam Pattern</span>
+   <span>Results & Updates</span>
+  </div>
+ `;
+
+ btn.setAttribute("aria-expanded","false");
+
+ btn.addEventListener("click", () => {
+
+  const isOpen = item.classList.contains("open");
+
+  item.classList.toggle("open", !isOpen);
+
+  btn.setAttribute(
+   "aria-expanded",
+   String(!isOpen)
+  );
+
+ });
+
+});
+
+
+/* =================================
+   EXAM SEARCH
+================================= */
+
+const search = document.getElementById("search");
+
+const groups = document.querySelectorAll(".group");
+
+const empty = document.getElementById("empty");
+
+search.addEventListener("input", () => {
+
+ const query = search.value.toLowerCase().trim();
+
+ let total = 0;
+
+ groups.forEach(group => {
+
+  let count = 0;
+
+  group.querySelectorAll(".exam").forEach(item => {
+
+   const match = item.textContent
+    .toLowerCase()
+    .includes(query);
+
+   item.style.display = match ? "" : "none";
+
+   if(match) {
+    count++;
+   }
+
+  });
+
+  group.style.display = count ? "" : "none";
+
+  total += count;
+
+ });
+
+ empty.style.display = total ? "none" : "block";
+
+});
+
+
+/* =================================
+   CURRENT YEAR
+================================= */
+
+document.getElementById("currentYear").textContent =
+ new Date().getFullYear();
+
+
+</script>
+
+</body>
+</html>
+

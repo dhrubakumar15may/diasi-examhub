@@ -1,987 +1,800 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="eVwx1j5JbkP6GkCiwa7qhezZKkTW0i2LtdemWZoARW8" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071426">
-
-<title>DIASI EXAMHUB | Find Your Exam. Build Your Future.</title>
-
-<meta name="description" content="Explore Indian Government Exams, eligibility, syllabus, previous year papers, recruitment notifications and career resources with DIASI EXAMHUB.">
-
-<style>
-:root{
---navy:#071426;
---navy2:#0c2039;
---blue:#12365a;
---cyan:#43d5ff;
---white:#ffffff;
---text:#182b43;
---muted:#718096;
---bg:#f4f7fb;
---border:#e5ebf3;
-}
-
-*{margin:0;padding:0;box-sizing:border-box}
-
-html{scroll-behavior:smooth}
-
-body{
-font-family:Arial,Helvetica,sans-serif;
-background:var(--bg);
-color:var(--text);
-line-height:1.6;
-}
-
-a{text-decoration:none;color:inherit}
-
-button,input{font:inherit}
-
-/* HEADER */
-
-header{
-background:rgba(7,20,38,.97);
-color:white;
-position:sticky;
-top:0;
-z-index:100;
-border-bottom:1px solid #203752;
-}
-
-.navbar{
-max-width:1250px;
-margin:auto;
-padding:17px 5%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
-}
-
-.brand{
-font-size:22px;
-font-weight:900;
-letter-spacing:.5px;
-white-space:nowrap;
-}
-
-.brand span{color:var(--cyan)}
-
-.navlinks{
-display:flex;
-align-items:center;
-gap:25px;
-}
-
-.navlinks a{
-font-size:13px;
-color:#d2deec;
-transition:.2s;
-}
-
-.navlinks a:hover{color:var(--cyan)}
-
-.navbutton{
-background:var(--cyan);
-color:#071426!important;
-padding:10px 17px;
-border-radius:7px;
-font-weight:bold;
-}
-
-/* HERO */
-
-.hero{
-background:
-radial-gradient(ellipse at 80% 15%,#14517c 0,transparent 38%),
-linear-gradient(125deg,#061224,#0c2949 65%,#071426);
-color:white;
-position:relative;
-overflow:hidden;
-}
-
-.hero-inner{
-max-width:1250px;
-margin:auto;
-padding:100px 6% 90px;
-text-align:center;
-}
-
-.eyebrow{
-display:inline-block;
-border:1px solid #398bb2;
-background:#ffffff0a;
-color:#85e4ff;
-border-radius:30px;
-padding:7px 16px;
-font-size:11px;
-letter-spacing:2px;
-font-weight:bold;
-}
-
-.hero h1{
-font-size:clamp(36px,7vw,72px);
-line-height:1.12;
-letter-spacing:-2px;
-margin:27px 0 18px;
-}
-
-.hero h1 span{color:var(--cyan)}
-
-.hero-desc{
-max-width:680px;
-margin:auto;
-color:#c1d2e5;
-font-size:16px;
-}
-
-.searchbox{
-max-width:700px;
-margin:35px auto 0;
-display:flex;
-background:white;
-padding:7px;
-border-radius:12px;
-box-shadow:0 15px 45px #0004;
-}
-
-.searchbox input{
-flex:1;
-min-width:0;
-border:0;
-outline:0;
-padding:14px;
-color:#172a40;
-font-size:14px;
-}
-
-.searchbox button{
-border:0;
-border-radius:8px;
-background:var(--cyan);
-color:#071426;
-font-weight:800;
-padding:13px 24px;
-cursor:pointer;
-}
-
-.hero-actions{
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:12px;
-margin-top:24px;
-}
-
-.btn{
-padding:12px 22px;
-border-radius:8px;
-font-size:13px;
-font-weight:bold;
-display:inline-block;
-}
-
-.btn-primary{
-background:var(--cyan);
-color:#071426;
-}
-
-.btn-outline{
-border:1px solid #8ba8c5;
-color:white;
-}
-
-/* TRUST STRIP */
-
-.trust{
-background:white;
-border-bottom:1px solid var(--border);
-}
-
-.trust-inner{
-max-width:1100px;
-margin:auto;
-padding:23px 5%;
-display:grid;
-grid-template-columns:repeat(3,1fr);
-text-align:center;
-gap:15px;
-}
-
-.trust-item strong{
-display:block;
-font-size:14px;
-color:#12385e;
-}
-
-.trust-item small{
-font-size:11px;
-color:var(--muted);
-}
-
-/* COMMON SECTIONS */
-
-.container{
-max-width:1200px;
-margin:auto;
-padding:75px 5%;
-}
-
-.section-heading{
-text-align:center;
-margin-bottom:38px;
-}
-
-.section-heading .mini{
-color:#078dbd;
-font-size:11px;
-font-weight:bold;
-letter-spacing:2px;
-}
-
-.section-heading h2{
-font-size:clamp(25px,4vw,36px);
-color:#102a49;
-margin:8px 0;
-}
-
-.section-heading p{
-font-size:14px;
-color:var(--muted);
-}
-
-/* CATEGORY CARDS */
-
-.grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:19px;
-}
-
-.card{
-background:white;
-border:1px solid var(--border);
-border-radius:14px;
-padding:24px;
-transition:transform .25s,box-shadow .25s;
-}
-
-.card:hover{
-transform:translateY(-5px);
-box-shadow:0 14px 32px #0c29491a;
-border-color:#a6dff0;
-}
-
-.card-icon{
-width:49px;
-height:49px;
-display:grid;
-place-items:center;
-background:#eaf8ff;
-border-radius:12px;
-font-size:24px;
-margin-bottom:17px;
-}
-
-.card h3{
-font-size:16px;
-margin-bottom:8px;
-color:#142d4a;
-}
-
-.card p{
-font-size:12px;
-color:var(--muted);
-min-height:57px;
-}
-
-.card-link{
-display:inline-block;
-margin-top:15px;
-font-size:12px;
-font-weight:bold;
-color:#008bb8;
-}
-
-/* FEATURED AREA */
-
-.featured{
-background:var(--navy);
-color:white;
-}
-
-.featured .section-heading h2{color:white}
-.featured .section-heading p{color:#aebfd3}
-
-.feature-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:17px;
-}
-
-.feature-box{
-padding:23px;
-border:1px solid #29445f;
-background:#ffffff08;
-border-radius:13px;
-}
-
-.feature-box h3{
-color:var(--cyan);
-font-size:16px;
-margin-bottom:8px;
-}
-
-.feature-box p{
-color:#b8c8da;
-font-size:13px;
-}
-
-/* RESOURCES */
-
-.resource-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:16px;
-}
-
-.resource-card{
-background:white;
-border:1px solid var(--border);
-padding:20px;
-border-radius:12px;
-display:flex;
-align-items:center;
-gap:15px;
-}
-
-.resource-icon{
-font-size:25px;
-background:#edf7fc;
-padding:12px;
-border-radius:10px;
-}
-
-.resource-card h3{font-size:14px}
-.resource-card p{font-size:11px;color:var(--muted)}
-
-/* TRUST NOTICE */
-
-.notice{
-background:#e9f6fc;
-border:1px solid #d1ebf7;
-border-radius:15px;
-padding:30px;
-text-align:center;
-}
-
-.notice h2{color:#12365a;margin-bottom:9px}
-.notice p{font-size:13px;color:#61748b}
-
-/* FOOTER */
-
-footer{
-background:#061224;
-color:white;
-padding:55px 6% 25px;
-}
-
-.footer-inner{
-max-width:1150px;
-margin:auto;
-display:grid;
-grid-template-columns:2fr 1fr 1fr;
-gap:40px;
-}
-
-.footer-brand{
-font-size:23px;
-font-weight:900;
-}
-
-.footer-brand span{color:var(--cyan)}
-
-.footer-col h3{
-font-size:13px;
-margin-bottom:14px;
-color:var(--cyan);
-}
-
-.footer-col a{
-display:block;
-font-size:12px;
-color:#b8c8d8;
-margin:9px 0;
-}
-
-.footer-about{
-font-size:12px;
-color:#aebfd0;
-margin-top:12px;
-max-width:400px;
-}
-
-.copyright{
-max-width:1150px;
-margin:35px auto 0;
-border-top:1px solid #233a52;
-padding-top:20px;
-text-align:center;
-font-size:11px;
-color:#8da3bb;
-}
-
-/* SEARCH */
-
-#noResults{
-display:none;
-text-align:center;
-padding:25px;
-color:#a04b4b;
-}
-
-@media(max-width:900px){
-.grid{grid-template-columns:repeat(2,1fr)}
-.feature-grid{grid-template-columns:1fr}
-.resource-grid{grid-template-columns:repeat(2,1fr)}
-.navlinks{gap:12px}
-}
-
-@media(max-width:600px){
-.navbar{
-padding:14px 4%;
-flex-wrap:wrap;
-justify-content:center;
-}
-.brand{font-size:20px}
-.navlinks{
-width:100%;
-justify-content:center;
-flex-wrap:wrap;
-gap:17px;
-}
-.navlinks a{font-size:11px}
-.hero-inner{padding:70px 5%}
-.hero h1{letter-spacing:-1px}
-.hero-desc{font-size:14px}
-.searchbox input{padding:11px;font-size:12px}
-.searchbox button{padding:10px 13px;font-size:11px}
-.trust-inner{grid-template-columns:1fr;gap:18px}
-.container{padding:55px 5%}
-.grid{grid-template-columns:1fr 1fr;gap:11px}
-.card{padding:16px}
-.card p{font-size:11px}
-.card h3{font-size:14px}
-.card-icon{width:42px;height:42px;font-size:20px}
-.resource-grid{grid-template-columns:1fr}
-.footer-inner{grid-template-columns:1fr;gap:25px}
-}
-
-@media(max-width:370px){
-.grid{grid-template-columns:1fr}
-}
-</style>
+  <meta name="google-site-verification" content="eVwx1j5JbkP6GkCiwa7qhezZKkTW0i2LtdemWZoARW8" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070709">
+  <meta name="description" content="DIASI EXAMHUB helps you explore Indian government examinations, official exam information, syllabus, notifications and preparation resources.">
+  <meta name="keywords" content="DIASI EXAMHUB, government exams, exam information, official syllabus, previous year question papers, West Bengal exams, India">
+  <meta name="author" content="DIASI EXAMHUB">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dhrubakumar15may.github.io/diasi-examhub/">
+  <title>DIASI EXAMHUB | Find Your Exam. Build Your Future.</title>
+
+  <style>
+    :root {
+      --bg: #070709;
+      --bg-soft: #0b0d13;
+      --surface: #10131d;
+      --surface-2: #151a27;
+      --surface-3: #1b2130;
+      --text: #f7f8fc;
+      --muted: #aeb6c9;
+      --muted-2: #7f899f;
+      --pink: #ff4fa3;
+      --cyan: #18e6ff;
+      --gold: #ffe838;
+      --green: #39ff88;
+      --violet: #c84bff;
+      --line: rgba(177, 194, 224, .14);
+      --glow-cyan: rgba(24, 230, 255, .18);
+      --glow-pink: rgba(255, 79, 163, .16);
+      --radius: 22px;
+      --max: 1180px;
+      --ease: cubic-bezier(.2,.75,.25,1);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 8% 8%, rgba(200,75,255,.10), transparent 34%),
+        radial-gradient(ellipse at 92% 18%, rgba(24,230,255,.09), transparent 32%),
+        radial-gradient(ellipse at 50% 70%, rgba(255,79,163,.045), transparent 40%),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .17;
+      background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .accent-text {
+      background: linear-gradient(100deg, var(--pink), #d66cff 42%, var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: var(--cyan); font-size: .73rem; font-weight: 800;
+      letter-spacing: .19em; text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: ""; width: 23px; height: 1px;
+      background: linear-gradient(90deg, var(--pink), var(--cyan));
+    }
+    .section { padding: 88px 0; position: relative; }
+    .section-heading { max-width: 720px; margin-bottom: 34px; }
+    .section-heading h2 {
+      margin: 12px 0 12px; font-size: clamp(2rem, 4.5vw, 3.25rem);
+      line-height: 1.08; letter-spacing: -.045em;
+    }
+    .section-heading p { color: var(--muted); margin: 0; max-width: 650px; }
+    .section-topline {
+      display: flex; align-items: end; justify-content: space-between;
+      gap: 22px; margin-bottom: 28px;
+    }
+
+    /* Scroll progress */
+    .scroll-progress {
+      position: fixed; top: 0; left: 0; z-index: 200;
+      height: 3px; width: 0;
+      background: linear-gradient(90deg, var(--pink), var(--violet), var(--cyan), var(--gold));
+      box-shadow: 0 0 14px rgba(24,230,255,.5);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(7,7,9,.78);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    }
+    .nav-wrap {
+      min-height: 78px; display: flex; align-items: center;
+      justify-content: space-between; gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .logo-slot {
+      width: 46px; height: 46px; flex: 0 0 46px;
+      display: grid; place-items: center; border-radius: 15px;
+      border: 1px solid rgba(24,230,255,.45);
+      background: linear-gradient(145deg, rgba(255,79,163,.14), rgba(24,230,255,.10));
+      box-shadow: 0 0 24px rgba(24,230,255,.10), inset 0 0 18px rgba(255,79,163,.08);
+      color: var(--text); font-size: 1.12rem; font-weight: 900;
+      letter-spacing: -.08em;
+    }
+    .brand-copy { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-size: 1.02rem; font-weight: 900; letter-spacing: .075em; white-space: nowrap; }
+    .brand-sub { margin-top: 5px; color: var(--muted-2); font-size: .58rem; letter-spacing: .16em; font-weight: 700; }
+    .nav-links { display: flex; align-items: center; gap: 27px; }
+    .nav-links a {
+      color: #c5ccda; font-size: .86rem; font-weight: 650;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--cyan); }
+    .nav-cta {
+      padding: 10px 17px; border-radius: 999px;
+      color: #071014 !important; background: linear-gradient(100deg, var(--cyan), #8af4ff);
+      box-shadow: 0 0 22px rgba(24,230,255,.16);
+    }
+    .menu-toggle {
+      display: none; width: 43px; height: 43px; border-radius: 13px;
+      color: var(--text); background: var(--surface); border: 1px solid var(--line);
+      cursor: pointer; font-size: 1.25rem;
+    }
+
+    /* Hero */
+    .hero { padding: 92px 0 64px; min-height: 590px; display: flex; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 54px; }
+    .hero h1 {
+      margin: 18px 0 20px; max-width: 760px;
+      font-size: clamp(2.8rem, 6.6vw, 5.4rem);
+      line-height: .99; letter-spacing: -.065em; font-weight: 900;
+    }
+    .hero h1 .line-two { display: block; margin-top: 9px; }
+    .hero-description { color: var(--muted); max-width: 610px; font-size: 1.04rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 10px;
+      padding: 13px 20px; border-radius: 13px; font-weight: 800; font-size: .9rem;
+      border: 1px solid transparent; cursor: pointer;
+      transition: transform .22s var(--ease), box-shadow .22s ease, border-color .22s ease;
+    }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-primary {
+      color: #071014; background: linear-gradient(105deg, var(--cyan), #9af5ff);
+      box-shadow: 0 9px 28px rgba(24,230,255,.16);
+    }
+    .btn-secondary {
+      color: var(--text); background: rgba(255,255,255,.035);
+      border-color: rgba(255,255,255,.16);
+    }
+    .btn-secondary:hover { border-color: rgba(255,79,163,.6); box-shadow: 0 8px 26px var(--glow-pink); }
+    .hero-note { margin-top: 25px; color: var(--muted-2); font-size: .78rem; }
+    .hero-note span { color: var(--green); font-weight: 800; }
+
+    .hero-visual { position: relative; min-height: 390px; display: grid; place-items: center; }
+    .orbit {
+      position: absolute; width: min(100%, 390px); aspect-ratio: 1;
+      border: 1px solid rgba(24,230,255,.20); border-radius: 50%;
+      animation: orbitSpin 34s linear infinite;
+    }
+    .orbit::before, .orbit::after {
+      content: ""; position: absolute; border-radius: 50%;
+      border: 1px dashed rgba(255,79,163,.27);
+    }
+    .orbit::before { inset: 24px; }
+    .orbit::after { inset: 52px; border-color: rgba(255,232,56,.18); }
+    .orbit-dot {
+      position: absolute; width: 12px; height: 12px; border-radius: 50%;
+      background: var(--pink); top: 14%; left: 17%;
+      box-shadow: 0 0 18px var(--pink);
+    }
+    .orbit-dot.two { top: auto; left: auto; right: 10%; bottom: 27%; background: var(--cyan); box-shadow: 0 0 18px var(--cyan); }
+    .hero-panel {
+      position: relative; z-index: 2; width: min(100%, 340px); padding: 30px;
+      border-radius: 28px; border: 1px solid rgba(24,230,255,.25);
+      background: linear-gradient(145deg, rgba(22,28,43,.94), rgba(10,12,19,.94));
+      box-shadow: 0 25px 90px rgba(0,0,0,.48), 0 0 50px rgba(24,230,255,.08);
+      transform: rotate(-3deg); animation: panelFloat 6s ease-in-out infinite;
+    }
+    .panel-top { display: flex; justify-content: space-between; align-items: center; }
+    .panel-tag {
+      font-size: .65rem; color: var(--cyan); font-weight: 900;
+      letter-spacing: .16em; text-transform: uppercase;
+    }
+    .live-dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; box-shadow: 0 0 12px var(--green); }
+    .panel-symbol {
+      margin: 25px auto 20px; width: 104px; height: 104px; display: grid; place-items: center;
+      border-radius: 30px; font-size: 3.2rem; font-weight: 900;
+      color: var(--text); border: 1px solid rgba(255,79,163,.38);
+      background: linear-gradient(145deg, rgba(255,79,163,.17), rgba(24,230,255,.13));
+      box-shadow: inset 0 0 35px rgba(24,230,255,.08), 0 0 35px rgba(255,79,163,.09);
+    }
+    .panel-title { text-align: center; font-size: 1.32rem; font-weight: 900; letter-spacing: .04em; }
+    .panel-sub { text-align: center; color: var(--muted); font-size: .77rem; margin-top: 5px; }
+    .panel-bars { display: grid; gap: 9px; margin-top: 25px; }
+    .panel-bar { height: 7px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; }
+    .panel-bar span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--pink), var(--cyan)); }
+    .panel-bar:nth-child(1) span { width: 88%; }
+    .panel-bar:nth-child(2) span { width: 66%; background: linear-gradient(90deg, var(--violet), var(--pink)); }
+    .panel-bar:nth-child(3) span { width: 76%; background: linear-gradient(90deg, var(--gold), var(--green)); }
+    .float-chip {
+      position: absolute; z-index: 3; padding: 10px 14px; border-radius: 12px;
+      background: rgba(17,21,32,.92); border: 1px solid var(--line);
+      box-shadow: 0 12px 30px rgba(0,0,0,.25); font-size: .72rem; font-weight: 800;
+      animation: chipFloat 5s ease-in-out infinite;
+    }
+    .chip-one { top: 15%; right: 0; color: var(--gold); }
+    .chip-two { bottom: 13%; left: 0; color: var(--cyan); animation-delay: -2s; }
+
+    /* Ticker */
+    .ticker-wrap { border-block: 1px solid rgba(24,230,255,.14); background: rgba(13,17,26,.72); overflow: hidden; }
+    .ticker { display: flex; width: max-content; animation: tickerMove 34s linear infinite; }
+    .ticker-group { display: flex; align-items: center; gap: 28px; padding: 13px 14px; white-space: nowrap; }
+    .ticker-item { color: #c8d0df; font-size: .73rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .ticker-item::before { content: "✦"; color: var(--pink); margin-right: 12px; }
+
+    /* Search */
+    .search-area { padding: 34px 0 0; }
+    .search-box {
+      display: flex; align-items: center; gap: 13px; max-width: 700px;
+      padding: 7px 8px 7px 18px; border-radius: 16px;
+      background: rgba(16,19,29,.9); border: 1px solid rgba(24,230,255,.2);
+      box-shadow: 0 12px 40px rgba(0,0,0,.16);
+    }
+    .search-icon { color: var(--cyan); font-size: 1.1rem; }
+    .search-box input {
+      flex: 1; min-width: 0; padding: 10px 0; color: var(--text);
+      background: transparent; border: 0; outline: 0; font: inherit; font-size: .92rem;
+    }
+    .search-box input::placeholder { color: #788399; }
+    .search-hint { color: var(--muted-2); font-size: .72rem; padding-right: 10px; }
+
+    /* Category cards */
+    .category-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .category-card {
+      --card-accent: var(--cyan);
+      position: relative; min-height: 210px; padding: 23px;
+      overflow: hidden; border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(20,25,38,.96), rgba(12,15,23,.96));
+      border: 1px solid var(--line);
+      transition: transform .28s var(--ease), border-color .28s ease, box-shadow .28s ease;
+      isolation: isolate;
+    }
+    .category-card::before {
+      content: ""; position: absolute; z-index: -1; width: 170px; height: 170px;
+      top: -90px; right: -70px; border-radius: 50%;
+      background: var(--card-accent); opacity: .10; filter: blur(38px);
+      transition: opacity .3s ease, transform .3s ease;
+    }
+    .category-card::after {
+      content: ""; position: absolute; left: 23px; right: 23px; bottom: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--card-accent), transparent); opacity: .5;
+    }
+    .category-card:hover {
+      transform: translateY(-7px); border-color: color-mix(in srgb, var(--card-accent) 48%, transparent);
+      box-shadow: 0 18px 42px rgba(0,0,0,.28), 0 0 28px color-mix(in srgb, var(--card-accent) 10%, transparent);
+    }
+    .category-card:hover::before { opacity: .2; transform: scale(1.25); }
+    .card-icon {
+      width: 48px; height: 48px; display: grid; place-items: center;
+      border-radius: 15px; margin-bottom: 18px; font-size: 1.35rem;
+      color: var(--card-accent); background: color-mix(in srgb, var(--card-accent) 10%, transparent);
+      border: 1px solid color-mix(in srgb, var(--card-accent) 28%, transparent);
+    }
+    .category-card h3 { margin: 0 0 8px; font-size: 1.02rem; letter-spacing: -.02em; }
+    .category-card p { margin: 0; color: var(--muted); font-size: .79rem; line-height: 1.55; min-height: 49px; }
+    .card-link {
+      display: inline-flex; align-items: center; gap: 8px; margin-top: 17px;
+      color: var(--card-accent); font-size: .76rem; font-weight: 900;
+      letter-spacing: .045em; text-transform: uppercase;
+    }
+    .card-link span { transition: transform .2s ease; }
+    .category-card:hover .card-link span { transform: translateX(5px); }
+    .category-card[hidden] { display: none !important; }
+
+    .category-card.pink { --card-accent: var(--pink); }
+    .category-card.cyan { --card-accent: var(--cyan); }
+    .category-card.gold { --card-accent: var(--gold); }
+    .category-card.green { --card-accent: var(--green); }
+    .category-card.violet { --card-accent: var(--violet); }
+
+    .section-resource {
+      background: linear-gradient(180deg, transparent, rgba(17,21,32,.58) 22%, rgba(17,21,32,.58) 78%, transparent);
+      border-block: 1px solid rgba(255,255,255,.045);
+    }
+    .resource-card { min-height: 220px; }
+    .resource-card .card-icon { font-size: 1.25rem; }
+    .section-footer-note {
+      margin-top: 22px; padding: 14px 17px; border-radius: 13px;
+      color: var(--muted); background: rgba(255,255,255,.025);
+      border: 1px solid rgba(255,255,255,.07); font-size: .78rem;
+    }
+    .section-footer-note strong { color: var(--gold); }
+
+    /* About / trust strip */
+    .feature-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 38px;
+    }
+    .feature {
+      display: flex; align-items: flex-start; gap: 13px; padding: 18px;
+      border: 1px solid var(--line); border-radius: 17px; background: rgba(16,19,29,.62);
+    }
+    .feature-icon { color: var(--green); font-size: 1.15rem; }
+    .feature h3 { margin: 0 0 4px; font-size: .85rem; }
+    .feature p { margin: 0; color: var(--muted); font-size: .73rem; }
+
+    .about-panel {
+      display: grid; grid-template-columns: 1fr .72fr; gap: 35px; align-items: center;
+      padding: clamp(25px, 5vw, 48px); border-radius: 28px;
+      background: linear-gradient(120deg, rgba(255,79,163,.08), rgba(24,230,255,.07)),
+                  rgba(16,19,29,.88);
+      border: 1px solid rgba(24,230,255,.17);
+      box-shadow: 0 22px 70px rgba(0,0,0,.2);
+    }
+    .about-panel h2 { margin: 12px 0; font-size: clamp(1.8rem, 3.7vw, 2.7rem); line-height: 1.1; letter-spacing: -.045em; }
+    .about-panel p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .about-mark {
+      min-height: 170px; display: grid; place-items: center; text-align: center;
+      border-radius: 22px; border: 1px solid rgba(255,79,163,.25);
+      background: radial-gradient(circle, rgba(24,230,255,.11), transparent 66%);
+    }
+    .about-mark strong { display: block; font-size: 1.45rem; letter-spacing: .12em; }
+    .about-mark span { display: block; color: var(--muted-2); font-size: .67rem; letter-spacing: .2em; font-weight: 800; margin-top: 7px; }
+
+    /* Footer */
+    .site-footer { padding: 35px 0 25px; border-top: 1px solid rgba(255,255,255,.08); background: rgba(5,6,9,.55); }
+    .footer-main { display: flex; justify-content: space-between; align-items: center; gap: 25px; }
+    .footer-brand p { margin: 9px 0 0; color: var(--muted-2); font-size: .72rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 19px; }
+    .footer-links a { color: var(--muted); font-size: .76rem; }
+    .footer-links a:hover { color: var(--cyan); }
+    .footer-bottom {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.06);
+      color: #737e93; font-size: .68rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 300; display: none; place-items: center;
+      padding: 20px; background: rgba(0,0,0,.72); backdrop-filter: blur(9px);
+    }
+    .modal-backdrop.show { display: grid; animation: fadeIn .2s ease both; }
+    .modal {
+      width: min(100%, 430px); padding: 28px; border-radius: 22px;
+      background: #111622; border: 1px solid rgba(24,230,255,.25);
+      box-shadow: 0 25px 90px rgba(0,0,0,.55); text-align: center;
+      animation: modalIn .25s var(--ease) both;
+    }
+    .modal-symbol { font-size: 2rem; margin-bottom: 10px; }
+    .modal h3 { margin: 0 0 8px; font-size: 1.3rem; }
+    .modal p { margin: 0; color: var(--muted); font-size: .85rem; }
+    .modal-close {
+      margin-top: 22px; padding: 10px 22px; border: 0; border-radius: 11px;
+      color: #071014; background: var(--cyan); font-weight: 900; cursor: pointer;
+    }
+    .empty-state { display: none; margin-top: 18px; color: var(--muted); font-size: .85rem; }
+    .empty-state.show { display: block; }
+
+    /* Reveal animations */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s var(--ease), transform .75s var(--ease); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .delay-1 { transition-delay: .08s; }
+    .delay-2 { transition-delay: .16s; }
+    .delay-3 { transition-delay: .24s; }
+
+    @keyframes orbitSpin { to { transform: rotate(360deg); } }
+    @keyframes panelFloat { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-12px) rotate(-1deg); } }
+    @keyframes chipFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes tickerMove { to { transform: translateX(-50%); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes modalIn { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr .82fr; gap: 25px; }
+      .category-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-visual { min-height: 340px; }
+      .orbit { width: 310px; }
+      .hero-panel { width: 285px; padding: 23px; }
+      .chip-one { right: -4px; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 30px, var(--max)); }
+      .nav-wrap { min-height: 68px; }
+      .logo-slot { width: 40px; height: 40px; flex-basis: 40px; border-radius: 13px; }
+      .brand-name { font-size: .88rem; }
+      .brand-sub { font-size: .52rem; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links {
+        display: none; position: absolute; top: 68px; left: 15px; right: 15px;
+        padding: 17px; border-radius: 17px; background: rgba(13,17,26,.98);
+        border: 1px solid var(--line); box-shadow: 0 18px 45px rgba(0,0,0,.4);
+        flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.open { display: flex; animation: fadeIn .18s ease both; }
+      .nav-links a { padding: 12px 9px; }
+      .nav-links .nav-cta { text-align: center; margin-top: 7px; }
+      .hero { padding: 65px 0 45px; min-height: auto; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: clamp(2.65rem, 13vw, 4.1rem); }
+      .hero-description { font-size: .94rem; }
+      .hero-visual { min-height: 330px; margin-top: 6px; }
+      .orbit { width: 300px; }
+      .hero-panel { width: 270px; }
+      .chip-one { right: 2%; top: 10%; }
+      .chip-two { left: 1%; bottom: 8%; }
+      .section { padding: 66px 0; }
+      .section-topline { display: block; }
+      .section-heading { margin-bottom: 25px; }
+      .category-grid { gap: 12px; }
+      .category-card { padding: 17px; min-height: 207px; border-radius: 18px; }
+      .card-icon { width: 42px; height: 42px; margin-bottom: 14px; border-radius: 13px; }
+      .category-card h3 { font-size: .91rem; }
+      .category-card p { font-size: .72rem; min-height: 58px; }
+      .card-link { font-size: .68rem; margin-top: 13px; }
+      .search-box { padding-left: 13px; }
+      .search-hint { display: none; }
+      .feature-strip { grid-template-columns: 1fr; }
+      .about-panel { grid-template-columns: 1fr; }
+      .about-mark { min-height: 125px; }
+      .footer-main { align-items: flex-start; flex-direction: column; }
+      .footer-bottom { flex-direction: column; }
+    }
+    @media (max-width: 370px) {
+      .category-grid { grid-template-columns: 1fr; }
+      .category-card { min-height: 185px; }
+      .category-card p { min-height: 0; }
+      .hero-actions .btn { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important; animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important; transition-duration: .01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
 </head>
 
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<header>
-<div class="navbar">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="DIASI EXAMHUB home">
+        <!-- Original DIASI logo can be added later at assets/diasi-logo.png -->
+        <div class="logo-slot" aria-label="Temporary logo placeholder">D</div>
+        <div class="brand-copy">
+          <span class="brand-name">DIASI <span class="accent-text">EXAMHUB</span></span>
+          <span class="brand-sub">A DIVISION OF DIASI</span>
+        </div>
+      </a>
 
-<a href="#home" class="brand">
-DIASI <span>EXAMHUB</span>
-</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
 
-<nav class="navlinks">
-<a href="#home">Home</a>
-<a href="#exams">Exams</a>
-<a href="#resources">Resources</a>
-<a href="#about">About</a>
-<a href="#exams" class="navbutton">Explore Now ↗</a>
-</nav>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#exam-information">Exam Information</a>
+        <a href="#resource-library">Resource Library</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#exam-information">Explore Exams ↗</a>
+      </nav>
+    </div>
+  </header>
 
-</div>
-</header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Your exam journey starts here</span>
+          <h1>FIND YOUR EXAM.<span class="line-two accent-text">BUILD YOUR FUTURE.</span></h1>
+          <p class="hero-description">
+            Explore government examinations across India, understand official exam information
+            and discover useful preparation resources — all organised in one place.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#exam-information">Explore Exam Information <span>↗</span></a>
+            <a class="btn btn-secondary" href="#resource-library">Open Resource Library <span>→</span></a>
+          </div>
+          <p class="hero-note"><span>✦</span> Clear information. Organised resources. Smarter preparation.</p>
+        </div>
 
-<!-- HERO -->
+        <div class="hero-visual reveal delay-2" aria-label="DIASI EXAMHUB visual">
+          <div class="orbit"><span class="orbit-dot"></span><span class="orbit-dot two"></span></div>
+          <div class="float-chip chip-one">✦ EXAM DISCOVERY</div>
+          <div class="float-chip chip-two">↗ YOUR NEXT STEP</div>
+          <div class="hero-panel">
+            <div class="panel-top"><span class="panel-tag">DIASI EXAMHUB</span><span class="live-dot"></span></div>
+            <div class="panel-symbol">D<span class="accent-text">+</span></div>
+            <div class="panel-title">PLAN WITH CLARITY</div>
+            <div class="panel-sub">Explore • Understand • Prepare</div>
+            <div class="panel-bars"><div class="panel-bar"><span></span></div><div class="panel-bar"><span></span></div><div class="panel-bar"><span></span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="hero" id="home">
-<div class="hero-inner">
+    <div class="ticker-wrap" aria-label="Portal highlights">
+      <div class="ticker">
+        <div class="ticker-group">
+          <span class="ticker-item">Central Government</span><span class="ticker-item">West Bengal</span>
+          <span class="ticker-item">Other State Exams</span><span class="ticker-item">Defence & Uniformed Services</span>
+          <span class="ticker-item">Teaching & Education</span><span class="ticker-item">PSU & Technical</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span class="ticker-item">Central Government</span><span class="ticker-item">West Bengal</span>
+          <span class="ticker-item">Other State Exams</span><span class="ticker-item">Defence & Uniformed Services</span>
+          <span class="ticker-item">Teaching & Education</span><span class="ticker-item">PSU & Technical</span>
+        </div>
+      </div>
+    </div>
 
-<div class="eyebrow">A DIVISION OF DIASI</div>
+    <section class="section" id="exam-information">
+      <div class="container">
+        <div class="section-topline">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Explore by opportunity</span>
+            <h2>Exam <span class="accent-text">Information</span></h2>
+            <p>Find the right examination category and explore its important details, including eligibility, official syllabus, exam pattern, official website and notifications.</p>
+          </div>
+        </div>
 
-<h1>
-FIND YOUR EXAM.<br>
-<span>BUILD YOUR FUTURE.</span>
-</h1>
+        <div class="search-area reveal">
+          <label class="search-box" for="examSearch">
+            <span class="search-icon">⌕</span>
+            <input id="examSearch" type="search" placeholder="Search a category — e.g. West Bengal, Defence, Teaching..." autocomplete="off">
+            <span class="search-hint">LIVE SEARCH</span>
+          </label>
+          <p class="empty-state" id="searchEmpty">No matching category found. Try another search.</p>
+        </div>
 
-<p class="hero-desc">
-Explore Government Examinations, Discover Career Opportunities,
-Understand Eligibility and Access Reliable Study Resources —
-All in One Place.
-</p>
+        <div class="category-grid" id="examGrid" style="margin-top:24px">
+          <article class="category-card cyan reveal" data-search="central government ssc upsc railway banking central">
+            <div class="card-icon">⌂</div><h3>Central Government</h3>
+            <p>Explore national-level recruitment examinations and central services.</p>
+            <a class="card-link" href="#" data-coming="Central Government">Explore Category <span>↗</span></a>
+          </article>
+          <article class="category-card pink reveal delay-1" data-search="west bengal wbpsc wbp wbprb wbssc tet state">
+            <div class="card-icon">◈</div><h3>West Bengal</h3>
+            <p>Discover West Bengal state recruitment examinations and updates.</p>
+            <a class="card-link" href="west-bengal.html">Explore Category <span>↗</span></a>
+          </article>
+          <article class="category-card violet reveal delay-2" data-search="other state state government recruitment">
+            <div class="card-icon">⌖</div><h3>Other State</h3>
+            <p>Explore government recruitment opportunities across other states.</p>
+            <a class="card-link" href="#" data-coming="Other State">Explore Category <span>↗</span></a>
+          </article>
+          <article class="category-card gold reveal delay-3" data-search="defence uniformed services army navy air force police">
+            <div class="card-icon">✧</div><h3>Defence & Uniformed Services</h3>
+            <p>Find defence, paramilitary and uniformed service examination information.</p>
+            <a class="card-link" href="#" data-coming="Defence & Uniformed Services">Explore Category <span>↗</span></a>
+          </article>
+          <article class="category-card green reveal" data-search="teaching education teacher tet education">
+            <div class="card-icon">▤</div><h3>Teaching & Education</h3>
+            <p>Explore teaching eligibility tests, recruitment and education-sector exams.</p>
+            <a class="card-link" href="#" data-coming="Teaching & Education">Explore Category <span>↗</span></a>
+          </article>
+          <article class="category-card cyan reveal delay-1" data-search="psu technical engineering technician">
+            <div class="card-icon">⌘</div><h3>PSU & Technical</h3>
+            <p>Discover technical recruitment and public sector opportunities.</p>
+            <a class="card-link" href="#" data-coming="PSU & Technical">Explore Category <span>↗</span></a>
+          </article>
+          <article class="category-card pink reveal delay-2" data-search="other government jobs recruitment">
+            <div class="card-icon">✦</div><h3>Other Government Jobs</h3>
+            <p>Explore additional government departments, posts and recruitment paths.</p>
+            <a class="card-link" href="#" data-coming="Other Government Jobs">Explore Category <span>↗</span></a>
+          </article>
+        </div>
 
-<div class="searchbox">
-<input id="searchInput" type="search"
-placeholder="Search exams, jobs, syllabus...">
-<button onclick="searchExams()">SEARCH ↗</button>
-</div>
+        <div class="section-footer-note reveal">
+          <strong>Information note:</strong> Always verify eligibility, dates and recruitment notices on the relevant official website before applying.
+        </div>
+      </div>
+    </section>
 
-<div class="hero-actions">
-<a href="#exams" class="btn btn-primary">Explore Examinations ↗</a>
-<a href="#resources" class="btn btn-outline">Browse Resources</a>
-</div>
+    <section class="section section-resource" id="resource-library">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Prepare with purpose</span>
+          <h2>Exam Resource <span class="accent-text">Library</span></h2>
+          <p>Find preparation resources arranged by the same exam categories. Each exam resource area can include previous year question papers, answer keys, notes, practice sets, mock tests and preparation guides.</p>
+        </div>
 
-</div>
-</section>
+        <div class="category-grid" id="resourceGrid">
+          <article class="category-card resource-card violet reveal" data-search="central government ssc upsc railway banking central">
+            <div class="card-icon">▧</div><h3>Central Government</h3>
+            <p>Preparation materials for national-level examinations and recruitment.</p>
+            <a class="card-link" href="#" data-coming="Central Government resources">Open Resources <span>↗</span></a>
+          </article>
+          <article class="category-card resource-card cyan reveal delay-1" data-search="west bengal wbpsc wbp wbprb wbssc tet state">
+            <div class="card-icon">▤</div><h3>West Bengal</h3>
+            <p>Browse West Bengal exam preparation resources and study materials.</p>
+            <a class="card-link" href="west-bengal.html">Open Resources <span>↗</span></a>
+          </article>
+          <article class="category-card resource-card pink reveal delay-2" data-search="other state state government recruitment">
+            <div class="card-icon">▦</div><h3>Other State</h3>
+            <p>Preparation resources for state-level recruitment examinations.</p>
+            <a class="card-link" href="#" data-coming="Other State resources">Open Resources <span>↗</span></a>
+          </article>
+          <article class="category-card resource-card gold reveal delay-3" data-search="defence uniformed services army navy air force police">
+            <div class="card-icon">▣</div><h3>Defence & Uniformed Services</h3>
+            <p>Practice and learning resources for defence and uniformed services.</p>
+            <a class="card-link" href="#" data-coming="Defence & Uniformed Services resources">Open Resources <span>↗</span></a>
+          </article>
+          <article class="category-card resource-card green reveal" data-search="teaching education teacher tet education">
+            <div class="card-icon">▥</div><h3>Teaching & Education</h3>
+            <p>Study materials and practice resources for teaching examinations.</p>
+            <a class="card-link" href="#" data-coming="Teaching & Education resources">Open Resources <span>↗</span></a>
+          </article>
+          <article class="category-card resource-card violet reveal delay-1" data-search="psu technical engineering technician">
+            <div class="card-icon">⌘</div><h3>PSU & Technical</h3>
+            <p>Technical learning resources and practice material for relevant exams.</p>
+            <a class="card-link" href="#" data-coming="PSU & Technical resources">Open Resources <span>↗</span></a>
+          </article>
+          <article class="category-card resource-card cyan reveal delay-2" data-search="other government jobs recruitment">
+            <div class="card-icon">▣</div><h3>Other Government Jobs</h3>
+            <p>Explore additional preparation resources for government job exams.</p>
+            <a class="card-link" href="#" data-coming="Other Government Jobs resources">Open Resources <span>↗</span></a>
+          </article>
+        </div>
 
-<!-- TRUST STRIP -->
+        <div class="feature-strip">
+          <div class="feature reveal"><span class="feature-icon">✓</span><div><h3>Organised by exam</h3><p>Resources grouped in a clear category structure.</p></div></div>
+          <div class="feature reveal delay-1"><span class="feature-icon">↗</span><div><h3>Official-source awareness</h3><p>Use official sources to confirm important details.</p></div></div>
+          <div class="feature reveal delay-2"><span class="feature-icon">◎</span><div><h3>Preparation support</h3><p>Useful study resources in one organised library.</p></div></div>
+        </div>
+      </div>
+    </section>
 
-<section class="trust">
-<div class="trust-inner">
-<div class="trust-item">
-<strong>ALL INDIA COVERAGE</strong>
-<small>Central & State Examinations</small>
-</div>
-<div class="trust-item">
-<strong>EXAM INFORMATION</strong>
-<small>Eligibility, Syllabus & Updates</small>
-</div>
-<div class="trust-item">
-<strong>RESOURCE LIBRARY</strong>
-<small>PYQs, Notes & Study Materials</small>
-</div>
-</div>
-</section>
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-panel reveal">
+          <div>
+            <span class="eyebrow">About the platform</span>
+            <h2>One organised place for your <span class="accent-text">next opportunity.</span></h2>
+            <p>
+              DIASI EXAMHUB is an information and resource platform designed to make
+              examination discovery easier. Its goal is to organise exam details and
+              preparation resources in a simple structure, so learners can explore
+              opportunities with greater clarity.
+            </p>
+          </div>
+          <div class="about-mark">
+            <div><strong class="accent-text">DIASI EXAMHUB</strong><span>A DIVISION OF DIASI</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<!-- EXAM CATEGORIES -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <div class="logo-slot" aria-hidden="true">D</div>
+            <div class="brand-copy">
+              <span class="brand-name">DIASI <span class="accent-text">EXAMHUB</span></span>
+              <span class="brand-sub">A DIVISION OF DIASI</span>
+            </div>
+          </a>
+          <p>FIND YOUR EXAM. BUILD YOUR FUTURE.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#exam-information">Exam Information</a>
+          <a href="#resource-library">Resource Library</a>
+          <a href="#about">About</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> DIASI EXAMHUB. All rights reserved.</span>
+        <span>Independent information platform. Always check official recruitment sources.</span>
+      </div>
+    </div>
+  </footer>
 
-<section class="container" id="exams">
-
-<div class="section-heading">
-<div class="mini">EXPLORE OPPORTUNITIES</div>
-<h2>Explore Exam Categories</h2>
-<p>Discover government career opportunities across India.</p>
-</div>
-
-<div class="grid" id="examGrid">
-
-<div class="card" data-search="central government upsc ssc railway banking">
-<div class="card-icon">🏛️</div>
-<h3>Central Government</h3>
-<p>UPSC, SSC, Railways, Banking and central recruitment examinations.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="west bengal wbpsc wbp police wbssc tet">
-<div class="card-icon">📍</div>
-<h3>West Bengal Exams</h3>
-<p>WBPSC, WBP, Kolkata Police, WBSSC, TET and state recruitment.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="other state psc police staff selection">
-<div class="card-icon">🌐</div>
-<h3>Other State Exams</h3>
-<p>State PSC, Police, Staff Selection and other state opportunities.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="defence army navy air force nda cds capf">
-<div class="card-icon">🛡️</div>
-<h3>Defence & Security</h3>
-<p>Army, Navy, Air Force, NDA, CDS and CAPF examinations.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="teaching academic ctet tet ugc net kvs nvs">
-<div class="card-icon">🎓</div>
-<h3>Teaching & Academic</h3>
-<p>CTET, State TET, UGC NET, KVS, NVS and academic opportunities.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="psu technical gate engineering diploma technician">
-<div class="card-icon">⚙️</div>
-<h3>PSU & Technical Jobs</h3>
-<p>GATE recruitment, Engineering, Diploma and Technical posts.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="health agriculture court postal municipal jobs">
-<div class="card-icon">💼</div>
-<h3>Other Government Jobs</h3>
-<p>Health, Agriculture, Court, Postal and Municipal recruitment.</p>
-<a href="#resources" class="card-link">Explore Category ↗</a>
-</div>
-
-<div class="card" data-search="exam calendar recruitment notifications latest updates">
-<div class="card-icon">📅</div>
-<h3>Exam Updates & Calendar</h3>
-<p>Explore recruitment notices, important dates and examination updates.</p>
-<a href="#updates" class="card-link">Explore Updates ↗</a>
-</div>
-
-</div>
-
-<div id="noResults">No matching category found. Try another search.</div>
-
-</section>
-
-<!-- FEATURES -->
-
-<section class="featured" id="updates">
-<div class="container">
-
-<div class="section-heading">
-<div class="mini">YOUR EXAM JOURNEY</div>
-<h2>Everything You Need to Know</h2>
-<p>Understand every important part of your examination.</p>
-</div>
-
-<div class="feature-grid">
-
-<div class="feature-box">
-<h3>01 / Eligibility Explorer</h3>
-<p>Understand educational qualifications, age criteria, category relaxation and other eligibility conditions.</p>
-</div>
-
-<div class="feature-box">
-<h3>02 / Complete Syllabus</h3>
-<p>Explore subject-wise topics, examination patterns and official syllabus resources.</p>
-</div>
-
-<div class="feature-box">
-<h3>03 / Recruitment Updates</h3>
-<p>Find notifications, application information, admit card and result links from official sources.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-
-<!-- RESOURCES -->
-
-<section class="container" id="resources">
-
-  <div class="section-heading">
-    <div class="mini">EXPLORE EXAM RESOURCES</div>
-    <h2>Exam Resource Library</h2>
-    <p>Explore government examinations and find the resources you need for your preparation.</p>
+  <div class="modal-backdrop" id="comingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-symbol">✦</div>
+      <h3 id="modalTitle">Coming Soon</h3>
+      <p id="modalMessage">This category is being organised. Please check back later.</p>
+      <button class="modal-close" id="modalClose">Got it</button>
+    </div>
   </div>
 
-  <div class="resource-grid">
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
 
-    <a href="central-government.html" class="resource-card">
-      <div class="resource-icon">🏛️</div>
-      <div>
-        <h3>Central Government Exams</h3>
-        <p>SSC, UPSC, Railway, Banking and other central exams.</p>
-      </div>
-    </a>
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '×' : '☰';
+    });
 
-    <a href="west-bengal.html" class="resource-card">
-      <div class="resource-icon">📍</div>
-      <div>
-        <h3>West Bengal Government Exams</h3>
-        <p>WBPSC, WBP, WBSSC, TET and other WB exams.</p>
-      </div>
-    </a>
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      });
+    });
 
-    <a href="other-state.html" class="resource-card">
-      <div class="resource-icon">🗺️</div>
-      <div>
-        <h3>Other State Government Exams</h3>
-        <p>State PSC, Police and other state recruitment exams.</p>
-      </div>
-    </a>
+    // Category search: filters both exam information and resource cards
+    const examSearch = document.getElementById('examSearch');
+    const searchableCards = document.querySelectorAll('#examGrid .category-card, #resourceGrid .category-card');
+    const searchEmpty = document.getElementById('searchEmpty');
 
-    <a href="defence.html" class="resource-card">
-      <div class="resource-icon">🛡️</div>
-      <div>
-        <h3>Defence & Uniformed Services</h3>
-        <p>NDA, CDS, Agniveer, CAPF and other defence exams.</p>
-      </div>
-    </a>
+    examSearch.addEventListener('input', () => {
+      const query = examSearch.value.trim().toLowerCase();
+      let visibleCount = 0;
 
-    <a href="teaching.html" class="resource-card">
-      <div class="resource-icon">🎓</div>
-      <div>
-        <h3>Teaching & Education Exams</h3>
-        <p>CTET, State TET, NET, SET and teaching recruitment.</p>
-      </div>
-    </a>
+      searchableCards.forEach(card => {
+        const searchableText = (card.dataset.search + ' ' + card.innerText).toLowerCase();
+        const matches = searchableText.includes(query);
+        card.hidden = !matches;
+        if (matches && card.closest('#examGrid')) visibleCount++;
+      });
 
-    <a href="technical.html" class="resource-card">
-      <div class="resource-icon">⚙️</div>
-      <div>
-        <h3>PSU & Technical Exams</h3>
-        <p>GATE, ISRO, DRDO and technical recruitment exams.</p>
-      </div>
-    </a>
+      searchEmpty.classList.toggle('show', query.length > 0 && visibleCount === 0);
+    });
 
-    <a href="other-government-jobs.html" class="resource-card">
-      <div class="resource-icon">💼</div>
-      <div>
-        <h3>Other Government Jobs</h3>
-        <p>Explore other government organisations and job opportunities.</p>
-      </div>
-    </a>
+    // Coming-soon dialog for sections that have not been published yet
+    const modal = document.getElementById('comingModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalMessage = document.getElementById('modalMessage');
+    const modalClose = document.getElementById('modalClose');
 
-  </div>
-</section>
+    document.querySelectorAll('[data-coming]').forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        modalTitle.textContent = link.dataset.coming;
+        modalMessage.textContent = 'This section is planned for DIASI EXAMHUB and is not published yet. It will become available after its information and resources are organised.';
+        modal.classList.add('show');
+        modalClose.focus();
+      });
+    });
 
-<!-- OFFICIAL WEBSITES -->
-
-<section class="container" id="official-websites">
-
-  <div class="section-heading">
-    <div class="mini">TRUSTED GOVERNMENT SOURCES</div>
-    <h2>Official Government Websites</h2>
-    <p>Visit official recruitment portals for notifications, applications, results and updates.</p>
-  </div>
-
-  <div class="resource-grid">
-
-    <a class="resource-card" href="https://ssc.gov.in/" target="_blank" rel="noopener">
-      <div class="resource-icon">🏛️</div>
-      <div>
-        <h3>SSC Official Website</h3>
-        <p>Staff Selection Commission</p>
-      </div>
-    </a>
-
-    <a class="resource-card" href="https://upsc.gov.in/" target="_blank" rel="noopener">
-      <div class="resource-icon">📋</div>
-      <div>
-        <h3>UPSC Official Website</h3>
-        <p>Union Public Service Commission</p>
-      </div>
-    </a>
-
-    <a class="resource-card" href="https://www.rrbcdg.gov.in/" target="_blank" rel="noopener">
-      <div class="resource-icon">🚆</div>
-      <div>
-        <h3>Railway Recruitment Board</h3>
-        <p>Official RRB Chandigarh portal</p>
-      </div>
-    </a>
-
-    <a class="resource-card" href="https://www.ibps.in/" target="_blank" rel="noopener">
-      <div class="resource-icon">🏦</div>
-      <div>
-        <h3>IBPS Official Website</h3>
-        <p>Institute of Banking Personnel Selection</p>
-      </div>
-    </a>
-
-    <a class="resource-card" href="https://psc.wb.gov.in/" target="_blank" rel="noopener">
-      <div class="resource-icon">📍</div>
-      <div>
-        <h3>WBPSC Official Website</h3>
-        <p>West Bengal Public Service Commission</p>
-      </div>
-    </a>
-
-    <a class="resource-card" href="https://prb.wb.gov.in/" target="_blank" rel="noopener">
-      <div class="resource-icon">👮</div>
-      <div>
-        <h3>WBPRB Official Website</h3>
-        <p>West Bengal Police Recruitment Board</p>
-      </div>
-    </a>
-
-  </div>
-</section>
-
-
-<!-- ABOUT -->
-
-<section class="container" id="about">
-<div class="notice">
-<h2>Knowledge. Opportunities. A Better Future.</h2>
-<p>
-DIASI EXAMHUB is an independent educational information platform
-designed to help aspirants explore government examinations and
-career opportunities across India.
-</p>
-<p style="margin-top:12px">
-<strong>Important:</strong> DIASI EXAMHUB is not affiliated with any
-government authority. Always verify recruitment information through
-the relevant official notification and website.
-</p>
-</div>
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-<div class="footer-inner">
-
-<div>
-<div class="footer-brand">DIASI <span>EXAMHUB</span></div>
-<p class="footer-about">
-A Division of DIASI — THE WORLD DECODED.
-Your destination for government examination information,
-career opportunities and study resources.
-</p>
-</div>
-
-<div class="footer-col">
-<h3>EXPLORE</h3>
-<a href="#home">Home</a>
-<a href="#exams">Exam Categories</a>
-<a href="#updates">Exam Updates</a>
-<a href="#resources">Resource Library</a>
-</div>
-
-<div class="footer-col">
-<h3>INFORMATION</h3>
-<a href="#about">About Us</a>
-<a href="#about">Disclaimer</a>
-<a href="#about">Contact</a>
-</div>
-
-</div>
-
-<div class="copyright">
-<p>© 2026 DIASI EXAMHUB. All Rights Reserved.</p>
-<p>A DIVISION OF DIASI | FIND YOUR EXAM. BUILD YOUR FUTURE.</p>
-</div>
-</footer>
-
-<script>
-function searchExams(){
-
-const query=document
-.getElementById("searchInput")
-.value.toLowerCase().trim();
-
-const cards=document.querySelectorAll("#examGrid .card");
-
-let found=0;
-
-cards.forEach(card=>{
-
-const content=(
-card.innerText+" "+card.dataset.search
-).toLowerCase();
-
-const match=content.includes(query);
-
-card.style.display=match?"block":"none";
-
-if(match) found++;
-
-});
-
-document.getElementById("noResults").style.display=
-found===0?"block":"none";
-
-document.getElementById("exams").scrollIntoView({
-behavior:"smooth"
-});
-
-}
-
-document.getElementById("searchInput")
-.addEventListener("keydown",function(event){
-
-if(event.key==="Enter"){
-searchExams();
-}
-
-});
-</script>
-
-<script>
-document.querySelectorAll('#examGrid .card').forEach(card => {
-  if (card.querySelector('h3')?.innerText.trim() === 'West Bengal Exams') {
-    const link = card.querySelector('.card-link');
-    if (link) {
-      link.href = 'west-bengal.html';
+    function closeModal() {
+      modal.classList.remove('show');
     }
-  }
-});
-</script>
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', event => {
+      if (event.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeModal();
+    });
 
+    // Scroll reveal animation (respects reduced-motion preference)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
+    } else {
+      document.querySelectorAll('.reveal').forEach(element => element.classList.add('visible'));
+    }
 
-<section class="exam-section" id="wbpsc">
-  <h2>WBPSC EXAMINATIONS</h2>
-  <p>Explore West Bengal Public Service Commission examinations.</p>
+    // Reading progress indicator
+    const progress = document.getElementById('scrollProgress');
+    function updateProgress() {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      progress.style.width = percent + '%';
+    }
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
 
-  <div class="exam-grid">
-
-    <div class="exam-card">
-      <h3>WBCS</h3>
-      <p>West Bengal Civil Service Examination</p>
-      <a href="https://psc.wb.gov.in/" target="_blank">Official Website ↗</a>
-    </div>
-
-    <div class="exam-card">
-      <h3>Miscellaneous Services</h3>
-      <p>WBPSC Miscellaneous Services Recruitment</p>
-      <a href="https://psc.wb.gov.in/" target="_blank">Official Website ↗</a>
-    </div>
-
-    <div class="exam-card">
-      <h3>Clerkship Examination</h3>
-      <p>Clerical recruitment through WBPSC</p>
-      <a href="https://psc.wb.gov.in/" target="_blank">Official Website ↗</a>
-    </div>
-
-    <div class="exam-card">
-      <h3>Other WBPSC Exams</h3>
-      <p>Explore other commission recruitment examinations.</p>
-      <a href="https://psc.wb.gov.in/" target="_blank">Official Website ↗</a>
-    </div>
-
-  </div>
-</section>
-
-<style>
-.exam-section {
-  padding: 35px 18px;
-  color: #ffffff;
-  font-family: Arial, sans-serif;
-}
-.exam-section h2 {
-  color: #22d3ee;
-  font-size: 25px;
-  text-align: center;
-}
-.exam-section > p {
-  text-align: center;
-  color: #b8c7d9;
-}
-.exam-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  margin-top: 25px;
-}
-.exam-card {
-  background: #10243b;
-  border: 1px solid #1e526c;
-  border-radius: 14px;
-  padding: 20px;
-}
-.exam-card h3 {
-  color: #22d3ee;
-}
-.exam-card p {
-  color: #d0dbea;
-  line-height: 1.5;
-}
-.exam-card a {
-  color: #22d3ee;
-  text-decoration: none;
-  font-weight: bold;
-}
-</style>
-
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

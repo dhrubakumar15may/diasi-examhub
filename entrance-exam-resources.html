@@ -1,0 +1,2014 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070709">
+
+<title>Entrance Exam Resources | DIASI EXAMHUB</title>
+
+<meta name="description" content="Explore entrance examination resources for engineering, medical, university admissions, postgraduate studies, law, management, design and other entrance examinations across India.">
+
+<style>
+
+:root{
+ --bg:#070709;
+ --surface:#10121b;
+ --surface2:#171a26;
+ --text:#f7f8fc;
+ --muted:#b4bacb;
+
+ --cyan:#18e6ff;
+ --pink:#ff4fa3;
+ --green:#39ff88;
+ --gold:#ffe838;
+ --orange:#ff9b45;
+ --violet:#c84bff;
+ --blue:#438bff;
+}
+
+*{
+ box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
+}
+
+body{
+ margin:0;
+ background:var(--bg);
+ color:var(--text);
+ font-family:Arial,Helvetica,sans-serif;
+ line-height:1.6;
+}
+
+a{
+ color:inherit;
+ text-decoration:none;
+}
+
+/* HEADER */
+
+header{
+ position:sticky;
+ top:0;
+ z-index:10;
+ background:#090a0ff2;
+ backdrop-filter:blur(14px);
+ border-bottom:1px solid #252938;
+ padding:14px 5%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+}
+
+.brand{
+ font-weight:900;
+ letter-spacing:1px;
+ font-size:19px;
+}
+
+.brand span{
+ color:var(--cyan);
+}
+
+.brand small{
+ display:block;
+ color:var(--muted);
+ font-size:9px;
+ letter-spacing:2px;
+}
+
+.back{
+ border:1px solid #34394a;
+ border-radius:30px;
+ padding:8px 15px;
+ color:var(--cyan);
+ font-size:13px;
+}
+
+/* HERO */
+
+.hero{
+ text-align:center;
+ padding:65px 18px 42px;
+ background:
+ radial-gradient(
+ ellipse at 50% 0%,
+ #183044 0%,
+ transparent 65%
+ );
+}
+
+.eyebrow{
+ color:var(--cyan);
+ font-size:11px;
+ letter-spacing:3px;
+ font-weight:bold;
+}
+
+h1{
+ font-size:clamp(30px,6vw,52px);
+ line-height:1.15;
+ margin:14px 0;
+}
+
+h1 span{
+ background:linear-gradient(
+ 90deg,
+ var(--cyan),
+ var(--pink),
+ var(--violet)
+ );
+ background-clip:text;
+ color:transparent;
+}
+
+.hero p{
+ max-width:680px;
+ margin:12px auto;
+ color:var(--muted);
+}
+
+.search-wrap{
+ max-width:580px;
+ margin:25px auto 0;
+}
+
+input{
+ width:100%;
+ padding:16px 19px;
+ border-radius:14px;
+ border:1px solid #34394a;
+ background:#111522;
+ color:white;
+ font-size:15px;
+ outline:none;
+}
+
+input:focus{
+ border-color:var(--cyan);
+ box-shadow:0 0 15px #18e6ff22;
+}
+
+/* QUICK NAVIGATION */
+
+.quick{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:9px;
+ padding:0 15px 30px;
+}
+
+.quick a{
+ border:1px solid #34394a;
+ border-radius:30px;
+ padding:7px 13px;
+ color:var(--muted);
+ font-size:12px;
+ transition:.2s;
+}
+
+.quick a:hover{
+ border-color:var(--cyan);
+ color:var(--cyan);
+}
+
+/* MAIN */
+
+main{
+ max-width:1100px;
+ margin:auto;
+ padding:0 17px 65px;
+}
+
+.group{
+ margin:28px 0 42px;
+ scroll-margin-top:90px;
+}
+
+.group-title{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ border-bottom:1px solid #292d3a;
+ padding-bottom:12px;
+ margin-bottom:17px;
+}
+
+.group-title h2{
+ font-size:23px;
+ margin:0;
+}
+
+.group-title .line{
+ height:3px;
+ flex:1;
+ border-radius:5px;
+}
+
+/* EXAM CARDS */
+
+.exam-list{
+ display:grid;
+ gap:12px;
+}
+
+.exam{
+ background:var(--surface);
+ border:1px solid #282d3b;
+ border-radius:15px;
+ overflow:hidden;
+ transition:.2s;
+}
+
+.exam:hover{
+ transform:translateY(-2px);
+ border-color:#586176;
+}
+
+.exam summary{
+ list-style:none;
+ cursor:pointer;
+ padding:17px 18px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+}
+
+.exam summary::-webkit-details-marker{
+ display:none;
+}
+
+.exam-name{
+ font-weight:700;
+ font-size:15px;
+}
+
+.exam-meta{
+ display:flex;
+ gap:8px;
+ align-items:center;
+ flex-wrap:wrap;
+}
+
+.tag{
+ font-size:10px;
+ border:1px solid #454b5c;
+ color:var(--muted);
+ border-radius:20px;
+ padding:3px 9px;
+}
+
+.arrow{
+ color:var(--cyan);
+ font-size:20px;
+ transition:.2s;
+}
+
+details[open] .arrow{
+ transform:rotate(180deg);
+}
+
+/* RESOURCES */
+
+.resources{
+ padding:4px 17px 18px;
+ border-top:1px solid #292d3a;
+}
+
+.resources h3{
+ font-size:13px;
+ color:var(--cyan);
+ margin:15px 0 10px;
+}
+
+.resource-grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:9px;
+}
+
+.resource{
+ background:var(--surface2);
+ border:1px solid #303647;
+ border-radius:10px;
+ padding:11px 12px;
+}
+
+.resource strong{
+ display:block;
+ font-size:13px;
+}
+
+.resource small{
+ display:block;
+ color:var(--muted);
+ font-size:11px;
+ margin-top:3px;
+}
+
+.status{
+ color:var(--gold)!important;
+}
+
+.note{
+ margin-top:13px;
+ padding:11px 13px;
+ border-left:3px solid var(--cyan);
+ background:#18e6ff0b;
+ color:var(--muted);
+ font-size:12px;
+}
+
+.empty{
+ display:none;
+ text-align:center;
+ padding:25px;
+ color:var(--muted);
+ background:var(--surface);
+ border-radius:12px;
+}
+
+/* FOOTER */
+
+footer{
+ border-top:1px solid #252938;
+ text-align:center;
+ padding:28px 15px;
+ color:var(--muted);
+ font-size:12px;
+}
+
+footer strong{
+ color:var(--cyan);
+}
+
+/* MOBILE */
+
+@media(max-width:560px){
+
+ header{
+  padding:12px 15px;
+ }
+
+ .brand{
+  font-size:16px;
+ }
+
+ .hero{
+  padding-top:48px;
+ }
+
+ .resource-grid{
+  grid-template-columns:1fr;
+ }
+
+ .group-title h2{
+  font-size:19px;
+ }
+
+ .exam summary{
+  padding:15px 13px;
+ }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+ *,
+ *::before,
+ *::after{
+  scroll-behavior:auto!important;
+  transition:none!important;
+ }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+ <a class="brand" href="index.html">
+  DIASI <span>EXAMHUB</span>
+  <small>A DIVISION OF DIASI</small>
+ </a>
+
+ <a class="back" href="index.html">
+  ← Home
+ </a>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+ <div class="eyebrow">
+  NATIONAL & STATE LEVEL ENTRANCE EXAMINATIONS
+ </div>
+
+ <h1>
+  Entrance <span>Resource Library</span>
+ </h1>
+
+ <p>
+  Explore entrance examinations across India.
+  Find previous year papers, answer keys, study materials,
+  notes, practice sets and preparation resources
+  in one organised library.
+ </p>
+
+ <div class="search-wrap">
+
+  <input
+   id="search"
+   type="search"
+   placeholder="Search entrance exam or resource..."
+   aria-label="Search entrance examinations and resources"
+  >
+
+ </div>
+
+</section>
+
+<!-- QUICK NAVIGATION -->
+
+<nav class="quick" aria-label="Entrance examination categories">
+
+ <a href="#engineering">Engineering</a>
+ <a href="#medical">Medical</a>
+ <a href="#university">University</a>
+ <a href="#science">Science</a>
+ <a href="#pg">Postgraduate</a>
+ <a href="#law">Law</a>
+ <a href="#management">Management</a>
+ <a href="#design">Design</a>
+ <a href="#agriculture">Agriculture</a>
+ <a href="#diploma">Diploma</a>
+ <a href="#school">School Level</a>
+ <a href="#other">Other Exams</a>
+
+</nav>
+
+<main>
+
+<!-- 01 ENGINEERING & ARCHITECTURE -->
+
+<div class="group" id="engineering" data-group="engineering">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--cyan)">
+   01. Engineering & Architecture
+  </h2>
+
+  <div class="line" style="background:var(--cyan)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JEE Main</span>
+    <span class="exam-meta">
+     <span class="tag">Engineering</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JEE Main">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JEE Advanced</span>
+    <span class="exam-meta">
+     <span class="tag">IIT Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JEE Advanced">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">WBJEE</span>
+    <span class="exam-meta">
+     <span class="tag">West Bengal</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="WBJEE">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">BITSAT</span>
+    <span class="exam-meta">
+     <span class="tag">University</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="BITSAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">VITEEE</span>
+    <span class="exam-meta">
+     <span class="tag">Engineering</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="VITEEE">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">COMEDK UGET</span>
+    <span class="exam-meta">
+     <span class="tag">Engineering</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="COMEDK UGET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">MHT CET</span>
+    <span class="exam-meta">
+     <span class="tag">Maharashtra</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="MHT CET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">KCET</span>
+    <span class="exam-meta">
+     <span class="tag">Karnataka</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="KCET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">AP EAPCET</span>
+    <span class="exam-meta">
+     <span class="tag">Andhra Pradesh</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AP EAPCET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">TG EAPCET</span>
+    <span class="exam-meta">
+     <span class="tag">Telangana</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="TG EAPCET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NATA</span>
+    <span class="exam-meta">
+     <span class="tag">Architecture</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NATA">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JEE Main Paper 2</span>
+    <span class="exam-meta">
+     <span class="tag">B.Arch / B.Planning</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JEE Main Paper 2">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- 02 MEDICAL & HEALTHCARE -->
+
+<div class="group" id="medical" data-group="medical">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--pink)">
+   02. Medical & Healthcare
+  </h2>
+
+  <div class="line" style="background:var(--pink)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NEET UG</span>
+    <span class="exam-meta">
+     <span class="tag">Medical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NEET UG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NEET PG</span>
+    <span class="exam-meta">
+     <span class="tag">Postgraduate Medical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NEET PG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">INI CET</span>
+    <span class="exam-meta">
+     <span class="tag">Medical PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="INI CET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NEET MDS</span>
+    <span class="exam-meta">
+     <span class="tag">Dental PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NEET MDS">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">AIAPGET</span>
+    <span class="exam-meta">
+     <span class="tag">AYUSH PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AIAPGET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NEET SS</span>
+    <span class="exam-meta">
+     <span class="tag">Super Speciality</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NEET SS">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JENPAS-UG</span>
+    <span class="exam-meta">
+     <span class="tag">West Bengal</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JENPAS UG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">ANM & GNM Entrance</span>
+    <span class="exam-meta">
+     <span class="tag">Nursing</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="ANM GNM">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">B.Sc. Nursing Entrance</span>
+    <span class="exam-meta">
+     <span class="tag">Nursing</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="BSc Nursing Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Paramedical Entrance Examinations</span>
+    <span class="exam-meta">
+     <span class="tag">Allied Healthcare</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Paramedical Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- 03 UNIVERSITY & UNDERGRADUATE -->
+
+<div class="group" id="university" data-group="university">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--green)">
+   03. University & Undergraduate
+  </h2>
+
+  <div class="line" style="background:var(--green)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CUET UG</span>
+    <span class="exam-meta">
+     <span class="tag">Central Universities</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CUET UG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Presidency University Admission Test (PUBDET)</span>
+    <span class="exam-meta">
+     <span class="tag">West Bengal</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="PUBDET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Jadavpur University Entrance / Admission</span>
+    <span class="exam-meta">
+     <span class="tag">West Bengal</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Jadavpur University Admission">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IISER Aptitude Test (IAT)</span>
+    <span class="exam-meta">
+     <span class="tag">Science UG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IISER IAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NEST</span>
+    <span class="exam-meta">
+     <span class="tag">Integrated Science</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NEST">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IACS Undergraduate Admission</span>
+    <span class="exam-meta">
+     <span class="tag">Science Research</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IACS Admission">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- 04 SCIENCE & RESEARCH ENTRANCE -->
+
+<div class="group" id="science" data-group="science">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--violet)">
+   04. Science & Research
+  </h2>
+
+  <div class="line" style="background:var(--violet)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IISc Undergraduate Admission</span>
+    <span class="exam-meta">
+     <span class="tag">Science Research</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IISc Undergraduate">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IISER Aptitude Test (IAT)</span>
+    <span class="exam-meta">
+     <span class="tag">Research UG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IISER IAT Science">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NEST</span>
+    <span class="exam-meta">
+     <span class="tag">Integrated MSc</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NEST Science">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">ISI Admission Test</span>
+    <span class="exam-meta">
+     <span class="tag">Mathematics & Statistics</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="ISI Admission Test">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CMI Entrance Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Mathematics & CS</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CMI Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IACS Admission</span>
+    <span class="exam-meta">
+     <span class="tag">Research Science</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IACS Admission Research">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 05 POSTGRADUATE ENTRANCE -->
+
+<div class="group" id="pg" data-group="pg">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--gold)">
+   05. Postgraduate Entrance
+  </h2>
+
+  <div class="line" style="background:var(--gold)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CUET PG</span>
+    <span class="exam-meta">
+     <span class="tag">PG Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CUET PG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IIT JAM</span>
+    <span class="exam-meta">
+     <span class="tag">MSc Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IIT JAM">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">GATE</span>
+    <span class="exam-meta">
+     <span class="tag">PG / Technical</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="GATE">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">TIFR Graduate School Admission</span>
+    <span class="exam-meta">
+     <span class="tag">Research PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="TIFR Graduate School">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JEST</span>
+    <span class="exam-meta">
+     <span class="tag">Physics / Research</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JEST">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">ISI M.Stat / M.Math Admission</span>
+    <span class="exam-meta">
+     <span class="tag">Statistics / Mathematics</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="ISI MStat MMath">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">DUET / University PG Admissions</span>
+    <span class="exam-meta">
+     <span class="tag">University PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="University PG Admissions">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 06 LAW & LEGAL STUDIES -->
+
+<div class="group" id="law" data-group="law">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--orange)">
+   06. Law & Legal Studies
+  </h2>
+
+  <div class="line" style="background:var(--orange)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CLAT UG</span>
+    <span class="exam-meta">
+     <span class="tag">Law UG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CLAT UG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CLAT PG</span>
+    <span class="exam-meta">
+     <span class="tag">Law PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CLAT PG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">AILET UG</span>
+    <span class="exam-meta">
+     <span class="tag">Law UG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AILET UG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">AILET PG</span>
+    <span class="exam-meta">
+     <span class="tag">Law PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AILET PG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">SLAT</span>
+    <span class="exam-meta">
+     <span class="tag">Law Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="SLAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">MH CET Law</span>
+    <span class="exam-meta">
+     <span class="tag">Law Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="MH CET Law">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">LSAT India</span>
+    <span class="exam-meta">
+     <span class="tag">Law Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="LSAT India">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 07 MANAGEMENT & BUSINESS -->
+
+<div class="group" id="management" data-group="management">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--blue)">
+   07. Management & Business
+  </h2>
+
+  <div class="line" style="background:var(--blue)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CAT</span>
+    <span class="exam-meta">
+     <span class="tag">MBA Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">XAT</span>
+    <span class="exam-meta">
+     <span class="tag">MBA Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="XAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CMAT</span>
+    <span class="exam-meta">
+     <span class="tag">Management</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CMAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">MAT</span>
+    <span class="exam-meta">
+     <span class="tag">MBA Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="MAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">ATMA</span>
+    <span class="exam-meta">
+     <span class="tag">Management</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="ATMA">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">SNAP</span>
+    <span class="exam-meta">
+     <span class="tag">Symbiosis MBA</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="SNAP">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NMAT</span>
+    <span class="exam-meta">
+     <span class="tag">Management</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NMAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">MAH MBA CET</span>
+    <span class="exam-meta">
+     <span class="tag">State Level MBA</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="MAH MBA CET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 08 DESIGN, FASHION & CREATIVE -->
+
+<div class="group" id="design" data-group="design">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--pink)">
+   08. Design, Fashion & Creative
+  </h2>
+
+  <div class="line" style="background:var(--pink)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">UCEED</span>
+    <span class="exam-meta">
+     <span class="tag">Design UG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="UCEED">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CEED</span>
+    <span class="exam-meta">
+     <span class="tag">Design PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CEED">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NID DAT</span>
+    <span class="exam-meta">
+     <span class="tag">Design Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NID DAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NIFT Entrance Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Fashion & Design</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NIFT Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">FDDI AIST</span>
+    <span class="exam-meta">
+     <span class="tag">Fashion & Footwear</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="FDDI AIST">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IIAD Entrance Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Creative Design</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IIAD Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+<!-- 09 AGRICULTURE & ALLIED SCIENCES -->
+
+<div class="group" id="agriculture" data-group="agriculture">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--green)">
+   09. Agriculture & Allied Sciences
+  </h2>
+
+  <div class="line" style="background:var(--green)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">ICAR AIEEA (UG)</span>
+    <span class="exam-meta">
+     <span class="tag">Agriculture UG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="ICAR AIEEA UG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">ICAR AIEEA (PG)</span>
+    <span class="exam-meta">
+     <span class="tag">Agriculture PG</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="ICAR AIEEA PG">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CUET UG Agriculture</span>
+    <span class="exam-meta">
+     <span class="tag">Agriculture</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CUET UG Agriculture">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">BHU Agriculture Entrance / Admission</span>
+    <span class="exam-meta">
+     <span class="tag">University Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="BHU Agriculture">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">State Agriculture University Admissions</span>
+    <span class="exam-meta">
+     <span class="tag">State Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="State Agriculture University">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 10 DIPLOMA & POLYTECHNIC -->
+
+<div class="group" id="diploma" data-group="diploma">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--cyan)">
+   10. Diploma & Polytechnic
+  </h2>
+
+  <div class="line" style="background:var(--cyan)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JEXPO</span>
+    <span class="exam-meta">
+     <span class="tag">West Bengal Diploma</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JEXPO">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">VOCLET</span>
+    <span class="exam-meta">
+     <span class="tag">Lateral Entry</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="VOCLET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">JELET</span>
+    <span class="exam-meta">
+     <span class="tag">Engineering Lateral Entry</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JELET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">AP POLYCET</span>
+    <span class="exam-meta">
+     <span class="tag">Andhra Pradesh</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AP POLYCET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">TS POLYCET</span>
+    <span class="exam-meta">
+     <span class="tag">Telangana</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="TS POLYCET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">DCECE Bihar</span>
+    <span class="exam-meta">
+     <span class="tag">Bihar Polytechnic</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="DCECE Bihar">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Other State Polytechnic Entrance Exams</span>
+    <span class="exam-meta">
+     <span class="tag">State Level</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Other State Polytechnic">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 11 SCHOOL LEVEL ENTRANCE -->
+
+<div class="group" id="school" data-group="school">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--violet)">
+   11. School-Level Entrance
+  </h2>
+
+  <div class="line" style="background:var(--violet)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Sainik School Entrance (AISSEE)</span>
+    <span class="exam-meta">
+     <span class="tag">School Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AISSEE">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Rashtriya Military Schools CET</span>
+    <span class="exam-meta">
+     <span class="tag">School Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="RMS CET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">RIMC Entrance Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Defence School</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="RIMC Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Navodaya Vidyalaya Selection Test (JNVST)</span>
+    <span class="exam-meta">
+     <span class="tag">School Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="JNVST">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Kendriya Vidyalaya Admission</span>
+    <span class="exam-meta">
+     <span class="tag">School Admission</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Kendriya Vidyalaya Admission">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- 12 OTHER ENTRANCE EXAMINATIONS -->
+
+<div class="group" id="other" data-group="other">
+
+ <div class="group-title">
+
+  <h2 style="color:var(--gold)">
+   12. Other Entrance Examinations
+  </h2>
+
+  <div class="line" style="background:var(--gold)"></div>
+
+ </div>
+
+ <div class="exam-list">
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NCHM JEE</span>
+    <span class="exam-meta">
+     <span class="tag">Hotel Management</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NCHM JEE">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">CUET UG Mass Communication</span>
+    <span class="exam-meta">
+     <span class="tag">Media Studies</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="CUET Mass Communication">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">IIHM eCHAT</span>
+    <span class="exam-meta">
+     <span class="tag">Hotel Management</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IIHM eCHAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Indian Maritime University CET (IMU CET)</span>
+    <span class="exam-meta">
+     <span class="tag">Maritime Studies</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="IMU CET">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">AFCAT</span>
+    <span class="exam-meta">
+     <span class="tag">Defence Career</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="AFCAT">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">NDA Entrance Examination</span>
+    <span class="exam-meta">
+     <span class="tag">Defence Career</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="NDA Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+  <details class="exam">
+   <summary>
+    <span class="exam-name">Other University & Professional Entrance Exams</span>
+    <span class="exam-meta">
+     <span class="tag">Various Fields</span>
+     <span class="arrow">⌄</span>
+    </span>
+   </summary>
+   <div class="resources" data-exam="Other University Professional Entrance">
+    <h3>Preparation Resources</h3>
+   </div>
+  </details>
+
+ </div>
+</div>
+
+
+<!-- EMPTY SEARCH RESULT -->
+
+<div class="empty" id="empty">
+ No matching exam or resource found.
+</div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+ <strong>DIASI EXAMHUB</strong>
+
+ <br>
+
+ A DIVISION OF DIASI
+
+ <br><br>
+
+ Explore Opportunities. Prepare with Purpose. Build Your Future.
+
+ <br><br>
+
+ <span>
+ Resource availability and official links will be added after verification.
+ </span>
+
+</footer>
+
+
+<!-- RESOURCE LIBRARY & SEARCH SYSTEM -->
+
+<script>
+
+const resourceTypes=[
+
+ [
+  "Previous Year Question Papers (PYQ)",
+  "Past examination papers and practice material."
+ ],
+
+ [
+  "Answer Keys",
+  "Official or verified answer-key resources."
+ ],
+
+ [
+  "Study Materials",
+  "Subject-wise learning materials."
+ ],
+
+ [
+  "Notes",
+  "Topic-wise revision notes."
+ ],
+
+ [
+  "Practice Sets",
+  "Additional question practice."
+ ],
+
+ [
+  "Mock Tests",
+  "Exam-style practice tests."
+ ],
+
+ [
+  "Preparation Guides",
+  "Preparation strategy and guidance."
+ ]
+
+];
+
+
+/* GENERATE RESOURCE CARDS */
+
+document.querySelectorAll(".resources").forEach(panel=>{
+
+ resourceTypes.forEach(([name,description])=>{
+
+  const item=document.createElement("div");
+
+  item.className="resource";
+
+  const strong=document.createElement("strong");
+  strong.textContent=name;
+
+  const small=document.createElement("small");
+  small.textContent=description;
+
+  const status=document.createElement("small");
+  status.className="status";
+  status.textContent="Resources coming soon";
+
+  item.appendChild(strong);
+  item.appendChild(small);
+  item.appendChild(status);
+
+  panel.appendChild(item);
+
+ });
+
+ const note=document.createElement("div");
+
+ note.className="note";
+
+ note.textContent=
+ "Verified resource links will be added here. Always check the relevant official examination website for authentic documents and updates.";
+
+ panel.appendChild(note);
+
+});
+
+
+/* SEARCH FUNCTIONALITY */
+
+const search=document.getElementById("search");
+
+const exams=[
+ ...document.querySelectorAll(".exam")
+];
+
+const groups=[
+ ...document.querySelectorAll(".group")
+];
+
+const empty=document.getElementById("empty");
+
+
+search.addEventListener("input",()=>{
+
+ const term=search.value.trim().toLowerCase();
+
+ let total=0;
+
+ exams.forEach(exam=>{
+
+  const match=
+   exam.innerText.toLowerCase().includes(term);
+
+  exam.style.display=match?"":"none";
+
+  if(match){
+
+   total++;
+
+  }
+
+ });
+
+ groups.forEach(group=>{
+
+  const visible=[
+   ...group.querySelectorAll(".exam")
+  ].some(exam=>exam.style.display!=="none");
+
+  group.style.display=visible?"":"none";
+
+ });
+
+ empty.style.display=total?"none":"block";
+
+});
+
+
+/* QUICK NAVIGATION SEARCH RESET */
+
+document.querySelectorAll(".quick a").forEach(link=>{
+
+ link.addEventListener("click",()=>{
+
+  search.value="";
+
+  exams.forEach(exam=>{
+
+   exam.style.display="";
+
+  });
+
+  groups.forEach(group=>{
+
+   group.style.display="";
+
+  });
+
+  empty.style.display="none";
+
+ });
+
+});
+
+</script>
+
+</body>
+</html>

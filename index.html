@@ -805,6 +805,13 @@ searchExams();
 
 });
 </script>
+<script>
+document.querySelectorAll('.card').forEach(card => {
+  if (card.innerText.includes('West Bengal Exams')) {
+    card.href = 'west-bengal.html';
+  }
+});
+</script>
 
 </body>
 </html>

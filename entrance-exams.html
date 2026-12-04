@@ -1068,9 +1068,10 @@ footer strong{color:var(--cyan)}
  through the respective official notifications.
 </footer>
 
+
 <script>
 /* EXAM ACCORDION */
-/* PART 2A - OFFICIAL RESOURCE DATA */
+/* PART 1A - OFFICIAL RESOURCE DATA */
 
 const examResources = {
 
@@ -1091,7 +1092,8 @@ const examResources = {
   },
 
   "JEE Main": {
-    website: "https://jeemain.nta.nic.in/"
+    website: "https://jeemain.nta.nic.in/",
+    syllabus: "https://jeemain.nta.nic.in/"
   },
 
   "JEE Advanced": {
@@ -1099,7 +1101,8 @@ const examResources = {
   },
 
   "WBJEE": {
-    website: "https://wbjeeb.nic.in/wbjee/"
+    website: "https://wbjeeb.nic.in/wbjee/",
+    papers: "https://wbjeeb.nic.in/old-question-paper-wbjee/"
   },
 
   "BITSAT": {
@@ -1123,22 +1126,21 @@ const examResources = {
   },
 
   "JENPAS-UG": {
-    website: "https://wbjeeb.nic.in/jenpas-ug/"
+    website: "https://wbjeeb.in/jenpas-ug/",
+    syllabus: "https://wbjeeb.in/jenpas-ug/",
+    papers: "https://wbjeeb.in/jenpas-ug/"
   },
 
   "State Nursing & Paramedical Entrance Exams": {
-    website: "https://wbjeeb.nic.in/"
+    website: "https://wbjeeb.in/"
   },
 
   "Other Medical & Allied Health Admissions": {
     website: "https://mcc.nic.in/"
-  }
-
-,
-  /* UNIVERSITY & GENERAL UG */
+  },
 
   "CUET-UG": {
-    website: "https://cuet.nta.nic.in/"
+    website: "https://nta.gov.in/exams/cuet/"
   },
 
   "University-specific Entrance Examinations": {
@@ -1146,17 +1148,21 @@ const examResources = {
   },
 
   "State University Admission Tests": {
-    website: "https://wbjeeb.nic.in/"
+    website: "https://wbjeeb.in/"
   },
 
   /* SCIENCE & RESEARCH */
 
   "IISER Aptitude Test (IAT)": {
-    website: "https://iiseradmission.in/"
+    website: "https://iiseradmission.in/",
+    syllabus: "https://info.iiseradmission.in/pages/faq.html",
+    papers: "https://info.iiseradmission.in/pages/faq.html"
   },
 
   "NEST": {
-    website: "https://www.nestexam.in/"
+    website: "https://www.nestexam.in/",
+    syllabus: "https://www.nestexam.in/",
+    papers: "https://www.nestexam.in/"
   },
 
   "ISI Admission Test": {
@@ -1200,11 +1206,12 @@ const examResources = {
   /* AFTER GRADUATION */
 
   "IIT JAM": {
-    website: "https://jam2027.iitb.ac.in/"
+    website: "https://jam.iitkgp.ac.in/"
   },
 
   "GATE": {
-    website: "https://gate2027.iisc.ac.in/"
+    website: "https://gate2027.iitm.ac.in/",
+    syllabus: "https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
   },
 
   "CUET-PG": {
@@ -1249,7 +1256,22 @@ const examResources = {
 
 };
 
-/* PART 2C - EXAM ACCORDION SYSTEM */
+/* PART 2 - EXAM ACCORDION SYSTEM */
+
+/* RESOURCE BUTTON LABELS */
+
+const resourceLabels = {
+  website: "Official Website",
+  syllabus: "Official Syllabus",
+  notification: "Official Notification",
+  eligibility: "Eligibility Criteria",
+  pattern: "Exam Pattern",
+  papers: "Previous Year Question Papers",
+  apply: "Apply Online",
+  results: "Results & Updates"
+};
+
+/* EXAM ACCORDION */
 
 const examCards = document.querySelectorAll(".exam");
 
@@ -1266,6 +1288,8 @@ examCards.forEach(item => {
 
   detail.innerHTML = "";
 
+  /* DESCRIPTION */
+
   const note = document.createElement("p");
   note.className = "detail-note";
   note.textContent =
@@ -1273,33 +1297,53 @@ examCards.forEach(item => {
 
   detail.appendChild(note);
 
+  /* RESOURCE BUTTON CONTAINER */
+
   const links = document.createElement("div");
   links.className = "detail-links";
 
-  if (resource && resource.website) {
+  let buttonCount = 0;
 
-    const websiteLink = document.createElement("a");
+  if (resource) {
 
-    websiteLink.href = resource.website;
-    websiteLink.target = "_blank";
-    websiteLink.rel = "noopener noreferrer";
-    websiteLink.textContent = "Official Website";
+    Object.entries(resourceLabels).forEach(([key, label]) => {
 
-    links.appendChild(websiteLink);
+      const url = resource[key];
 
-  } else {
+      if (!url) return;
+
+      const websiteLink = document.createElement("a");
+
+      websiteLink.href = url;
+      websiteLink.target = "_blank";
+      websiteLink.rel = "noopener noreferrer";
+      websiteLink.textContent = label;
+
+      links.appendChild(websiteLink);
+
+      buttonCount++;
+
+    });
+
+  }
+
+  /* NO RESOURCE MESSAGE */
+
+  if (buttonCount === 0) {
 
     const unavailable = document.createElement("p");
 
     unavailable.className = "detail-note";
     unavailable.textContent =
-      "Official link will be added after verification.";
+      "Official resources will be added after verification.";
 
     links.appendChild(unavailable);
 
   }
 
   detail.appendChild(links);
+
+  /* ACCESSIBILITY */
 
   btn.setAttribute("aria-expanded", "false");
 
@@ -1318,12 +1362,15 @@ examCards.forEach(item => {
 
 });
 
+/* PART 3 - EXAM SEARCH */
 
-/* EXAM SEARCH */
+/* SEARCH ELEMENTS */
 
 const searchBox = document.getElementById("search");
 const examGroups = document.querySelectorAll(".group");
 const emptyMessage = document.getElementById("empty");
+
+/* SEARCH FUNCTION */
 
 if (searchBox) {
 
@@ -1356,8 +1403,10 @@ if (searchBox) {
     });
 
     if (emptyMessage) {
+
       emptyMessage.style.display =
         total ? "none" : "block";
+
     }
 
   });
@@ -1365,7 +1414,7 @@ if (searchBox) {
 }
 
 
-/* QUICK NAVIGATION */
+/* PART 3B - QUICK NAVIGATION */
 
 document.querySelectorAll(".quick a").forEach(link => {
 
@@ -1382,8 +1431,10 @@ document.querySelectorAll(".quick a").forEach(link => {
       event.preventDefault();
 
       target.scrollIntoView({
+
         behavior: "smooth",
         block: "start"
+
       });
 
     }
@@ -1392,8 +1443,8 @@ document.querySelectorAll(".quick a").forEach(link => {
 
 });
 
-
 </script>
+
 
 </body>
 </html>

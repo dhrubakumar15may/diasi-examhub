@@ -7,17 +7,18 @@
 <meta name="theme-color" content="#070709">
 
 <title>Other State Government Exams | DIASI EXAMHUB</title>
-
-<meta name="description" content="Explore state government examinations across India, including State PSC, SSC, Police, Teaching, Technical and other recruitment exams.">
+<meta name="description" content="Explore State PSC, Staff Selection, Police, Teaching, Technical and other state government examinations across India.">
+<meta name="robots" content="index, follow">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Exo+2:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
+:root{
   --bg:#070709;
   --surface:#10131c;
+  --surface2:#171b27;
   --text:#f7f8fc;
   --muted:#aeb6c8;
   --pink:#ff4fa3;
@@ -32,18 +33,18 @@
   --card:'Exo 2',sans-serif;
 }
 
-* {
+*{
   box-sizing:border-box;
   margin:0;
   padding:0;
 }
 
-html {
+html{
   scroll-behavior:smooth;
-  scroll-padding-top:90px;
+  scroll-padding-top:100px;
 }
 
-body {
+body{
   font-family:var(--body);
   color:var(--text);
   background:
@@ -54,16 +55,29 @@ body {
   overflow-x:hidden;
 }
 
-a {
+a{
   color:inherit;
   text-decoration:none;
 }
 
-button,input {
+button,input{
   font:inherit;
 }
 
-header {
+button{
+  -webkit-tap-highlight-color:transparent;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding-left:20px;
+  padding-right:20px;
+}
+
+/* HEADER */
+
+header{
   position:sticky;
   top:0;
   z-index:100;
@@ -72,17 +86,17 @@ header {
   border-bottom:1px solid #292d39;
 }
 
-.nav {
+.nav{
   max-width:1100px;
   margin:auto;
-  padding:13px 20px;
+  padding:12px 20px;
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:12px;
 }
 
-.brand {
+.brand{
   display:flex;
   align-items:center;
   gap:11px;
@@ -91,16 +105,16 @@ header {
   font-weight:800;
 }
 
-.logo {
-  width:44px;
-  height:44px;
+.logo{
+  width:46px;
+  height:46px;
   flex-shrink:0;
   border-radius:50%;
   display:grid;
   place-items:center;
   color:var(--pink);
   font-family:var(--tech);
-  font-size:12px;
+  font-size:13px;
   border:2px solid transparent;
   background:
     linear-gradient(#08080b,#08080b) padding-box,
@@ -108,122 +122,159 @@ header {
   box-shadow:0 0 16px #18e6ff33;
 }
 
-.brand small {
+.brand small{
   display:block;
   font-family:var(--tech);
   font-size:8px;
   letter-spacing:2px;
   color:var(--cyan);
-  margin-top:3px;
+  margin-top:4px;
 }
 
-.back {
+.back{
   border:1px solid #18e6ff66;
   border-radius:30px;
-  padding:8px 14px;
+  padding:9px 15px;
   color:var(--cyan);
   font-size:12px;
-  transition:.2s;
+  font-weight:700;
+  transition:.25s;
 }
 
-.back:hover {
+.back:hover{
   background:#18e6ff16;
   box-shadow:0 0 15px #18e6ff22;
+  transform:translateY(-2px);
 }
 
 /* HERO */
 
-.hero {
+.hero{
+  position:relative;
   text-align:center;
   max-width:950px;
   margin:auto;
-  padding:62px 20px 35px;
+  padding:72px 20px 38px;
+  overflow:hidden;
 }
 
-.eyebrow {
+.hero::before{
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  border:1px solid #18e6ff17;
+  border-radius:50%;
+  top:-190px;
+  left:calc(50% - 150px);
+  box-shadow:0 0 70px #18e6ff12;
+  pointer-events:none;
+}
+
+.eyebrow{
+  display:inline-block;
   color:var(--cyan);
   font-family:var(--tech);
   font-size:10px;
   letter-spacing:3px;
   font-weight:700;
+  border:1px solid #18e6ff44;
+  border-radius:30px;
+  padding:8px 16px;
+  background:#18e6ff0b;
 }
 
-h1 {
+.hero h1{
   font-family:var(--heading);
-  font-size:clamp(29px,6vw,54px);
-  line-height:1.2;
-  margin:17px 0;
+  font-size:clamp(28px,6vw,54px);
+  line-height:1.25;
+  margin:20px 0;
   background:linear-gradient(100deg,#fff,var(--cyan),var(--pink));
   color:transparent;
   background-clip:text;
   -webkit-background-clip:text;
 }
 
-.hero p {
-  max-width:690px;
+.hero h1 span{
+  color:var(--green);
+}
+
+.hero p{
+  max-width:700px;
   margin:auto;
   color:var(--muted);
   font-size:14px;
+  line-height:1.9;
+}
+
+.hero-line{
+  width:110px;
+  height:3px;
+  border-radius:10px;
+  margin:28px auto 0;
+  background:linear-gradient(90deg,var(--pink),var(--cyan),var(--green));
+  box-shadow:0 0 15px #18e6ff55;
 }
 
 /* SEARCH */
 
-.search-wrap {
-  max-width:570px;
-  margin:26px auto 0;
+.search-wrap{
+  max-width:620px;
+  margin:30px auto 0;
   position:relative;
 }
 
-.search-wrap input {
+.search-wrap input{
   width:100%;
-  padding:15px 18px 15px 46px;
+  padding:16px 18px 16px 48px;
   background:#111722;
   border:1px solid #394457;
-  border-radius:13px;
+  border-radius:14px;
   color:white;
   outline:none;
   font-size:14px;
   transition:.25s;
 }
 
-.search-wrap input:focus {
+.search-wrap input:focus{
   border-color:var(--cyan);
   box-shadow:0 0 18px #18e6ff22;
 }
 
-.search-wrap input::placeholder {
+.search-wrap input::placeholder{
   color:#8993a6;
 }
 
-.search-icon {
+.search-icon{
   position:absolute;
-  left:16px;
-  top:9px;
+  left:17px;
+  top:10px;
   color:var(--cyan);
   font-size:22px;
+  pointer-events:none;
 }
 
 /* QUICK NAVIGATION */
 
-.quick {
+.quick{
   display:flex;
   justify-content:center;
   flex-wrap:wrap;
   gap:9px;
-  margin-top:20px;
+  margin-top:22px;
 }
 
-.quick a {
+.quick a{
   border:1px solid #34394a;
   background:#11141d;
-  padding:7px 13px;
+  padding:8px 14px;
   border-radius:30px;
   font-size:11px;
   color:#dce4f3;
-  transition:.2s;
+  transition:.25s;
 }
 
-.quick a:hover {
+.quick a:hover{
   border-color:var(--cyan);
   color:var(--cyan);
   transform:translateY(-2px);
@@ -231,28 +282,47 @@ h1 {
 
 /* MAIN CONTENT */
 
-.container {
-  max-width:1000px;
+main{
+  max-width:1100px;
   margin:auto;
-  padding:8px 20px 65px;
+  padding:15px 20px 70px;
 }
 
-.group {
-  margin:36px 0;
-  scroll-margin-top:90px;
+.section-intro{
+  text-align:center;
+  margin:20px 0 38px;
+}
+
+.section-intro h2{
+  font-family:var(--heading);
+  font-size:clamp(19px,3vw,27px);
+  line-height:1.5;
+}
+
+.section-intro p{
+  color:var(--muted);
+  font-size:13px;
+  margin-top:9px;
+}
+
+/* EXAM GROUP */
+
+.group{
+  margin:38px 0;
+  scroll-margin-top:100px;
   animation:rise .55s both;
 }
 
-.group-head {
+.group-head{
   display:flex;
   align-items:center;
   gap:13px;
-  margin-bottom:15px;
+  margin-bottom:16px;
 }
 
-.group-number {
-  width:42px;
-  height:42px;
+.group-number{
+  width:44px;
+  height:44px;
   flex-shrink:0;
   border-radius:12px;
   display:grid;
@@ -263,27 +333,28 @@ h1 {
   color:var(--accent);
   background:var(--badge);
   border:1px solid var(--accent);
+  box-shadow:0 0 15px color-mix(in srgb,var(--accent) 20%,transparent);
 }
 
-.group-title {
+.group-title{
   font-family:var(--card);
   font-size:21px;
   font-weight:800;
   color:var(--accent);
-  line-height:1.3;
+  line-height:1.35;
 }
 
-.group-sub {
+.group-sub{
   font-family:var(--tech);
   font-size:9px;
   color:var(--muted);
   letter-spacing:1px;
-  margin-top:4px;
+  margin-top:5px;
 }
 
 /* EXAM LIST */
 
-.exam-list {
+.exam-list{
   border:1px solid var(--line);
   border-radius:16px;
   overflow:hidden;
@@ -291,17 +362,17 @@ h1 {
   box-shadow:0 8px 30px #0003;
 }
 
-.exam {
+.exam{
   border-bottom:1px solid var(--line);
 }
 
-.exam:last-child {
+.exam:last-child{
   border-bottom:0;
 }
 
-.exam-btn {
+.exam-btn{
   width:100%;
-  padding:15px 17px;
+  padding:16px 18px;
   background:transparent;
   border:0;
   color:var(--text);
@@ -314,68 +385,78 @@ h1 {
   transition:background .2s;
 }
 
-.exam-btn:hover {
+.exam-btn:hover{
   background:var(--hover);
 }
 
-.exam-name {
+.exam-name{
+  display:block;
   font-family:var(--card);
   font-size:14px;
   font-weight:800;
 }
 
-.exam-type {
+.exam-type{
   display:block;
   color:var(--muted);
   font-size:11px;
-  margin-top:3px;
+  margin-top:4px;
 }
 
-.arrow {
+.arrow{
   flex-shrink:0;
   font-size:20px;
   color:var(--accent);
   transition:transform .25s;
 }
 
-.exam.open .arrow {
+.exam.open .arrow{
   transform:rotate(45deg);
 }
 
 /* EXAM DETAILS */
 
-.exam-detail {
+.exam-detail{
   display:none;
-  padding:3px 17px 17px;
+  padding:4px 18px 18px;
   background:#090b10;
 }
 
-.exam.open .exam-detail {
+.exam.open .exam-detail{
   display:block;
   animation:rise .25s;
 }
 
-.detail-note {
+.detail-note{
   font-size:12px;
   color:var(--muted);
-  margin:7px 0 12px;
+  margin:7px 0 13px;
+  line-height:1.8;
 }
 
-.detail-links {
+.detail-links{
   display:flex;
   flex-wrap:wrap;
   gap:8px;
 }
 
-.detail-links span {
+.detail-links a{
+  display:inline-block;
   border:1px solid var(--line);
   border-radius:8px;
   padding:7px 10px;
   font-size:11px;
   color:#e8edf7;
+  transition:.2s;
 }
 
-.detail-links span:before {
+.detail-links a:hover{
+  border-color:var(--accent);
+  color:var(--accent);
+  background:var(--hover);
+}
+
+.detail-links a::before{
   content:"› ";
   color:var(--accent);
   font-weight:bold;
@@ -383,7 +464,7 @@ h1 {
 
 /* SEARCH EMPTY STATE */
 
-.empty {
+.empty{
   display:none;
   text-align:center;
   padding:35px 15px;
@@ -395,15 +476,16 @@ h1 {
 
 /* FOOTER */
 
-footer {
+footer{
   border-top:1px solid #252a38;
   text-align:center;
-  padding:30px 15px;
+  padding:32px 15px;
   color:var(--muted);
   font-size:12px;
+  line-height:1.9;
 }
 
-footer strong {
+footer strong{
   color:var(--cyan);
   font-family:var(--heading);
   letter-spacing:1px;
@@ -411,12 +493,12 @@ footer strong {
 
 /* ANIMATION */
 
-@keyframes rise {
-  from {
+@keyframes rise{
+  from{
     opacity:0;
     transform:translateY(13px);
   }
-  to {
+  to{
     opacity:1;
     transform:translateY(0);
   }
@@ -424,39 +506,53 @@ footer strong {
 
 /* MOBILE */
 
-@media(max-width:600px) {
-  .hero {
-    padding:46px 17px 30px;
+@media(max-width:600px){
+  .hero{
+    padding:48px 17px 30px;
   }
 
-  .group-title {
-    font-size:18px;
-  }
-
-  .group-sub {
-    font-size:8px;
-  }
-
-  .exam-btn {
-    padding:14px;
-  }
-
-  .exam-name {
+  .hero p{
     font-size:13px;
   }
 
-  .nav {
+  .group-title{
+    font-size:17px;
+  }
+
+  .group-sub{
+    font-size:8px;
+  }
+
+  .exam-btn{
+    padding:14px;
+  }
+
+  .exam-name{
+    font-size:13px;
+  }
+
+  .nav{
     padding:11px 14px;
   }
 
-  .container {
+  main{
     padding-left:14px;
     padding-right:14px;
   }
+
+  .logo{
+    width:40px;
+    height:40px;
+    font-size:11px;
+  }
+
+  .brand{
+    font-size:12px;
+  }
 }
 
-@media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
     animation-duration:.01ms!important;
     transition-duration:.01ms!important;
     scroll-behavior:auto!important;
@@ -487,273 +583,56 @@ footer strong {
 
   <div class="eyebrow">EXPLORE • DISCOVER • PREPARE</div>
 
-  <h1>Other State Government Exams</h1>
+  <h1>OTHER <span>STATE</span><br>GOVERNMENT EXAMS</h1>
 
   <p>
     Explore state-level government examinations across India.
-    Discover Public Service Commissions, staff selection,
-    police, teaching, technical and other recruitment opportunities.
+    Discover Public Service Commissions, Staff Selection,
+    Police, Teaching, Technical and other recruitment opportunities
+    from different states in one organised directory.
   </p>
+
+  <div class="hero-line"></div>
 
   <div class="search-wrap">
     <span class="search-icon">⌕</span>
     <input
       id="search"
       type="search"
-      placeholder="Search any state or examination..."
+      placeholder="Search any state, commission or examination..."
       aria-label="Search state examinations">
   </div>
 
-  <div class="quick">
+  <nav class="quick" aria-label="Exam category navigation">
     <a href="#psc">State PSC</a>
     <a href="#ssc">State SSC</a>
     <a href="#police">Police</a>
     <a href="#teaching">Teaching</a>
     <a href="#technical">Technical</a>
     <a href="#other">Other Exams</a>
-  </div>
+  </nav>
 
 </section>
 
-<main class="container">
+<main>
 
-
-<!-- 01 STATE PUBLIC SERVICE COMMISSIONS: PINK -->
-<section class="group" id="psc"
- style="--accent:#ff4fa3;--badge:#4b1733;--line:#8a315c66;--panel:#291323;--hover:#421b30">
-
-  <div class="group-head">
-    <div class="group-number">01</div>
-    <div>
-      <div class="group-title">STATE PUBLIC SERVICE COMMISSIONS</div>
-      <div class="group-sub">STATE CIVIL SERVICES & ADMINISTRATIVE RECRUITMENT</div>
-    </div>
+  <div class="section-intro">
+    <h2>EXPLORE STATE EXAM CATEGORIES</h2>
+    <p>Choose a category to explore examinations and recruitment information.</p>
   </div>
+</main>
+</body>
+</html>
 
-  <div class="exam-list">
+<!-- GROUP 02: STATE SSC & SUBORDINATE EXAMS -->
 
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Bihar Public Service Commission (BPSC)</span>
-          <span class="exam-type">Bihar • State Civil Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Uttar Pradesh Public Service Commission (UPPSC)</span>
-          <span class="exam-type">Uttar Pradesh • PCS & Other Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Rajasthan Public Service Commission (RPSC)</span>
-          <span class="exam-type">Rajasthan • RAS & State Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Madhya Pradesh Public Service Commission (MPPSC)</span>
-          <span class="exam-type">Madhya Pradesh • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Maharashtra Public Service Commission (MPSC)</span>
-          <span class="exam-type">Maharashtra • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Odisha Public Service Commission (OPSC)</span>
-          <span class="exam-type">Odisha • OCS & Other Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Gujarat Public Service Commission (GPSC)</span>
-          <span class="exam-type">Gujarat • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Assam Public Service Commission (APSC)</span>
-          <span class="exam-type">Assam • Combined Competitive Examination</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Jharkhand Public Service Commission (JPSC)</span>
-          <span class="exam-type">Jharkhand • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Haryana Public Service Commission (HPSC)</span>
-          <span class="exam-type">Haryana • HCS & Other Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Punjab Public Service Commission (PPSC)</span>
-          <span class="exam-type">Punjab • State Civil Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Karnataka Public Service Commission (KPSC)</span>
-          <span class="exam-type">Karnataka • KAS & Other Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Tamil Nadu Public Service Commission (TNPSC)</span>
-          <span class="exam-type">Tamil Nadu • Group I, II, IIA, IV & Others</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Kerala Public Service Commission (KPSC)</span>
-          <span class="exam-type">Kerala • State Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Chhattisgarh Public Service Commission (CGPSC)</span>
-          <span class="exam-type">Chhattisgarh • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Uttarakhand Public Service Commission (UKPSC)</span>
-          <span class="exam-type">Uttarakhand • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Himachal Pradesh Public Service Commission (HPPSC)</span>
-          <span class="exam-type">Himachal Pradesh • State Services</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Andhra Pradesh Public Service Commission (APPSC)</span>
-          <span class="exam-type">Andhra Pradesh • Group I & II</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Telangana Public Service Commission (TGPSC)</span>
-          <span class="exam-type">Telangana • Group I, II, III & IV</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- 02 STATE SSC & SUBORDINATE EXAMS: GREEN -->
-<section class="group" id="ssc"
- style="--accent:#39ff88;--badge:#123e29;--line:#287a4b66;--panel:#11291e;--hover:#193e2c">
+<section class="group" id="ssc" style="--accent:#39FF88">
 
   <div class="group-head">
     <div class="group-number">02</div>
     <div>
-      <div class="group-title">STATE SSC & SUBORDINATE EXAMS</div>
-      <div class="group-sub">STATE STAFF SELECTION & RECRUITMENT BOARDS</div>
+      <h2 class="group-title">STATE SSC & SUBORDINATE EXAMS</h2>
+      <p class="group-sub">State-level staff selection and subordinate recruitment examinations across India</p>
     </div>
   </div>
 
@@ -762,8 +641,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)</span>
-          <span class="exam-type">Uttar Pradesh • PET & Various Posts</span>
+          <span class="exam-name">UPSSSC</span>
+          <span class="exam-type">Uttar Pradesh Subordinate Services Selection Commission</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -773,8 +652,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Bihar Staff Selection Commission (BSSC)</span>
-          <span class="exam-type">Bihar • Inter Level, CGL & Other Posts</span>
+          <span class="exam-name">BSSC</span>
+          <span class="exam-type">Bihar Staff Selection Commission</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -784,8 +663,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Rajasthan Staff Selection Board (RSSB)</span>
-          <span class="exam-type">Rajasthan • CET & Subordinate Recruitment</span>
+          <span class="exam-name">RSSB / RSMSSB</span>
+          <span class="exam-type">Rajasthan Staff Selection Board</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -795,8 +674,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Madhya Pradesh Employees Selection Board (MPESB)</span>
-          <span class="exam-type">Madhya Pradesh • Group & Subordinate Exams</span>
+          <span class="exam-name">MPESB</span>
+          <span class="exam-type">Madhya Pradesh Employees Selection Board</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -806,8 +685,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Odisha Sub-ordinate Staff Selection Commission (OSSSC)</span>
-          <span class="exam-type">Odisha • Combined Recruitment Examinations</span>
+          <span class="exam-name">OSSSC</span>
+          <span class="exam-type">Odisha Sub-ordinate Staff Selection Commission</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -817,8 +696,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Haryana Staff Selection Commission (HSSC)</span>
-          <span class="exam-type">Haryana • CET & Group Recruitment</span>
+          <span class="exam-name">HSSC</span>
+          <span class="exam-type">Haryana Staff Selection Commission</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -828,8 +707,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Maharashtra State Examination & Recruitment Boards</span>
-          <span class="exam-type">Maharashtra • Various Departmental Posts</span>
+          <span class="exam-name">GSSSB</span>
+          <span class="exam-type">Gujarat Subordinate Service Selection Board</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -839,8 +718,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Gujarat Subordinate Service Selection Board (GSSSB)</span>
-          <span class="exam-type">Gujarat • Class III & Other Posts</span>
+          <span class="exam-name">ADRE</span>
+          <span class="exam-type">Assam Direct Recruitment Examination</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -850,8 +729,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Assam Direct Recruitment Examination (ADRE)</span>
-          <span class="exam-type">Assam • Grade III & Grade IV Recruitment</span>
+          <span class="exam-name">JSSC</span>
+          <span class="exam-type">Jharkhand Staff Selection Commission</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -861,30 +740,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Jharkhand Staff Selection Commission (JSSC)</span>
-          <span class="exam-type">Jharkhand • CGL, Inter Level & Other Exams</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Punjab Subordinate Services Selection Board (PSSSB)</span>
-          <span class="exam-type">Punjab • Subordinate Recruitment</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">Karnataka Examination Authority (KEA)</span>
-          <span class="exam-type">Karnataka • Various Recruitment Examinations</span>
+          <span class="exam-name">PSSSB</span>
+          <span class="exam-type">Punjab Subordinate Services Selection Board</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -894,16 +751,15 @@ footer strong {
   </div>
 </section>
 
+<!-- GROUP 03: STATE POLICE & UNIFORMED SERVICES -->
 
-<!-- 03 STATE POLICE & UNIFORMED SERVICES: GOLD -->
-<section class="group" id="police"
- style="--accent:#ffe838;--badge:#4b4210;--line:#82732666;--panel:#302b12;--hover:#49401a">
+<section class="group" id="police" style="--accent:#FFE838">
 
   <div class="group-head">
     <div class="group-number">03</div>
     <div>
-      <div class="group-title">STATE POLICE & UNIFORMED SERVICES</div>
-      <div class="group-sub">POLICE, CONSTABLE & STATE SECURITY RECRUITMENT</div>
+      <h2 class="group-title">STATE POLICE & UNIFORMED SERVICES</h2>
+      <p class="group-sub">Police constable, SI and other state uniformed recruitment examinations</p>
     </div>
   </div>
 
@@ -912,8 +768,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Uttar Pradesh Police Recruitment</span>
-          <span class="exam-type">UP Police Constable, SI & Other Posts</span>
+          <span class="exam-name">UPPRPB</span>
+          <span class="exam-type">Uttar Pradesh Police Recruitment & Promotion Board</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -923,8 +779,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Bihar Police Recruitment</span>
-          <span class="exam-type">CSBC Constable, BPSSC SI & Other Posts</span>
+          <span class="exam-name">BPSSC</span>
+          <span class="exam-type">Bihar Police Subordinate Services Commission</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -934,8 +790,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Rajasthan Police Recruitment</span>
-          <span class="exam-type">Constable, Sub-Inspector & Other Posts</span>
+          <span class="exam-name">CSBC Bihar</span>
+          <span class="exam-type">Central Selection Board of Constable, Bihar</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -945,8 +801,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Madhya Pradesh Police Recruitment</span>
-          <span class="exam-type">Constable, SI & Other Posts</span>
+          <span class="exam-name">Rajasthan Police</span>
+          <span class="exam-type">Rajasthan Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -956,8 +812,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Maharashtra Police Recruitment</span>
-          <span class="exam-type">Police Constable, Driver & Other Posts</span>
+          <span class="exam-name">MP Police</span>
+          <span class="exam-type">Madhya Pradesh Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -967,8 +823,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Odisha Police Recruitment</span>
-          <span class="exam-type">Constable, SI & Other Posts</span>
+          <span class="exam-name">Maharashtra Police</span>
+          <span class="exam-type">Maharashtra Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -978,8 +834,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Assam Police Recruitment</span>
-          <span class="exam-type">Constable, SI & Other Uniformed Posts</span>
+          <span class="exam-name">Odisha Police</span>
+          <span class="exam-type">Odisha Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -989,8 +845,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Haryana Police Recruitment</span>
-          <span class="exam-type">Constable, SI & Other Posts</span>
+          <span class="exam-name">Assam Police</span>
+          <span class="exam-type">State Level Police Recruitment Board, Assam</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1000,8 +856,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Punjab Police Recruitment</span>
-          <span class="exam-type">Constable, SI & Other Posts</span>
+          <span class="exam-name">Jharkhand Police</span>
+          <span class="exam-type">Jharkhand Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1011,8 +867,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Jharkhand Police Recruitment</span>
-          <span class="exam-type">Constable, SI & Other Posts</span>
+          <span class="exam-name">Haryana Police</span>
+          <span class="exam-type">Haryana Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1022,8 +878,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Karnataka State Police Recruitment</span>
-          <span class="exam-type">Civil Police, Armed Police & SI Posts</span>
+          <span class="exam-name">Punjab Police</span>
+          <span class="exam-type">Punjab Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1033,8 +889,52 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Tamil Nadu Uniformed Services Recruitment Board (TNUSRB)</span>
-          <span class="exam-type">Police Constable, SI & Fireman Recruitment</span>
+          <span class="exam-name">Karnataka State Police</span>
+          <span class="exam-type">Karnataka Police Recruitment</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">TNUSRB</span>
+          <span class="exam-type">Tamil Nadu Uniformed Services Recruitment Board</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">Kerala Police</span>
+          <span class="exam-type">Kerala Police Recruitment</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">Telangana Police</span>
+          <span class="exam-type">Telangana State Level Police Recruitment Board</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">Andhra Pradesh Police</span>
+          <span class="exam-type">Andhra Pradesh State Police Recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1044,17 +944,15 @@ footer strong {
   </div>
 </section>
 
+<!-- GROUP 04: STATE TEACHING & EDUCATION EXAMS -->
 
-
-<!-- 04 STATE TEACHING & EDUCATION: ORANGE -->
-<section class="group" id="teaching"
- style="--accent:#ff9b45;--badge:#593019;--line:#88502b66;--panel:#302015;--hover:#482b19">
+<section class="group" id="teaching" style="--accent:#FF9B45">
 
   <div class="group-head">
     <div class="group-number">04</div>
     <div>
-      <div class="group-title">STATE TEACHING & EDUCATION EXAMS</div>
-      <div class="group-sub">TEACHER ELIGIBILITY & EDUCATION RECRUITMENT</div>
+      <h2 class="group-title">STATE TEACHING & EDUCATION EXAMS</h2>
+      <p class="group-sub">State TET, teacher eligibility and education recruitment examinations</p>
     </div>
   </div>
 
@@ -1063,8 +961,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Uttar Pradesh Teacher Eligibility Test (UPTET)</span>
-          <span class="exam-type">Uttar Pradesh • Teacher Eligibility</span>
+          <span class="exam-name">UPTET</span>
+          <span class="exam-type">Uttar Pradesh Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1074,8 +972,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Bihar Teacher Recruitment Examination (TRE)</span>
-          <span class="exam-type">Bihar • School Teacher Recruitment</span>
+          <span class="exam-name">Bihar STET</span>
+          <span class="exam-type">Bihar Secondary Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1085,8 +983,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Rajasthan Eligibility Examination for Teachers (REET)</span>
-          <span class="exam-type">Rajasthan • Teacher Eligibility</span>
+          <span class="exam-name">REET</span>
+          <span class="exam-type">Rajasthan Eligibility Examination for Teachers</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1096,8 +994,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Madhya Pradesh Teacher Selection Examination</span>
-          <span class="exam-type">Madhya Pradesh • Teacher Recruitment</span>
+          <span class="exam-name">MPTET</span>
+          <span class="exam-type">Madhya Pradesh Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1107,8 +1005,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Maharashtra Teacher Aptitude and Intelligence Test (TAIT)</span>
-          <span class="exam-type">Maharashtra • Teacher Recruitment Process</span>
+          <span class="exam-name">OTET</span>
+          <span class="exam-type">Odisha Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1118,8 +1016,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Odisha Teacher Eligibility Test (OTET)</span>
-          <span class="exam-type">Odisha • Teacher Eligibility</span>
+          <span class="exam-name">Assam TET</span>
+          <span class="exam-type">Assam Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1129,8 +1027,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Assam Teacher Eligibility Test (ATET)</span>
-          <span class="exam-type">Assam • Teacher Eligibility</span>
+          <span class="exam-name">Jharkhand TET</span>
+          <span class="exam-type">Jharkhand Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1140,8 +1038,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Haryana Teacher Eligibility Test (HTET)</span>
-          <span class="exam-type">Haryana • Teacher Eligibility</span>
+          <span class="exam-name">HTET</span>
+          <span class="exam-type">Haryana Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1151,8 +1049,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Punjab State Teacher Eligibility Test (PSTET)</span>
-          <span class="exam-type">Punjab • Teacher Eligibility</span>
+          <span class="exam-name">PSTET</span>
+          <span class="exam-type">Punjab State Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1162,8 +1060,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Jharkhand Teacher Eligibility Test (JTET)</span>
-          <span class="exam-type">Jharkhand • Teacher Eligibility</span>
+          <span class="exam-name">MAHA TET</span>
+          <span class="exam-type">Maharashtra Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1173,8 +1071,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Karnataka Teacher Eligibility Test (KARTET)</span>
-          <span class="exam-type">Karnataka • Teacher Eligibility</span>
+          <span class="exam-name">TNTET</span>
+          <span class="exam-type">Tamil Nadu Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1184,8 +1082,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Tamil Nadu Teachers Recruitment Board (TN TRB)</span>
-          <span class="exam-type">Tamil Nadu • Graduate & Postgraduate Teachers</span>
+          <span class="exam-name">KTET</span>
+          <span class="exam-type">Kerala Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1195,8 +1093,30 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">Kerala Teacher Eligibility Test (KTET)</span>
-          <span class="exam-type">Kerala • Teacher Eligibility</span>
+          <span class="exam-name">Karnataka TET</span>
+          <span class="exam-type">Karnataka Teacher Eligibility Test</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">AP TET</span>
+          <span class="exam-type">Andhra Pradesh Teacher Eligibility Test</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">TG TET</span>
+          <span class="exam-type">Telangana Teacher Eligibility Test</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1206,16 +1126,15 @@ footer strong {
   </div>
 </section>
 
+<!-- GROUP 05: STATE TECHNICAL & DEPARTMENTAL EXAMS -->
 
-<!-- 05 STATE TECHNICAL & PROFESSIONAL EXAMS: VIOLET -->
-<section class="group" id="technical"
- style="--accent:#c84bff;--badge:#42205c;--line:#753c9466;--panel:#261638;--hover:#38204f">
+<section class="group" id="technical" style="--accent:#18E6FF">
 
   <div class="group-head">
     <div class="group-number">05</div>
     <div>
-      <div class="group-title">STATE TECHNICAL & PROFESSIONAL EXAMS</div>
-      <div class="group-sub">ENGINEERING, HEALTHCARE & TECHNICAL RECRUITMENT</div>
+      <h2 class="group-title">STATE TECHNICAL & DEPARTMENTAL EXAMS</h2>
+      <p class="group-sub">Engineering, technical, departmental and specialist government recruitments</p>
     </div>
   </div>
 
@@ -1224,8 +1143,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Engineering Services Examinations</span>
-          <span class="exam-type">Civil, Mechanical, Electrical & Other Engineering Disciplines</span>
+          <span class="exam-name">State Engineering Services</span>
+          <span class="exam-type">Assistant Engineer and engineering officer recruitment through State PSCs</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1235,8 +1154,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Junior Engineer (JE) Recruitment</span>
-          <span class="exam-type">Diploma / Engineering • Department-wise Posts</span>
+          <span class="exam-name">State JE Recruitment</span>
+          <span class="exam-type">Junior Engineer — Civil, Mechanical and Electrical</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1246,8 +1165,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Assistant Engineer (AE) Recruitment</span>
-          <span class="exam-type">Engineering • Graduate Level</span>
+          <span class="exam-name">State Electricity Board Jobs</span>
+          <span class="exam-type">Technical, engineering and non-technical electricity department posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1257,8 +1176,19 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Electricity Board Recruitment</span>
-          <span class="exam-type">Electrical, Technical & Non-Technical Posts</span>
+          <span class="exam-name">PWD Recruitment</span>
+          <span class="exam-type">Public Works Department — engineering and technical posts</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">Irrigation Department Jobs</span>
+          <span class="exam-type">Irrigation, water resources and engineering department recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1269,7 +1199,7 @@ footer strong {
       <button class="exam-btn">
         <span>
           <span class="exam-name">State Health Department Recruitment</span>
-          <span class="exam-type">Medical, Nursing, Paramedical & Technical Posts</span>
+          <span class="exam-type">Health services, laboratory and technical department posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1279,8 +1209,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Public Health Engineering Department Recruitment</span>
-          <span class="exam-type">Engineering & Technical Posts</span>
+          <span class="exam-name">State Forest Department Jobs</span>
+          <span class="exam-type">Forest, wildlife and environmental department recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1290,8 +1220,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State PWD & Irrigation Department Recruitment</span>
-          <span class="exam-type">Civil Engineering & Technical Posts</span>
+          <span class="exam-name">State Agriculture Department Jobs</span>
+          <span class="exam-type">Agriculture officer, technical assistant and related posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1301,8 +1231,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Agriculture Department Recruitment</span>
-          <span class="exam-type">Agriculture & Related Professional Posts</span>
+          <span class="exam-name">Municipal & Urban Development Jobs</span>
+          <span class="exam-type">Municipal engineering, administration and technical recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1312,8 +1242,19 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Veterinary & Animal Husbandry Recruitment</span>
-          <span class="exam-type">Veterinary & Professional Posts</span>
+          <span class="exam-name">State IT & Computer Posts</span>
+          <span class="exam-type">Programmer, IT assistant, data and computer-related government posts</span>
+        </span>
+        <span class="arrow">＋</span>
+      </button>
+      <div class="exam-detail"></div>
+    </div>
+
+    <div class="exam">
+      <button class="exam-btn">
+        <span>
+          <span class="exam-name">State Laboratory & Scientific Jobs</span>
+          <span class="exam-type">Scientific assistant, laboratory technician and technical posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1323,16 +1264,15 @@ footer strong {
   </div>
 </section>
 
+<!-- GROUP 06: OTHER STATE RECRUITMENT EXAMS -->
 
-<!-- 06 OTHER STATE GOVERNMENT EXAMS: CYAN -->
-<section class="group" id="other"
- style="--accent:#18e6ff;--badge:#12414a;--line:#28747c66;--panel:#122c32;--hover:#19434b">
+<section class="group" id="other" style="--accent:#C84BFF">
 
   <div class="group-head">
     <div class="group-number">06</div>
     <div>
-      <div class="group-title">OTHER STATE GOVERNMENT EXAMS</div>
-      <div class="group-sub">DEPARTMENTAL, ADMINISTRATIVE & SPECIAL RECRUITMENTS</div>
+      <h2 class="group-title">OTHER STATE RECRUITMENT EXAMS</h2>
+      <p class="group-sub">Additional state-level recruitment opportunities across India</p>
     </div>
   </div>
 
@@ -1341,8 +1281,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Forest Department Recruitment</span>
-          <span class="exam-type">Forest Guard, Forester & Other Posts</span>
+          <span class="exam-name">State Forest Guard Recruitment</span>
+          <span class="exam-type">Forest guard and forest department posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1352,8 +1292,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Revenue Department Recruitment</span>
-          <span class="exam-type">Revenue Inspector, Patwari, Lekhpal & Related Posts</span>
+          <span class="exam-name">State Jail Warder Recruitment</span>
+          <span class="exam-type">Prison department warder and related posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1363,8 +1303,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Agriculture & Rural Development Recruitment</span>
-          <span class="exam-type">Agriculture, Rural Development & Field Posts</span>
+          <span class="exam-name">State Fire Services Recruitment</span>
+          <span class="exam-type">Fireman, fire operator and fire service posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1374,8 +1314,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Municipal & Urban Development Recruitment</span>
-          <span class="exam-type">Municipal Administration & Urban Services</span>
+          <span class="exam-name">State Transport Department Jobs</span>
+          <span class="exam-type">Transport, roadways and motor vehicle department posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1385,8 +1325,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Cooperative Department Recruitment</span>
-          <span class="exam-type">Cooperative Inspector & Departmental Posts</span>
+          <span class="exam-name">State Court Recruitment</span>
+          <span class="exam-type">High Court and District Court recruitment opportunities</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1396,8 +1336,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State High Court & District Court Recruitment</span>
-          <span class="exam-type">Clerk, Stenographer, Assistant & Other Posts</span>
+          <span class="exam-name">State Cooperative Bank Recruitment</span>
+          <span class="exam-type">State cooperative banking and institutional posts</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1407,30 +1347,8 @@ footer strong {
     <div class="exam">
       <button class="exam-btn">
         <span>
-          <span class="exam-name">State Secretariat & Departmental Recruitment</span>
-          <span class="exam-type">Assistant, Clerk & Administrative Posts</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">State Transport Department Recruitment</span>
-          <span class="exam-type">Transport, Technical & Administrative Posts</span>
-        </span>
-        <span class="arrow">＋</span>
-      </button>
-      <div class="exam-detail"></div>
-    </div>
-
-    <div class="exam">
-      <button class="exam-btn">
-        <span>
-          <span class="exam-name">State Public Sector Undertaking Recruitment</span>
-          <span class="exam-type">State PSU & Government Company Posts</span>
+          <span class="exam-name">State Disaster Management Jobs</span>
+          <span class="exam-type">Disaster management and emergency service recruitment</span>
         </span>
         <span class="arrow">＋</span>
       </button>
@@ -1440,134 +1358,130 @@ footer strong {
   </div>
 </section>
 
-
-<!-- NO SEARCH RESULT -->
-<div class="empty" id="empty">
-  No matching examination found. Try another search.
-</div>
-
 </main>
-
 
 <!-- FOOTER -->
 
-<footer>
-  <strong>DIASI EXAMHUB</strong>
-  <br>
-  A DIVISION OF DIASI
-  <br>
-  FIND YOUR EXAM. BUILD YOUR FUTURE.
-  <br><br>
-  <span>
-    Examination names and recruitment structures may change.
-    Always verify details through the concerned official authority.
-  </span>
+<footer class="footer">
+  <div class="footer-brand">DIASI EXAMHUB</div>
+  <p>A DIVISION OF DIASI</p>
+  <p>Find Your Exam. Build Your Future.</p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="west-bengal.html">West Bengal Exams</a>
+    <a href="index.html#about">About Us</a>
+  </div>
+
+  <p class="copyright">
+    © <span id="year"></span> DIASI EXAMHUB. All Rights Reserved.
+  </p>
+
+  <p class="disclaimer">
+    This website is an independent educational information platform.
+    Candidates should always verify recruitment details through the
+    respective official government websites and notifications.
+  </p>
 </footer>
 
-
-<!-- JAVASCRIPT -->
+<!-- SEARCH AND ACCORDION SCRIPT -->
 
 <script>
-document.addEventListener("DOMContentLoaded",function(){
+document.addEventListener("DOMContentLoaded", function () {
 
-  // EXAM ACCORDION
+  /* CURRENT YEAR */
+  const year = document.getElementById("year");
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
 
-  const exams=document.querySelectorAll(".exam");
+  /* ACCORDION */
+  document.querySelectorAll(".exam-btn").forEach(button => {
 
-  exams.forEach(function(item){
+    button.addEventListener("click", function () {
 
-    const btn=item.querySelector(".exam-btn");
-    const detail=item.querySelector(".exam-detail");
-    const name=item.querySelector(".exam-name").textContent;
+      const exam = this.closest(".exam");
+      const isOpen = exam.classList.contains("open");
 
-    detail.innerHTML=`
-      <p class="detail-note">
-        Explore the official information sections for ${name}.
-        Verified exam-specific information and official links
-        will be added here.
-      </p>
+      document.querySelectorAll(".exam.open").forEach(item => {
+        item.classList.remove("open");
+      });
 
-      <div class="detail-links">
-        <span>Eligibility Criteria</span>
-        <span>Official Syllabus</span>
-        <span>Official Website</span>
-        <span>Official Notifications</span>
-        <span>Exam Pattern</span>
-        <span>Results & Updates</span>
-      </div>
-    `;
+      if (!isOpen) {
+        exam.classList.add("open");
+      }
 
-    btn.setAttribute("aria-expanded","false");
+    });
 
-    btn.addEventListener("click",function(){
+  });
 
-      const isOpen=item.classList.contains("open");
+  /* SEARCH */
+  const search = document.getElementById("search");
+  const allGroups = document.querySelectorAll(".group");
+  const container = document.querySelector(".container");
 
-      item.classList.toggle("open",!isOpen);
+  if (search && container) {
 
-      btn.setAttribute(
-        "aria-expanded",
-        String(!isOpen)
+    const emptyMessage = document.createElement("div");
+    emptyMessage.className = "empty";
+    emptyMessage.textContent =
+      "No examination found. Try another exam name or state.";
+
+    emptyMessage.style.display = "none";
+    container.appendChild(emptyMessage);
+
+    search.addEventListener("input", function () {
+
+      const query = this.value.toLowerCase().trim();
+      let totalFound = 0;
+
+      allGroups.forEach(group => {
+
+        const exams = group.querySelectorAll(".exam");
+        let groupFound = 0;
+
+        exams.forEach(exam => {
+
+          const matched =
+            exam.textContent.toLowerCase().includes(query);
+
+          exam.style.display = matched ? "" : "none";
+
+          if (matched) {
+            groupFound++;
+            totalFound++;
+          }
+
+        });
+
+        group.style.display = groupFound > 0 ? "" : "none";
+
+      });
+
+      emptyMessage.style.display =
+        totalFound === 0 ? "block" : "none";
+
+    });
+
+  }
+
+  /* QUICK NAVIGATION */
+  document.querySelectorAll(".quick a").forEach(link => {
+
+    link.addEventListener("click", function (event) {
+
+      const target = document.querySelector(
+        this.getAttribute("href")
       );
 
-    });
+      if (target) {
+        event.preventDefault();
 
-  });
-
-
-  // EXAM SEARCH
-
-  const search=document.getElementById("search");
-  const groups=document.querySelectorAll(".group");
-  const empty=document.getElementById("empty");
-
-  search.addEventListener("input",function(){
-
-    const q=search.value.toLowerCase().trim();
-    let total=0;
-
-    groups.forEach(function(group){
-
-      let count=0;
-
-      group.querySelectorAll(".exam").forEach(function(item){
-
-        const match=item.textContent.toLowerCase().includes(q);
-
-        item.style.display=match?"":"none";
-
-        if(match){
-          count++;
-        }
-
-      });
-
-      group.style.display=count?"":"none";
-      total+=count;
-
-    });
-
-    empty.style.display=total?"none":"block";
-
-  });
-
-
-  // QUICK NAVIGATION SEARCH RESET
-
-  document.querySelectorAll(".quick a").forEach(function(link){
-
-    link.addEventListener("click",function(){
-
-      search.value="";
-
-      groups.forEach(function(group){
-        group.style.display="";
-        group.querySelectorAll(".exam").forEach(function(item){
-          item.style.display="";
+        target.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
         });
-      });
-
-      empty.style.display="none";
+      }
 
     });
 
@@ -1578,3 +1492,5 @@ document.addEventListener("DOMContentLoaded",function(){
 
 </body>
 </html>
+
+

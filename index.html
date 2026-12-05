@@ -610,6 +610,42 @@ header {
   </section>
 
 
+<!-- MY EXAM SPACE -->
+
+<section class="section" id="my-exam-space">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <span class="section-kicker">MY PERSONAL EXAM LIST</span>
+      <h2>My Exam <span style="color:var(--green)">Space</span></h2>
+      <p>
+        Your saved examinations in one place.
+        Continue exploring whenever you want.
+      </p>
+    </div>
+
+    <div class="my-exam-header reveal">
+      <span>YOUR SAVED EXAMS</span>
+      <span id="myExamCount">0 SAVED</span>
+    </div>
+
+    <div class="my-exam-grid" id="myExamGrid"></div>
+
+    <div class="my-exam-empty" id="myExamEmpty">
+      <div class="my-exam-empty-icon">☆</div>
+      <h3>Your Exam Space is Empty</h3>
+      <p>
+        Explore exam categories and add your favourite
+        examinations to My Exam Space.
+      </p>
+      <a href="#exam-information">EXPLORE EXAMS ↗</a>
+    </div>
+
+  </div>
+</section>
+
+
+
   <!-- EXAM INFORMATION -->
   <section class="section" id="exam-information">
     <div class="container">
@@ -985,6 +1021,133 @@ footer {
   color: var(--pink);
 }
 
+/* MY EXAM SPACE */
+
+.my-exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-family: var(--font-tech);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+#myExamCount {
+  color: var(--green);
+}
+
+.my-exam-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 15px;
+}
+
+.my-exam-card {
+  padding: 20px;
+  background: linear-gradient(145deg,#15151b,#0d0d11);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: .25s;
+}
+
+.my-exam-card:hover {
+  border-color: var(--green);
+  transform: translateY(-4px);
+}
+
+.my-exam-label {
+  display: block;
+  color: var(--green);
+  font-family: var(--font-tech);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.my-exam-card h3 {
+  color: var(--white);
+  font-family: var(--font-card);
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.my-exam-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.my-exam-open {
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.my-exam-remove {
+  padding: 7px 10px;
+  color: var(--pink);
+  background: rgba(255,79,163,.07);
+  border: 1px solid rgba(255,79,163,.25);
+  border-radius: 6px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.my-exam-empty {
+  display: none;
+  padding: 35px 20px;
+  text-align: center;
+  background: linear-gradient(145deg,#14141b,#0c0c10);
+  border: 1px dashed var(--border);
+  border-radius: 13px;
+}
+
+.my-exam-empty-icon {
+  color: var(--green);
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.my-exam-empty h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.my-exam-empty p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  max-width: 400px;
+  margin: auto;
+}
+
+.my-exam-empty a {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media(max-width:900px) {
+  .my-exam-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:650px) {
+  .my-exam-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 @media(max-width:650px) {
   .about-box {
     padding: 28px 19px;
@@ -1188,6 +1351,128 @@ document.addEventListener("DOMContentLoaded", function() {
         content.includes(query) ? "" : "none";
     });
   });
+  
+  
+// ======================================
+// DIASI EXAMHUB - MY EXAM SPACE
+// ======================================
+
+const STORAGE_KEY = "diasiMyExamSpace";
+
+const myExamGrid = document.getElementById("myExamGrid");
+const myExamEmpty = document.getElementById("myExamEmpty");
+const myExamCount = document.getElementById("myExamCount");
+
+function getSavedExams() {
+  try {
+    const saved = JSON.parse(
+      localStorage.getItem(STORAGE_KEY)
+    );
+
+    return Array.isArray(saved) ? saved : [];
+
+  } catch (error) {
+    return [];
+  }
+}
+
+function renderMyExamSpace() {
+
+  const savedExams = getSavedExams();
+
+  myExamGrid.replaceChildren();
+
+  myExamCount.textContent =
+    savedExams.length + " SAVED";
+
+  if (savedExams.length === 0) {
+
+    myExamEmpty.style.display = "block";
+    myExamGrid.style.display = "none";
+
+    return;
+  }
+
+  myExamEmpty.style.display = "none";
+  myExamGrid.style.display = "grid";
+
+  savedExams.forEach(function(exam) {
+
+    const card = document.createElement("div");
+    card.className = "my-exam-card";
+
+    const label = document.createElement("span");
+    label.className = "my-exam-label";
+    label.textContent = "SAVED EXAM";
+
+    const title = document.createElement("h3");
+    title.textContent = exam.name || "Unnamed Exam";
+
+    const actions = document.createElement("div");
+    actions.className = "my-exam-actions";
+
+    const openLink = document.createElement("a");
+    openLink.className = "my-exam-open";
+    openLink.textContent = "OPEN EXAM ↗";
+
+    const examUrl = String(exam.url || "");
+
+    if (
+      /^[a-zA-Z0-9._/-]+(?:#[a-zA-Z0-9_-]+)?$/.test(examUrl)
+    ) {
+      openLink.href = examUrl;
+    } else {
+      openLink.textContent = "LINK UNAVAILABLE";
+    }
+
+    const removeBtn = document.createElement("button");
+    removeBtn.className = "my-exam-remove";
+    removeBtn.type = "button";
+    removeBtn.textContent = "REMOVE";
+
+    removeBtn.addEventListener("click", function() {
+
+      const updatedExams = getSavedExams().filter(
+        function(item) {
+          return item.id !== exam.id;
+        }
+      );
+
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(updatedExams)
+      );
+
+      renderMyExamSpace();
+
+    });
+
+    actions.appendChild(openLink);
+    actions.appendChild(removeBtn);
+
+    card.appendChild(label);
+    card.appendChild(title);
+    card.appendChild(actions);
+
+    myExamGrid.appendChild(card);
+
+  });
+
+}
+
+// UPDATE WHEN ANOTHER TAB CHANGES SAVED EXAMS
+
+window.addEventListener("storage", function(event) {
+
+  if (event.key === STORAGE_KEY) {
+    renderMyExamSpace();
+  }
+
+});
+
+// INITIAL LOAD
+
+renderMyExamSpace();
 
 
   // SCROLL REVEAL ANIMATION

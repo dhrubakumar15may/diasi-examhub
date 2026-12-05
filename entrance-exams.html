@@ -17,12 +17,12 @@
 
 :root {
   --bg: #07090d;
-  --surface: #10131c;
-  --text: #f7f8fc;
-  --muted: #aeb6c8;
-  --pink: #ff4fa3;
-  --green: #39ff88;
+  --surface: #11131c;
+  --text: #f5f6fc;
+  --muted: #aeb5c5;
   --cyan: #18e6ff;
+  --green: #39ff88;
+  --pink: #ff4fa3;
 }
 
 * {
@@ -37,7 +37,7 @@ html {
 }
 
 body {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   color: var(--text);
   background:
     radial-gradient(ellipse at 5% 0%, #211329 0, transparent 36%),
@@ -76,9 +76,9 @@ header {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-weight: 900;
-  font-family: 'Audiowide', sans-serif;
+  font-family: "Audiowide", sans-serif;
   font-size: 14px;
+  font-weight: 900;
 }
 
 .logo {
@@ -89,7 +89,7 @@ header {
   display: grid;
   place-items: center;
   color: var(--pink);
-  font-family: 'Orbitron', sans-serif;
+  font-family: "Orbitron", sans-serif;
   font-size: 12px;
   border: 2px solid transparent;
   background:
@@ -100,7 +100,7 @@ header {
 
 .brand small {
   display: block;
-  font-family: 'Orbitron', sans-serif;
+  font-family: "Orbitron", sans-serif;
   font-size: 8px;
   letter-spacing: 2px;
   color: var(--cyan);
@@ -128,14 +128,14 @@ header {
 
 .eyebrow {
   color: var(--cyan);
-  font-family: 'Orbitron', sans-serif;
+  font-family: "Orbitron", sans-serif;
   font-size: 10px;
   letter-spacing: 3px;
   font-weight: 700;
 }
 
 h1 {
-  font-family: 'Audiowide', sans-serif;
+  font-family: "Audiowide", sans-serif;
   font-size: clamp(29px, 7vw, 55px);
   line-height: 1.25;
   margin: 17px 0;
@@ -168,8 +168,7 @@ h1 {
   border-radius: 14px;
   color: white;
   outline: none;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 14px;
+  font: 14px "Space Grotesk", sans-serif;
 }
 
 .search-wrap input:focus {
@@ -206,7 +205,7 @@ h1 {
   border-radius: 30px;
   font-size: 11px;
   color: #dce4f3;
-  transition: .25s;
+  transition: .2s;
 }
 
 .quick a:hover {
@@ -238,22 +237,23 @@ h1 {
 }
 
 .group-number {
-  width: 42px;
-  height: 42px;
+  width: 52px;
+  height: 52px;
   flex-shrink: 0;
-  border-radius: 12px;
+  border-radius: 15px;
   display: grid;
   place-items: center;
-  font-family: 'Orbitron', sans-serif;
-  font-size: 13px;
+  font-family: "Orbitron", sans-serif;
+  font-size: 16px;
   font-weight: 800;
   color: var(--accent);
   background: var(--badge);
-  border: 1px solid var(--accent);
+  border: 1.5px solid var(--accent);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 15%, transparent);
 }
 
 .group-title {
-  font-family: 'Exo 2', sans-serif;
+  font-family: "Exo 2", sans-serif;
   font-size: 21px;
   font-weight: 900;
   color: var(--accent);
@@ -261,7 +261,7 @@ h1 {
 }
 
 .group-sub {
-  font-family: 'Orbitron', sans-serif;
+  font-family: "Orbitron", sans-serif;
   font-size: 9px;
   color: var(--muted);
   letter-spacing: 1px;
@@ -272,7 +272,7 @@ h1 {
 
 .exam-list {
   border: 1px solid var(--line);
-  border-radius: 17px;
+  border-radius: 20px;
   overflow: hidden;
   background: linear-gradient(145deg, var(--panel), #0b0d13);
   box-shadow: 0 8px 30px #0003;
@@ -280,14 +280,14 @@ h1 {
 
 .exam {
   border-bottom: 1px solid var(--line);
-  transition: background .2s;
+  transition: background .2s, border-color .2s;
 }
 
 .exam:last-child {
   border-bottom: 0;
 }
 
-/* EXAM ROW */
+/* EXAM TOP ROW - CREATED BY JAVASCRIPT */
 
 .exam-top-row {
   display: flex;
@@ -302,15 +302,15 @@ h1 {
   flex: 1;
   width: auto;
   min-width: 0;
-  min-height: 76px;
-  padding: 14px 10px 14px 17px;
+  min-height: 86px;
+  padding: 15px 10px 15px 20px;
   background: transparent;
   border: 0;
   color: var(--text);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 9px;
+  gap: 10px;
   text-align: left;
   cursor: pointer;
   font-family: inherit;
@@ -321,10 +321,14 @@ h1 {
   background: var(--hover);
 }
 
+.exam-btn > span:first-child {
+  min-width: 0;
+}
+
 .exam-name {
   display: block;
-  font-family: 'Exo 2', sans-serif;
-  font-size: 15px;
+  font-family: "Exo 2", sans-serif;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -332,14 +336,15 @@ h1 {
 .exam-type {
   display: block;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.4;
   margin-top: 4px;
 }
 
 .arrow {
   flex-shrink: 0;
-  font-size: 20px;
+  font-size: 23px;
+  line-height: 1;
   color: var(--accent);
   transition: transform .25s;
 }
@@ -353,15 +358,15 @@ h1 {
 .exam-save-chip {
   flex-shrink: 0;
   min-width: 76px;
-  margin-right: 13px;
-  padding: 7px 9px;
+  margin-right: 14px;
+  padding: 7px 10px;
   border: 1px solid #18e6ff80;
   border-radius: 30px;
   background: #18e6ff12;
   color: var(--cyan);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 700;
   white-space: nowrap;
   cursor: pointer;
   transition: .2s;
@@ -374,73 +379,78 @@ h1 {
 
 .exam-save-chip.saved {
   color: var(--green);
-  border-color: #39ff8880;
-  background: #39ff8815;
+  border-color: #39ff8890;
+  background: #39ff8818;
 }
 
-/* SAVED ROW HIGHLIGHT */
+/* SAVED EXAM HIGHLIGHT */
 
 .exam.is-saved {
   border-left: 4px solid var(--green);
 }
 
 .exam.is-saved .exam-top-row {
-  background: linear-gradient(90deg, #39ff8812, transparent 90%);
+  background: linear-gradient(90deg, #39ff8815, transparent 95%);
 }
 
 .exam.is-saved .exam-save-chip {
   color: var(--green);
-  border-color: #39ff8880;
-  background: #39ff8815;
+  border-color: #39ff8890;
+  background: #39ff8818;
 }
 
-/* DETAILS */
+.exam.is-saved .exam-name {
+  color: #fff;
+}
+
+/* EXAM DETAILS */
 
 .exam-detail {
   display: none;
-  padding: 17px 17px 20px;
+  padding: 20px 22px 23px;
   background: #090b10;
   border-top: 1px solid #ffffff0d;
 }
 
 .exam.open .exam-detail {
   display: block;
-  animation: rise .25s;
+  animation: rise .25s ease;
 }
 
-/* INNER ADD BUTTON */
+/* MEDIUM INNER ADD BUTTON */
 
 .exam-detail .my-exam-btn {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
+  max-width: 430px;
   min-height: 48px;
-  margin: 0 0 19px;
-  padding: 10px 15px;
+  margin: 0 0 20px;
+  padding: 10px 16px;
   border: 1px solid var(--cyan);
-  border-radius: 12px;
-  background: linear-gradient(110deg, #10212b, #17152a);
+  border-radius: 13px;
+  background: linear-gradient(110deg, #10232b, #17142a);
   color: var(--cyan);
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 15px;
-  font-weight: 800;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
   cursor: pointer;
-  transition: .22s ease;
+  transition: .2s;
 }
 
 .exam-detail .my-exam-btn:hover {
-  filter: brightness(1.2);
+  background: linear-gradient(110deg, #14313b, #251b3c);
   transform: translateY(-1px);
 }
 
 .exam-detail .my-exam-btn.saved {
   border-color: var(--green);
-  background: linear-gradient(110deg, #10291f, #12352b);
+  background: linear-gradient(110deg, #102b20, #102b2b);
   color: var(--green);
 }
 
-/* RESOURCE TEXT */
+/* RESOURCE NOTE */
 
 .detail-note {
   font-size: 13px;
@@ -462,15 +472,15 @@ h1 {
   display: flex;
   align-items: center;
   gap: 10px;
-  min-height: 48px;
+  min-height: 49px;
   padding: 12px 14px;
-  background: rgba(255,255,255,.035);
+  background: #141722;
   border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
   border-radius: 12px;
-  color: #ffffff;
+  color: #f4f5fa;
   font-size: 13px;
   font-weight: 500;
-  transition: .25s ease;
+  transition: .2s;
 }
 
 .detail-links a::before {
@@ -478,12 +488,21 @@ h1 {
   color: var(--accent);
   font-size: 17px;
   font-weight: 700;
+  flex-shrink: 0;
 }
 
 .detail-links a:hover {
-  background: rgba(255,255,255,.07);
+  background: #1b2030;
   border-color: var(--accent);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+}
+
+.detail-links a:focus-visible,
+.exam-save-chip:focus-visible,
+.my-exam-btn:focus-visible,
+.exam-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 /* EMPTY SEARCH */
@@ -491,7 +510,7 @@ h1 {
 .empty {
   display: none;
   text-align: center;
-  padding: 35px;
+  padding: 35px 15px;
   color: var(--muted);
 }
 
@@ -526,7 +545,7 @@ footer strong {
 
 @media (max-width: 600px) {
   .hero {
-    padding-top: 45px;
+    padding: 45px 16px 30px;
   }
 
   .nav {
@@ -542,9 +561,17 @@ footer strong {
     font-size: 12px;
   }
 
+  .brand small {
+    font-size: 7px;
+  }
+
   .back {
     padding: 8px 11px;
     font-size: 11px;
+  }
+
+  .group {
+    margin: 31px 0;
   }
 
   .group-title {
@@ -553,20 +580,26 @@ footer strong {
 
   .group-sub {
     font-size: 8px;
-    line-height: 1.5;
+    line-height: 1.6;
   }
 
-  .exam-top-row .exam-btn {
-    min-height: 76px;
-    padding: 13px 7px 13px 13px;
-  }
-
-  .exam-name {
+  .group-number {
+    width: 48px;
+    height: 48px;
     font-size: 14px;
   }
 
+  .exam-top-row .exam-btn {
+    min-height: 84px;
+    padding: 14px 7px 14px 14px;
+  }
+
+  .exam-name {
+    font-size: 15px;
+  }
+
   .exam-type {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .exam-save-chip {
@@ -576,13 +609,23 @@ footer strong {
     font-size: 10px;
   }
 
+  .arrow {
+    font-size: 20px;
+  }
+
   .exam-detail {
-    padding: 15px 13px 18px;
+    padding: 17px 14px 19px;
   }
 
   .exam-detail .my-exam-btn {
     min-height: 46px;
-    font-size: 14px;
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+
+  .container {
+    padding-left: 14px;
+    padding-right: 14px;
   }
 }
 
@@ -601,6 +644,7 @@ footer strong {
     scroll-behavior: auto !important;
   }
 }
+
 </style>
 </head>
 
@@ -1252,13 +1296,14 @@ footer strong {
 
 <script>
 
+
 /* ==========================================
-   DIASI EXAMHUB — ENTRANCE EXAM SYSTEM
-   Accordion + Search + My Exam Space
+   DIASI EXAMHUB - ENTRANCE EXAM SYSTEM
+   My Exam Space + Accordion + Search + Resources
+   Shared Storage: diasiMyExamSpace
 ========================================== */
 
-(() => {
-  "use strict";
+document.addEventListener("DOMContentLoaded", function () {
 
   const STORAGE_KEY = "diasiMyExamSpace";
 
@@ -1267,20 +1312,24 @@ footer strong {
   const searchInput = document.getElementById("search");
   const emptyMessage = document.getElementById("empty");
 
-  if (!exams.length) return;
-
-  /* EXAM RESOURCE DATABASE */
+  /* ======================================
+     OFFICIAL RESOURCE DATABASE
+  ====================================== */
 
   const examResources = {
+
     "Polytechnic & Diploma Admissions": {
       website: "https://admission-tetsd.wb.gov.in/"
     },
+
     "West Bengal Polytechnic Admission": {
       website: "https://admission-tetsd.wb.gov.in/"
     },
+
     "ITI Admissions": {
       website: "https://admission-tetsd.wb.gov.in/"
     },
+
     "Other Diploma & Vocational Admissions": {
       website: "https://admission-tetsd.wb.gov.in/"
     },
@@ -1289,22 +1338,28 @@ footer strong {
       website: "https://jeemain.nta.nic.in/",
       syllabus: "https://jeemain.nta.nic.in/"
     },
+
     "JEE Advanced": {
       website: "https://jeeadv.ac.in/"
     },
+
     "WBJEE": {
       website: "https://wbjeeb.nic.in/wbjee/",
       papers: "https://wbjeeb.nic.in/old-question-paper-wbjee/"
     },
+
     "BITSAT": {
       website: "https://www.bitsadmission.com/"
     },
+
     "VITEEE": {
       website: "https://viteee.vit.ac.in/"
     },
+
     "COMEDK UGET": {
       website: "https://www.comedk.org/"
     },
+
     "State Engineering Entrance Examinations": {
       website: "https://www.nta.ac.in/"
     },
@@ -1312,14 +1367,17 @@ footer strong {
     "NEET-UG": {
       website: "https://neet.nta.nic.in/"
     },
+
     "JENPAS-UG": {
       website: "https://wbjeeb.in/jenpas-ug/",
       syllabus: "https://wbjeeb.in/jenpas-ug/",
       papers: "https://wbjeeb.in/jenpas-ug/"
     },
+
     "State Nursing & Paramedical Entrance Exams": {
       website: "https://wbjeeb.in/"
     },
+
     "Other Medical & Allied Health Admissions": {
       website: "https://mcc.nic.in/"
     },
@@ -1327,9 +1385,11 @@ footer strong {
     "CUET-UG": {
       website: "https://nta.gov.in/exams/cuet/"
     },
+
     "University-specific Entrance Examinations": {
       website: "https://www.ugc.gov.in/"
     },
+
     "State University Admission Tests": {
       website: "https://wbjeeb.in/"
     },
@@ -1339,14 +1399,17 @@ footer strong {
       syllabus: "https://info.iiseradmission.in/pages/faq.html",
       papers: "https://info.iiseradmission.in/pages/faq.html"
     },
+
     "NEST": {
       website: "https://www.nestexam.in/",
       syllabus: "https://www.nestexam.in/",
       papers: "https://www.nestexam.in/"
     },
+
     "ISI Admission Test": {
       website: "https://admission.isical.ac.in/"
     },
+
     "CMI Entrance Examination": {
       website: "https://www.cmi.ac.in/admissions/"
     },
@@ -1354,21 +1417,27 @@ footer strong {
     "CLAT-UG": {
       website: "https://consortiumofnlus.ac.in/"
     },
+
     "AILET": {
       website: "https://nationallawuniversitydelhi.in/"
     },
+
     "NATA": {
       website: "https://www.nata.in/"
     },
+
     "UCEED": {
       website: "https://uceed.iitb.ac.in/"
     },
+
     "NID Design Aptitude Test (NID DAT)": {
       website: "https://admissions.nid.edu/"
     },
+
     "National Defence Academy (NDA) & Naval Academy": {
       website: "https://upsc.gov.in/examinations"
     },
+
     "Agriculture & Related Course Admissions": {
       website: "https://icar.org.in/"
     },
@@ -1376,55 +1445,69 @@ footer strong {
     "IIT JAM": {
       website: "https://jam.iitkgp.ac.in/"
     },
+
     "GATE": {
       website: "https://gate2027.iitm.ac.in/",
       syllabus: "https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
     },
+
     "CUET-PG": {
       website: "https://exams.nta.ac.in/CUET-PG/"
     },
+
     "CAT": {
       website: "https://iimcat.ac.in/"
     },
+
     "XAT": {
       website: "https://xatonline.in/"
     },
+
     "MAT": {
       website: "https://mat.aima.in/"
     },
+
     "CLAT-PG": {
       website: "https://consortiumofnlus.ac.in/"
     },
+
     "NEET-PG": {
       website: "https://natboard.edu.in/"
     },
+
     "INI-CET": {
       website: "https://www.aiimsexams.ac.in/"
     },
+
     "WB JECA": {
       website: "https://wbjeeb.nic.in/jeca/"
     },
+
     "WB JELET": {
       website: "https://wbjeeb.nic.in/jelet/"
     },
+
     "Other Postgraduate Entrance Examinations": {
       website: "https://www.nta.ac.in/"
     }
+
   };
 
-  /* NAME NORMALIZATION */
 
-  function normalizeExamName(name) {
+  /* ======================================
+     NAME NORMALIZATION
+  ====================================== */
+
+  function normalizeName(name) {
     return name.toLowerCase()
       .replace(/&/g, "and")
       .replace(/[^a-z0-9]/g, "");
   }
 
-  function getExamId(name) {
-    return "entrance-" + normalizeExamName(name);
-  }
 
-  /* LOCAL STORAGE */
+  /* ======================================
+     LOCAL STORAGE
+  ====================================== */
 
   function getSavedExams() {
     try {
@@ -1433,10 +1516,12 @@ footer strong {
       );
 
       return Array.isArray(data) ? data : [];
+
     } catch (error) {
       return [];
     }
   }
+
 
   function saveExams(data) {
     try {
@@ -1444,51 +1529,131 @@ footer strong {
         STORAGE_KEY,
         JSON.stringify(data)
       );
+
+      return true;
+
     } catch (error) {
       alert("Unable to save your exam. Please check browser storage.");
+      return false;
     }
   }
 
-  function isExamSaved(id, name) {
-    return getSavedExams().some(item =>
-      item.id === id ||
-      normalizeExamName(item.name || "") === normalizeExamName(name)
-    );
+
+  function isSaved(id) {
+    return getSavedExams().some(item => item.id === id);
   }
 
-  function addExam(id, name, accent) {
+
+  /* ======================================
+     EXAM ID + CATEGORY COLOUR
+  ====================================== */
+
+  function getExamId(name) {
+    return "entrance-" + normalizeName(name);
+  }
+
+
+  function getExamAccent(exam) {
+    const group = exam.closest(".group");
+
+    return group
+      ? getComputedStyle(group).getPropertyValue("--accent").trim()
+      : "#18e6ff";
+  }
+
+
+  /* ======================================
+     SAVE / REMOVE EXAM
+  ====================================== */
+
+  function toggleSavedExam(exam) {
+
+    const name = exam.dataset.examName;
+    const id = exam.dataset.examId;
+
     const saved = getSavedExams();
 
-    const alreadyExists = saved.some(item =>
-      item.id === id ||
-      normalizeExamName(item.name || "") === normalizeExamName(name)
-    );
+    const exists = saved.some(item => item.id === id);
 
-    if (alreadyExists) return;
+    let updated;
 
-    saved.push({
-      id: id,
-      name: name,
-      url: "entrance-exams.html#" + id,
-      accent: accent
-    });
+    if (exists) {
 
-    saveExams(saved);
+      updated = saved.filter(item => item.id !== id);
+
+    } else {
+
+      updated = saved.concat([{
+        id: id,
+        name: name,
+        url: "entrance-exams.html#" + id,
+        accent: getExamAccent(exam)
+      }]);
+
+    }
+
+    if (saveExams(updated)) {
+      updateExamStatus(exam);
+    }
+
   }
 
-  function removeExam(id, name) {
-    const saved = getSavedExams().filter(item =>
-      item.id !== id &&
-      normalizeExamName(item.name || "") !== normalizeExamName(name)
-    );
 
-    saveExams(saved);
+  /* ======================================
+     UPDATE SAVE BUTTONS + HIGHLIGHT
+  ====================================== */
+
+  function updateExamStatus(exam) {
+
+    const saved = isSaved(exam.dataset.examId);
+
+    exam.classList.toggle("is-saved", saved);
+
+    const chip = exam.querySelector(".exam-save-chip");
+    const innerButton = exam.querySelector(".my-exam-btn");
+
+    if (chip) {
+
+      chip.classList.toggle("saved", saved);
+
+      chip.textContent = saved
+        ? "✓ Added"
+        : "+ Add";
+
+      chip.setAttribute(
+        "aria-label",
+        saved ? "Remove from My Exam Space" : "Add to My Exam Space"
+      );
+
+    }
+
+    if (innerButton) {
+
+      innerButton.classList.toggle("saved", saved);
+
+      innerButton.textContent = saved
+        ? "✓ Added to My Exam Space"
+        : "＋ Add to My Exam Space";
+
+      innerButton.setAttribute(
+        "aria-pressed",
+        saved ? "true" : "false"
+      );
+
+    }
+
   }
 
-  /* RESOURCE LINK BUILDER */
 
-  function createResourceLinks(resource) {
-    const links = [
+  /* ======================================
+     RESOURCE LINKS
+  ====================================== */
+
+  function createResourceLinks(name) {
+
+    const resource = examResources[name] || {};
+
+    const resourceItems = [
       ["website", "Official Website"],
       ["syllabus", "Official Syllabus / Exam Scheme"],
       ["notification", "Official Notification"],
@@ -1496,244 +1661,297 @@ footer strong {
       ["apply", "Apply Online"]
     ];
 
-    let html = "";
-
-    links.forEach(([key, label]) => {
-      if (resource && resource[key]) {
-        html += `
-          <a href="${resource[key]}"
-             target="_blank"
-             rel="noopener noreferrer">
-            ${label}
-          </a>
-        `;
-      }
+    const available = resourceItems.filter(item => {
+      return typeof resource[item[0]] === "string" &&
+             resource[item[0]].trim() !== "";
     });
 
-    return html;
+    if (available.length === 0) {
+      return `
+        <p class="detail-note">
+          Official resource links are not available here yet.
+          Please check the respective examination authority.
+        </p>
+      `;
+    }
+
+    return `
+      <div class="detail-links">
+        ${available.map(item => `
+          <a
+            href="${resource[item[0]]}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ${item[1]}
+          </a>
+        `).join("")}
+      </div>
+    `;
   }
 
-  /* PREPARE EACH EXAM CARD */
 
-  exams.forEach((item) => {
-    const button = item.querySelector(".exam-btn");
-    const detail = item.querySelector(".exam-detail");
-    const nameElement = item.querySelector(".exam-name");
+  /* ======================================
+     INITIALIZE EVERY EXAM
+  ====================================== */
 
-    if (!button || !detail || !nameElement) return;
+  exams.forEach(exam => {
+
+    const originalButton = exam.querySelector(".exam-btn");
+    const detail = exam.querySelector(".exam-detail");
+    const nameElement = exam.querySelector(".exam-name");
+    const typeElement = exam.querySelector(".exam-type");
+
+    if (!originalButton || !detail || !nameElement) {
+      return;
+    }
 
     const name = nameElement.textContent.trim();
+    const type = typeElement
+      ? typeElement.textContent.trim()
+      : "";
+
     const id = getExamId(name);
-    const group = item.closest(".group");
 
-    const accent = group
-      ? getComputedStyle(group).getPropertyValue("--accent").trim()
-      : "#18e6ff";
+    exam.dataset.examName = name;
+    exam.dataset.examId = id;
 
-    item.id = id;
+    /* Give every exam a stable anchor ID */
+    exam.id = id;
 
-    /* CREATE TOP ROW */
+    /* Create top row wrapper */
+    const topRow = document.createElement("div");
+    topRow.className = "exam-top-row";
 
-    let topRow = item.querySelector(".exam-top-row");
+    originalButton.parentNode.insertBefore(
+      topRow,
+      originalButton
+    );
 
-    if (!topRow) {
-      topRow = document.createElement("div");
-      topRow.className = "exam-top-row";
+    topRow.appendChild(originalButton);
 
-      item.insertBefore(topRow, button);
-      topRow.appendChild(button);
+    /* Add small Add / Added chip */
+    const chip = document.createElement("button");
+
+    chip.type = "button";
+    chip.className = "exam-save-chip";
+    chip.textContent = "+ Add";
+
+    topRow.appendChild(chip);
+
+    /* Accessibility */
+    originalButton.type = "button";
+    originalButton.setAttribute("aria-expanded", "false");
+
+    /* Inner Add to My Exam Space button */
+    const innerButton = document.createElement("button");
+
+    innerButton.type = "button";
+    innerButton.className = "my-exam-btn";
+    innerButton.textContent = "＋ Add to My Exam Space";
+
+    /* Build exam details */
+    detail.innerHTML = "";
+
+    detail.appendChild(innerButton);
+
+    const note = document.createElement("p");
+    note.className = "detail-note";
+    note.textContent = "Official Resources — " + name;
+
+    detail.appendChild(note);
+
+    const resourceContainer = document.createElement("div");
+    resourceContainer.innerHTML = createResourceLinks(name);
+
+    while (resourceContainer.firstChild) {
+      detail.appendChild(resourceContainer.firstChild);
     }
 
-    /* CREATE SMALL ADD CHIP */
+    /* Accordion click */
+    originalButton.addEventListener("click", function () {
 
-    let chip = topRow.querySelector(".exam-save-chip");
+      const willOpen = !exam.classList.contains("open");
 
-    if (!chip) {
-      chip = document.createElement("button");
-      chip.type = "button";
-      chip.className = "exam-save-chip";
-      chip.setAttribute("aria-label", "Add or remove " + name);
-      topRow.appendChild(chip);
-    }
+      exam.classList.toggle("open", willOpen);
 
-    /* RESOURCE CONTENT */
-
-    const resource = examResources[name] || {};
-
-    const resourceLinks = createResourceLinks(resource);
-
-    detail.innerHTML = `
-      <button type="button" class="my-exam-btn"></button>
-
-      <p class="detail-note">
-        Official Resources — ${name}
-      </p>
-
-      ${
-        resourceLinks
-          ? `<div class="detail-links">${resourceLinks}</div>`
-          : `<p class="detail-note">Official resource links are not currently available here. Please check the relevant authority's official website.</p>`
-      }
-    `;
-
-    const innerButton = detail.querySelector(".my-exam-btn");
-
-    /* UPDATE SAVED APPEARANCE */
-
-    function updateExamStatus() {
-      const saved = isExamSaved(id, name);
-
-      item.classList.toggle("is-saved", saved);
-
-      chip.classList.toggle("saved", saved);
-      chip.textContent = saved ? "✓ Added" : "+ Add";
-
-      chip.setAttribute(
-        "aria-label",
-        saved ? "Remove " + name + " from My Exam Space"
-              : "Add " + name + " to My Exam Space"
+      originalButton.setAttribute(
+        "aria-expanded",
+        willOpen ? "true" : "false"
       );
 
-      innerButton.classList.toggle("saved", saved);
+    });
 
-      innerButton.textContent = saved
-        ? "✓ Added to My Exam Space"
-        : "＋ Add to My Exam Space";
-    }
+    /* Small chip click */
+    chip.addEventListener("click", function (event) {
 
-    /* TOGGLE SAVE */
-
-    function toggleSave() {
-      if (isExamSaved(id, name)) {
-        removeExam(id, name);
-      } else {
-        addExam(id, name, accent);
-      }
-
-      updateExamStatus();
-    }
-
-    /* SMALL CHIP ACTION */
-
-    chip.addEventListener("click", function(event) {
-      event.preventDefault();
       event.stopPropagation();
-      toggleSave();
+      toggleSavedExam(exam);
+
     });
 
-    /* INNER BUTTON ACTION */
+    /* Inner button click */
+    innerButton.addEventListener("click", function () {
 
-    innerButton.addEventListener("click", function(event) {
-      event.preventDefault();
-      event.stopPropagation();
-      toggleSave();
+      toggleSavedExam(exam);
+
     });
 
-    /* ACCORDION */
+    /* Initial saved state */
+    updateExamStatus(exam);
 
-    button.type = "button";
-    button.setAttribute("aria-expanded", "false");
-
-    button.addEventListener("click", function() {
-      const willOpen = !item.classList.contains("open");
-
-      item.classList.toggle("open", willOpen);
-      button.setAttribute("aria-expanded", String(willOpen));
-    });
-
-    updateExamStatus();
   });
 
-  /* SEARCH */
+
+  /* ======================================
+     SEARCH SYSTEM
+  ====================================== */
 
   if (searchInput) {
-    searchInput.addEventListener("input", function() {
-      const query = this.value.trim().toLowerCase();
+
+    searchInput.addEventListener("input", function () {
+
+      const query = searchInput.value
+        .toLowerCase()
+        .trim();
+
       let totalVisible = 0;
 
+      exams.forEach(exam => {
+
+        const name = exam.dataset.examName || "";
+
+        const typeElement = exam.querySelector(".exam-type");
+
+        const type = typeElement
+          ? typeElement.textContent
+          : "";
+
+        const searchableText = (
+          name + " " + type
+        ).toLowerCase();
+
+        const matched = searchableText.includes(query);
+
+        exam.style.display = matched ? "" : "none";
+
+        if (matched) {
+          totalVisible++;
+        }
+
+      });
+
       groups.forEach(group => {
-        const groupExams = group.querySelectorAll(".exam");
-        let visibleInGroup = 0;
 
-        groupExams.forEach(item => {
-          const text = item.textContent.toLowerCase();
-          const match = text.includes(query);
+        const visibleExams = Array.from(
+          group.querySelectorAll(".exam")
+        ).filter(exam => exam.style.display !== "none");
 
-          item.style.display = match ? "" : "none";
+        group.style.display =
+          visibleExams.length > 0 ? "" : "none";
 
-          if (match) {
-            visibleInGroup++;
-            totalVisible++;
-          }
-        });
-
-        group.style.display = visibleInGroup ? "" : "none";
       });
 
       if (emptyMessage) {
         emptyMessage.style.display =
           totalVisible === 0 ? "block" : "none";
       }
+
     });
+
   }
 
-  /* QUICK NAVIGATION */
+
+  /* ======================================
+     QUICK NAVIGATION
+  ====================================== */
 
   document.querySelectorAll(".quick a").forEach(link => {
-    link.addEventListener("click", function(event) {
-      const targetId = this.getAttribute("href");
 
-      if (!targetId || !targetId.startsWith("#")) return;
+    link.addEventListener("click", function (event) {
+
+      const targetId = link.getAttribute("href");
+
+      if (!targetId || !targetId.startsWith("#")) {
+        return;
+      }
 
       const target = document.querySelector(targetId);
 
-      if (target) {
-        event.preventDefault();
-
-        target.scrollIntoView({
-          behavior: "smooth",
-          block: "start"
-        });
-
-        history.replaceState(null, "", targetId);
+      if (!target) {
+        return;
       }
-    });
-  });
 
-  /* UPDATE WHEN ANOTHER PAGE CHANGES SHARED STORAGE */
+      event.preventDefault();
 
-  window.addEventListener("storage", function(event) {
-    if (event.key === STORAGE_KEY) {
-      exams.forEach(item => {
-        const nameElement = item.querySelector(".exam-name");
-        if (!nameElement) return;
-
-        const name = nameElement.textContent.trim();
-        const id = getExamId(name);
-
-        const chip = item.querySelector(".exam-save-chip");
-        const innerButton = item.querySelector(".my-exam-btn");
-
-        const saved = isExamSaved(id, name);
-
-        item.classList.toggle("is-saved", saved);
-
-        if (chip) {
-          chip.classList.toggle("saved", saved);
-          chip.textContent = saved ? "✓ Added" : "+ Add";
-        }
-
-        if (innerButton) {
-          innerButton.classList.toggle("saved", saved);
-          innerButton.textContent = saved
-            ? "✓ Added to My Exam Space"
-            : "＋ Add to My Exam Space";
-        }
+      target.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
       });
-    }
+
+      history.replaceState(null, "", targetId);
+
+    });
+
   });
 
-})();
+
+  /* ======================================
+     REFRESH STATUS IF ANOTHER PAGE CHANGES
+  ====================================== */
+
+  window.addEventListener("storage", function (event) {
+
+    if (event.key === STORAGE_KEY) {
+
+      exams.forEach(exam => {
+        updateExamStatus(exam);
+      });
+
+    }
+
+  });
+
+
+  /* ======================================
+     OPEN EXAM FROM A HOME PAGE LINK
+  ====================================== */
+
+  function openLinkedExam() {
+
+    const targetId = decodeURIComponent(
+      window.location.hash.replace("#", "")
+    );
+
+    if (!targetId) return;
+
+    const target = document.getElementById(targetId);
+
+    if (!target || !target.classList.contains("exam")) {
+      return;
+    }
+
+    target.classList.add("open");
+
+    const button = target.querySelector(".exam-btn");
+
+    if (button) {
+      button.setAttribute("aria-expanded", "true");
+    }
+
+    setTimeout(() => {
+      target.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }, 250);
+
+  }
+
+  openLinkedExam();
+
+});
+
 <script>
 </body>
 </html>

@@ -9,384 +9,99 @@
 <meta name="description" content="Explore teaching and education examinations in India including UGC NET, CSIR NET, CTET, State TET and teacher recruitment.">
 
 <style>
-:root{
---bg:#080914;
---panel:#111426;
---text:#f4f5ff;
---muted:#a6abc2;
---line:rgba(255,255,255,.09);
---pink:#ff5da8;
---violet:#a78bfa;
---cyan:#35d5f2;
---green:#48d597;
---gold:#f6c453;
---orange:#ff9852;
---blue:#66a8ff;
---purple:#c18bff;
---rose:#ff7d9d;
---teal:#42d6c5;
+
+/* =====================================
+   DIASI EXAMHUB - MY EXAM SPACE
+   TEACHING & EDUCATION PAGE
+===================================== */
+
+.exam.is-saved {
+  border-color: rgba(46, 204, 113, .55);
+  background: rgba(46, 204, 113, .045);
 }
 
-*{
-box-sizing:border-box;
-margin:0;
-padding:0;
+.exam summary {
+  position: relative;
+  padding-right: 42px;
 }
 
-html{
-scroll-behavior:smooth;
-scroll-padding-top:90px;
+.exam-status {
+  display: none;
+  position: absolute;
+  right: 38px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  background: #20c879;
+  color: #07130d;
+  font-size: 13px;
+  font-weight: 900;
 }
 
-body{
-background:
-radial-gradient(circle at 10% 0%,rgba(91,75,180,.17),transparent 30%),
-radial-gradient(circle at 90% 20%,rgba(0,190,220,.10),transparent 28%),
-var(--bg);
-color:var(--text);
-font-family:Arial,Helvetica,sans-serif;
-line-height:1.6;
+.exam.is-saved .exam-status {
+  display: inline-flex;
 }
 
-a{
-color:inherit;
-text-decoration:none;
+.my-exam-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 280px;
+  min-height: 43px;
+  margin: 5px 0 18px;
+  padding: 10px 16px;
+  border: 1px solid rgba(53, 213, 242, .45);
+  border-radius: 10px;
+  background: rgba(53, 213, 242, .10);
+  color: #35d5f2;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s ease;
 }
 
-.topbar{
-position:sticky;
-top:0;
-z-index:100;
-background:rgba(8,9,20,.94);
-backdrop-filter:blur(16px);
-border-bottom:1px solid var(--line);
+.my-exam-btn:hover {
+  background: rgba(53, 213, 242, .18);
+  transform: translateY(-1px);
 }
 
-.nav{
-max-width:1180px;
-margin:auto;
-padding:12px 18px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:14px;
+.my-exam-btn.is-added {
+  border-color: rgba(46, 204, 113, .5);
+  background: rgba(46, 204, 113, .12);
+  color: #35dc91;
 }
 
-.brand{
-display:flex;
-align-items:center;
-gap:10px;
-min-width:0;
+.no-result {
+  text-align: center;
+  padding: 35px 15px;
+  margin: 20px 0;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 14px;
+  background: rgba(255,255,255,.035);
 }
 
-.logo{
-width:43px;
-height:43px;
-flex-shrink:0;
-display:grid;
-place-items:center;
-border-radius:14px;
-background:linear-gradient(135deg,#ff4fa3,#765cff,#25c9e8);
-color:white;
-font-weight:900;
-font-size:15px;
+.no-result h3 {
+  color: #fff;
+  margin-bottom: 8px;
 }
 
-.brand-name{
-font-size:15px;
-font-weight:900;
-letter-spacing:1.1px;
+.no-result p {
+  color: #a5a5b5;
+  font-size: 13px;
 }
 
-.brand-sub{
-color:var(--muted);
-font-size:10px;
-letter-spacing:2px;
+@media (max-width: 600px) {
+  .my-exam-btn {
+    max-width: 100%;
+  }
 }
 
-.nav-link{
-color:#d5d8e8;
-font-size:12px;
-font-weight:700;
-border:1px solid var(--line);
-padding:8px 12px;
-border-radius:30px;
-white-space:nowrap;
-}
-
-.container{
-max-width:1180px;
-margin:auto;
-padding:24px 18px 55px;
-}
-
-.hero{
-position:relative;
-overflow:hidden;
-padding:38px 25px;
-border:1px solid rgba(255,255,255,.10);
-border-radius:25px;
-background:
-linear-gradient(120deg,rgba(255,75,160,.13),rgba(106,89,255,.15),rgba(25,195,220,.10)),
-#111426;
-}
-
-.eyebrow{
-display:inline-block;
-color:#ffc2df;
-background:rgba(255,93,168,.12);
-border:1px solid rgba(255,93,168,.25);
-padding:6px 12px;
-border-radius:30px;
-font-size:10px;
-font-weight:800;
-letter-spacing:2px;
-margin-bottom:15px;
-}
-
-.hero h1{
-max-width:850px;
-font-size:clamp(30px,6vw,55px);
-line-height:1.12;
-font-weight:950;
-letter-spacing:-1.5px;
-background:linear-gradient(90deg,#fff,#ff9bc9,#b5a3ff,#65e4f4);
--webkit-background-clip:text;
-background-clip:text;
-color:transparent;
-}
-
-.hero p{
-max-width:760px;
-margin-top:16px;
-color:#c1c6dc;
-font-size:14px;
-}
-
-.hero-tags{
-display:flex;
-flex-wrap:wrap;
-gap:8px;
-margin-top:22px;
-}
-
-.hero-tags span{
-padding:7px 11px;
-border:1px solid var(--line);
-border-radius:30px;
-background:rgba(255,255,255,.045);
-color:#e1e4f4;
-font-size:11px;
-font-weight:700;
-}
-
-.search-wrap{
-margin:22px 0 15px;
-}
-
-.search-box{
-width:100%;
-padding:15px 17px;
-border:1px solid rgba(255,255,255,.13);
-outline:none;
-border-radius:14px;
-background:#111426;
-color:white;
-font-size:14px;
-}
-
-.search-box:focus{
-border-color:#a78bfa;
-}
-
-.search-box::placeholder{
-color:#858ba6;
-}
-
-.quick-links{
-display:flex;
-flex-wrap:wrap;
-gap:8px;
-margin:16px 0 30px;
-}
-
-.quick-links a{
-font-size:11px;
-font-weight:800;
-color:#d9def2;
-border:1px solid var(--line);
-padding:8px 12px;
-border-radius:30px;
-background:#111426;
-}
-
-.section-title{
-margin:30px 0 14px;
-font-size:19px;
-font-weight:900;
-}
-
-.group{
---accent:#a78bfa;
-margin:22px 0;
-border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);
-border-radius:19px;
-overflow:hidden;
-background:linear-gradient(145deg,
-color-mix(in srgb,var(--accent) 8%,#111426),
-#101323 65%);
-}
-
-.group-head{
-display:flex;
-align-items:center;
-gap:13px;
-padding:18px;
-border-bottom:1px solid var(--line);
-background:color-mix(in srgb,var(--accent) 9%,transparent);
-}
-
-.group-number{
-width:43px;
-height:43px;
-display:grid;
-place-items:center;
-flex-shrink:0;
-border-radius:13px;
-color:var(--accent);
-background:color-mix(in srgb,var(--accent) 15%,transparent);
-border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
-font-weight:950;
-font-size:14px;
-}
-
-.group-head h2{
-font-size:17px;
-line-height:1.3;
-color:var(--accent);
-}
-
-.group-head p{
-margin-top:4px;
-color:var(--muted);
-font-size:11px;
-}
-
-.exam-list{
-padding:12px;
-}
-
-.exam{
-margin:8px 0;
-border:1px solid var(--line);
-border-radius:12px;
-overflow:hidden;
-background:rgba(255,255,255,.025);
-}
-
-.exam summary{
-list-style:none;
-cursor:pointer;
-padding:14px 15px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:12px;
-font-size:13px;
-font-weight:800;
-color:#eef0ff;
-}
-
-.exam summary::-webkit-details-marker{
-display:none;
-}
-
-.exam summary:after{
-content:"+";
-color:var(--accent);
-font-size:21px;
-font-weight:500;
-}
-
-.exam[open] summary:after{
-content:"−";
-}
-
-.exam-detail{
-padding:0 15px 16px;
-border-top:1px solid var(--line);
-color:#bdc3d8;
-font-size:12px;
-}
-
-.exam-detail p{
-margin:12px 0;
-}
-
-.exam-detail strong{
-color:#f2f3ff;
-}
-
-.exam-detail ul{
-padding-left:18px;
-margin:8px 0 12px;
-}
-
-.exam-detail li{
-margin:5px 0;
-}
-
-.exam-links{
-display:flex;
-flex-wrap:wrap;
-gap:8px;
-margin-top:12px;
-}
-
-.exam-links a{
-display:inline-block;
-padding:8px 11px;
-border-radius:8px;
-color:#fff;
-background:color-mix(in srgb,var(--accent) 20%,#171b30);
-border:1px solid color-mix(in srgb,var(--accent) 38%,transparent);
-font-size:11px;
-font-weight:800;
-}
-
-.note{
-margin:15px 0 5px;
-padding:12px 14px;
-border-left:3px solid var(--accent);
-background:rgba(255,255,255,.035);
-border-radius:7px;
-color:#c0c6dc;
-font-size:11px;
-}
-
-.no-result{
-display:none;
-padding:22px;
-text-align:center;
-color:#ffb5cb;
-border:1px dashed rgba(255,100,150,.3);
-border-radius:12px;
-}
-
-@media(max-width:600px){
-.nav{padding:10px 13px}
-.brand-name{font-size:13px}
-.brand-sub{font-size:9px}
-.logo{width:39px;height:39px}
-.nav-link{font-size:10px;padding:7px 9px}
-.container{padding:17px 12px 40px}
-.hero{padding:29px 19px;border-radius:19px}
-.hero p{font-size:12px}
-.group-head{padding:14px}
-.group-head h2{font-size:15px}
-.exam-list{padding:8px}
-.exam summary{font-size:12px;padding:13px}
-}
 </style>
 </head>
 
@@ -1355,22 +1070,160 @@ aria-label="Search teaching and education exams">
 </main>
 
 
-<!-- SEARCH FUNCTION -->
-<script>
+/* ==========================================
+   DIASI EXAMHUB
+   TEACHING & EDUCATION EXAM SYSTEM
+   SEARCH + MY EXAM SPACE
+========================================== */
+
 (function () {
+  "use strict";
+
+  const STORAGE_KEY = "diasiMyExamSpace";
+
   const searchInput = document.getElementById("examSearch");
-  const examItems = document.querySelectorAll(".exam");
-  const groups = document.querySelectorAll(".group");
   const noResults = document.getElementById("noResults");
 
-  if (!searchInput) return;
+  const examItems = document.querySelectorAll(".group .exam");
+  const groups = document.querySelectorAll(".group");
 
-  searchInput.addEventListener("input", function () {
-    const query = this.value.toLowerCase().trim();
+  /* ---------- STORAGE ---------- */
+
+  function getSavedExams() {
+    try {
+      const data = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      return Array.isArray(data) ? data : [];
+    } catch (error) {
+      return [];
+    }
+  }
+
+  function saveExams(data) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  }
+
+  /* ---------- EXAM ID ---------- */
+
+  function normalizeName(name) {
+    return name.toLowerCase()
+      .replace(/&/g, "and")
+      .replace(/[^a-z0-9]/g, "");
+  }
+
+  function getExamName(exam) {
+    const summary = exam.querySelector("summary");
+    return summary ? summary.textContent.trim() : "Exam";
+  }
+
+  function getExamId(name) {
+    return "teaching-" + normalizeName(name);
+  }
+
+  /* ---------- SAVE BUTTON ---------- */
+
+  function updateExam(exam) {
+    const name = exam.dataset.examName;
+    const id = exam.dataset.examId;
+
+    const saved = getSavedExams();
+    const isSaved = saved.some(item => item.id === id);
+
+    exam.classList.toggle("is-saved", isSaved);
+
+    const button = exam.querySelector(".my-exam-btn");
+
+    if (button) {
+      button.classList.toggle("is-added", isSaved);
+      button.textContent = isSaved
+        ? "✓ Added to My Exam Space"
+        : "＋ Add to My Exam Space";
+    }
+  }
+
+  function toggleExam(exam) {
+    const name = exam.dataset.examName;
+    const id = exam.dataset.examId;
+
+    let saved = getSavedExams();
+
+    const alreadySaved = saved.some(item => item.id === id);
+
+    if (alreadySaved) {
+      saved = saved.filter(item => item.id !== id);
+    } else {
+      saved.push({
+        id: id,
+        name: name,
+        url: window.location.pathname.split("/").pop() + "#" + id,
+        accent:
+          getComputedStyle(exam.closest(".group"))
+            .getPropertyValue("--accent").trim() || "#35d5f2"
+      });
+    }
+
+    saveExams(saved);
+    updateExam(exam);
+  }
+
+  /* ---------- INITIALIZE EXAMS ---------- */
+
+  examItems.forEach(function (exam) {
+    const summary = exam.querySelector("summary");
+    const detail = exam.querySelector(".exam-detail");
+
+    if (!summary || !detail) return;
+
+    const name = summary.textContent.trim();
+    const id = getExamId(name);
+
+    exam.dataset.examName = name;
+    exam.dataset.examId = id;
+
+    /* Small saved checkmark */
+
+    let status = summary.querySelector(".exam-status");
+
+    if (!status) {
+      status = document.createElement("span");
+      status.className = "exam-status";
+      status.textContent = "✓";
+      status.setAttribute("aria-label", "Saved");
+      summary.appendChild(status);
+    }
+
+    /* Add button */
+
+    let button = detail.querySelector(".my-exam-btn");
+
+    if (!button) {
+      button = document.createElement("button");
+      button.type = "button";
+      button.className = "my-exam-btn";
+
+      button.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleExam(exam);
+      });
+
+      detail.insertBefore(button, detail.firstChild);
+    }
+
+    updateExam(exam);
+  });
+
+  /* ---------- SEARCH ---------- */
+
+  function runSearch() {
+    const query = searchInput
+      ? searchInput.value.toLowerCase().trim()
+      : "";
+
     let totalVisible = 0;
 
     examItems.forEach(function (exam) {
       const matches = exam.textContent.toLowerCase().includes(query);
+
       exam.style.display = matches ? "" : "none";
 
       if (matches) {
@@ -1379,20 +1232,61 @@ aria-label="Search teaching and education exams">
     });
 
     groups.forEach(function (group) {
-      const visibleExams = group.querySelectorAll(
-        ".exam:not([style*='display: none'])"
-      );
+      const visibleExams = Array.from(
+        group.querySelectorAll(".exam")
+      ).filter(exam => exam.style.display !== "none");
 
-      group.style.display = visibleExams.length > 0 ? "" : "none";
+      group.style.display = visibleExams.length ? "" : "none";
     });
 
     if (noResults) {
       noResults.style.display =
         totalVisible === 0 ? "block" : "none";
     }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", runSearch);
+  }
+
+  /* ---------- UPDATE FROM OTHER PAGES ---------- */
+
+  window.addEventListener("storage", function (event) {
+    if (event.key === STORAGE_KEY) {
+      examItems.forEach(updateExam);
+    }
   });
+
+  /* ---------- DIRECT EXAM LINK ---------- */
+
+  function openLinkedExam() {
+    const hash = decodeURIComponent(
+      window.location.hash.replace("#", "")
+    );
+
+    if (!hash.startsWith("teaching-")) return;
+
+    const target = Array.from(examItems).find(
+      exam => exam.dataset.examId === hash
+    );
+
+    if (target) {
+      target.open = true;
+
+      setTimeout(function () {
+        target.scrollIntoView({
+          behavior: "smooth",
+          block: "center"
+        });
+      }, 250);
+    }
+  }
+
+  openLinkedExam();
+
 })();
 </script>
+
 
 </body>
 </html>

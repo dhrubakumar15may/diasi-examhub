@@ -16,562 +16,607 @@
 <style>
 
 :root {
- --bg:#070709;
- --surface:#10131c;
- --text:#f7f8fc;
- --muted:#aeb6c8;
- --pink:#ff4fa3;
- --green:#39ff88;
- --gold:#ffe838;
- --orange:#ff9b45;
- --violet:#c84bff;
- --cyan:#18e6ff;
- --accent:var(--cyan);
- --panel:#10131c;
+  --bg: #070709;
+  --surface: #10131c;
+  --text: #f7f8fc;
+  --muted: #aeb6c8;
+  --pink: #ff4fa3;
+  --green: #39ff88;
+  --gold: #ffe838;
+  --orange: #ff9b45;
+  --violet: #c84bff;
+  --cyan: #18e6ff;
 }
 
 * {
- box-sizing:border-box;
- margin:0;
- padding:0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
- scroll-behavior:smooth;
- scroll-padding-top:90px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
- font-family:'Space Grotesk',sans-serif;
- color:var(--text);
- background:
-  radial-gradient(ellipse at 5% 0%,#211329 0,transparent 36%),
-  radial-gradient(ellipse at 95% 35%,#102333 0,transparent 35%),
-  var(--bg);
- line-height:1.6;
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 5% 0%, #211329 0, transparent 36%),
+    radial-gradient(ellipse at 95% 35%, #102333 0, transparent 35%),
+    var(--bg);
+  line-height: 1.6;
 }
 
 a {
- color:inherit;
- text-decoration:none;
-}
-
-button,
-input {
- font:inherit;
+  color: inherit;
+  text-decoration: none;
 }
 
 /* HEADER */
 
 header {
- position:sticky;
- top:0;
- z-index:20;
- background:#070709ef;
- backdrop-filter:blur(15px);
- border-bottom:1px solid #292d39;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #070709ef;
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #292d39;
 }
 
 .nav {
- max-width:1100px;
- margin:auto;
- padding:13px 20px;
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:12px;
+  max-width: 1100px;
+  margin: auto;
+  padding: 13px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .brand {
- display:flex;
- align-items:center;
- gap:10px;
- font-weight:900;
- font-family:'Audiowide',sans-serif;
- font-size:14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  font-family: 'Audiowide', sans-serif;
+  font-size: 14px;
 }
 
 .logo {
- width:44px;
- height:44px;
- border-radius:50%;
- display:grid;
- place-items:center;
- color:var(--pink);
- font-family:'Orbitron',sans-serif;
- font-size:12px;
- border:2px solid transparent;
- background:
-  linear-gradient(#08080b,#08080b) padding-box,
-  linear-gradient(135deg,var(--pink),var(--violet),var(--cyan),var(--green),var(--gold)) border-box;
- box-shadow:0 0 16px #18e6ff33;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--pink);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#08080b, #08080b) padding-box,
+    linear-gradient(135deg, var(--pink), var(--violet), var(--cyan), var(--green), var(--gold)) border-box;
+  box-shadow: 0 0 16px #18e6ff33;
 }
 
 .brand small {
- display:block;
- font-family:'Orbitron',sans-serif;
- font-size:8px;
- letter-spacing:2px;
- color:var(--cyan);
- margin-top:4px;
+  display: block;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--cyan);
+  margin-top: 4px;
 }
 
 .back {
- border:1px solid #18e6ff66;
- border-radius:30px;
- padding:8px 14px;
- color:var(--cyan);
- font-size:12px;
- font-weight:600;
- transition:.25s;
+  border: 1px solid #18e6ff66;
+  border-radius: 30px;
+  padding: 8px 14px;
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 600;
+  transition: .25s;
 }
 
 .back:hover {
- background:#18e6ff12;
- border-color:var(--cyan);
+  background: #18e6ff12;
+  border-color: var(--cyan);
 }
 
 /* HERO */
 
 .hero {
- text-align:center;
- max-width:950px;
- margin:auto;
- padding:65px 20px 38px;
+  text-align: center;
+  max-width: 950px;
+  margin: auto;
+  padding: 65px 20px 38px;
 }
 
 .eyebrow {
- color:var(--cyan);
- font-family:'Orbitron',sans-serif;
- font-size:10px;
- letter-spacing:3px;
- font-weight:700;
+  color: var(--cyan);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
 }
 
 h1 {
- font-family:'Audiowide',sans-serif;
- font-size:clamp(29px,7vw,55px);
- line-height:1.25;
- margin:17px 0;
- background:linear-gradient(100deg,#fff,var(--cyan),var(--pink));
- color:transparent;
- background-clip:text;
- -webkit-background-clip:text;
+  font-family: 'Audiowide', sans-serif;
+  font-size: clamp(29px, 7vw, 55px);
+  line-height: 1.25;
+  margin: 17px 0;
+  background: linear-gradient(100deg, #fff, var(--cyan), var(--pink));
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
 }
 
 .hero p {
- max-width:700px;
- margin:auto;
- color:var(--muted);
- font-size:14px;
+  max-width: 700px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 /* SEARCH */
 
 .search-wrap {
- max-width:570px;
- margin:27px auto 0;
- position:relative;
+  max-width: 570px;
+  margin: 27px auto 0;
+  position: relative;
 }
 
 .search-wrap input {
- width:100%;
- padding:15px 18px 15px 47px;
- background:#111722;
- border:1px solid #394457;
- border-radius:14px;
- color:white;
- outline:none;
- font-family:'Space Grotesk',sans-serif;
- font-size:14px;
+  width: 100%;
+  padding: 15px 18px 15px 47px;
+  background: #111722;
+  border: 1px solid #394457;
+  border-radius: 14px;
+  color: white;
+  outline: none;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
 }
 
 .search-wrap input:focus {
- border-color:var(--cyan);
- box-shadow:0 0 18px #18e6ff22;
+  border-color: var(--cyan);
+  box-shadow: 0 0 18px #18e6ff22;
 }
 
 .search-wrap input::placeholder {
- color:#929bad;
+  color: #929bad;
 }
 
 .search-icon {
- position:absolute;
- left:16px;
- top:9px;
- font-size:22px;
- color:var(--cyan);
- pointer-events:none;
+  position: absolute;
+  left: 16px;
+  top: 9px;
+  font-size: 22px;
+  color: var(--cyan);
 }
 
-/* QUICK NAVIGATION */
+/* QUICK NAV */
 
 .quick {
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:9px;
- margin-top:21px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 21px;
 }
 
 .quick a {
- border:1px solid #34394a;
- background:#11141d;
- padding:8px 13px;
- border-radius:30px;
- font-size:11px;
- color:#dce4f3;
- transition:.25s;
+  border: 1px solid #34394a;
+  background: #11141d;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  color: #dce4f3;
+  transition: .25s;
 }
 
 .quick a:hover {
- border-color:var(--cyan);
- color:var(--cyan);
- transform:translateY(-2px);
+  border-color: var(--cyan);
+  color: var(--cyan);
+  transform: translateY(-2px);
 }
 
 /* MAIN CONTAINER */
 
 .container {
- max-width:1000px;
- margin:auto;
- padding:8px 20px 65px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 8px 20px 65px;
 }
 
-/* EXAM GROUPS */
+/* CATEGORY */
 
 .group {
- margin:36px 0;
- scroll-margin-top:90px;
- animation:rise .6s both;
+  margin: 36px 0;
+  scroll-margin-top: 90px;
+  animation: rise .6s both;
 }
 
 .group-head {
- display:flex;
- align-items:center;
- gap:12px;
- margin-bottom:15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
 }
 
 .group-number {
- width:42px;
- height:42px;
- flex-shrink:0;
- border-radius:12px;
- display:grid;
- place-items:center;
- font-family:'Orbitron',sans-serif;
- font-size:13px;
- font-weight:800;
- color:var(--accent);
- background:var(--badge);
- border:1px solid var(--accent);
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent);
+  background: var(--badge);
+  border: 1px solid var(--accent);
 }
 
 .group-title {
- font-family:'Exo 2',sans-serif;
- font-size:21px;
- font-weight:900;
- color:var(--accent);
- line-height:1.3;
+  font-family: 'Exo 2', sans-serif;
+  font-size: 21px;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1.3;
 }
 
 .group-sub {
- font-family:'Orbitron',sans-serif;
- font-size:9px;
- color:var(--muted);
- letter-spacing:1px;
- margin-top:4px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-top: 4px;
 }
 
 /* EXAM LIST */
 
 .exam-list {
- border:1px solid var(--line);
- border-radius:17px;
- overflow:hidden;
- background:linear-gradient(145deg,var(--panel),#0b0d13);
- box-shadow:0 8px 30px #0003;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  overflow: hidden;
+  background: linear-gradient(145deg, var(--panel), #0b0d13);
+  box-shadow: 0 8px 30px #0003;
 }
 
 .exam {
- border-bottom:1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background .2s, border-color .2s;
 }
 
 .exam:last-child {
- border-bottom:0;
+  border-bottom: 0;
 }
 
-.exam-btn {
- width:100%;
- padding:15px 17px;
- background:transparent;
- border:0;
- color:var(--text);
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:12px;
- text-align:left;
- cursor:pointer;
- transition:background .2s;
+/* EXAM TOP ROW */
+
+.exam-top-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  gap: 5px;
+  background: transparent;
 }
 
-.exam-btn:hover {
- background:var(--hover);
+.exam-top-row .exam-btn {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  padding: 15px 10px 15px 17px;
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  text-align: left;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.exam-top-row .exam-btn:hover {
+  background: var(--hover);
 }
 
 .exam-name {
- font-family:'Exo 2',sans-serif;
- font-size:14px;
- font-weight:800;
+  font-family: 'Exo 2', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
 }
 
 .exam-type {
- display:block;
- color:var(--muted);
- font-size:11px;
- margin-top:3px;
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 3px;
 }
 
 .arrow {
- flex-shrink:0;
- font-size:19px;
- color:var(--accent);
- transition:transform .25s;
+  flex-shrink: 0;
+  font-size: 19px;
+  color: var(--accent);
+  transition: transform .25s;
 }
 
 .exam.open .arrow {
- transform:rotate(45deg);
+  transform: rotate(45deg);
 }
 
+/* CATEGORY SMALL ADD / ADDED CHIP */
+
+.exam-save-chip {
+  flex-shrink: 0;
+  min-width: 72px;
+  margin-right: 13px;
+  padding: 7px 9px;
+  border: 1px solid #18e6ff80;
+  border-radius: 30px;
+  background: #18e6ff12;
+  color: var(--cyan);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.exam-save-chip:hover {
+  background: #18e6ff25;
+  border-color: var(--cyan);
+}
+
+.exam-save-chip.saved {
+  color: var(--green);
+  border-color: #39ff8880;
+  background: #39ff8815;
+}
+
+/* SAVED EXAM HIGHLIGHT */
+
+.exam.is-saved {
+  border-left: 4px solid var(--green);
+}
+
+.exam.is-saved .exam-top-row {
+  background: linear-gradient(90deg, #39ff8812, transparent 90%);
+}
+
+.exam.is-saved .exam-name {
+  color: #ffffff;
+}
+
+/* EXAM DETAILS */
+
 .exam-detail {
- display:none;
- padding:2px 17px 17px;
- background:#090b10;
- border-top:1px solid #ffffff0b;
+  display: none;
+  padding: 17px 17px 20px;
+  background: #090b10;
 }
 
 .exam.open .exam-detail {
- display:block;
- animation:rise .25s;
+  display: block;
+  animation: rise .25s;
 }
+
+/* MEDIUM SIZE INNER ADD BUTTON */
+
+.exam-detail .my-exam-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  max-width: 100%;
+  min-height: 47px;
+  margin: 0 0 19px;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background:
+    linear-gradient(#101a27, #101a27) padding-box,
+    linear-gradient(110deg, var(--cyan), var(--violet)) border-box;
+  color: var(--cyan);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .22s ease;
+}
+
+.exam-detail .my-exam-btn:hover {
+  background:
+    linear-gradient(#142437, #142437) padding-box,
+    linear-gradient(110deg, var(--cyan), var(--violet)) border-box;
+  transform: translateY(-1px);
+}
+
+.exam-detail .my-exam-btn.saved {
+  background:
+    linear-gradient(#10251e, #10251e) padding-box,
+    linear-gradient(110deg, var(--green), #19c98a) border-box;
+  color: var(--green);
+}
+
+.exam-detail .my-exam-btn.saved:hover {
+  background:
+    linear-gradient(#153326, #153326) padding-box,
+    linear-gradient(110deg, var(--green), #19c98a) border-box;
+}
+
+/* RESOURCE TEXT */
 
 .detail-note {
- font-size:12px;
- color:var(--muted);
- margin:12px 0;
- line-height:1.7;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 3px 0 13px;
+  line-height: 1.7;
 }
 
-/* RESOURCE BUTTONS */
+/* RESOURCE LINKS */
 
 .detail-links {
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:10px;
- margin-top:15px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
 }
 
-.detail-links a,
-.detail-links .unavailable {
- display:flex;
- align-items:center;
- gap:10px;
- min-height:48px;
- padding:12px 14px;
- background:rgba(255,255,255,.035);
- border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
- border-radius:12px;
- color:#fff;
- font-size:12px;
- font-weight:600;
- transition:.25s ease;
+.detail-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 14px;
+  background: rgba(255,255,255,.035);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  transition: .25s ease;
 }
 
 .detail-links a::before {
- content:"↗";
- color:var(--accent);
- font-size:17px;
- font-weight:700;
- flex-shrink:0;
+  content: "↗";
+  color: var(--accent);
+  font-size: 17px;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 .detail-links a:hover {
- background:rgba(255,255,255,.07);
- border-color:var(--accent);
- transform:translateY(-2px);
+  background: rgba(255,255,255,.07);
+  border-color: var(--accent);
+  transform: translateY(-2px);
 }
 
-.detail-links a:focus-visible {
- outline:2px solid var(--accent);
- outline-offset:3px;
+.detail-links a:focus-visible,
+.exam-save-chip:focus-visible,
+.my-exam-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
-.detail-links .unavailable {
- color:#788195;
- border-color:#34394a;
- opacity:.65;
- cursor:not-allowed;
-}
-
-.detail-links .unavailable::before {
- content:"—";
- color:#788195;
- font-size:15px;
-}
-
-/* MY EXAM SPACE ADD / REMOVE */
-
-.my-exam-btn {
- display:flex;
- justify-content:center;
- align-items:center;
- gap:8px;
- width:100%;
- min-height:46px;
- margin-top:15px;
- padding:11px 15px;
- border:1px solid #39ff8870;
- border-radius:11px;
- background:#39ff8810;
- color:#75ffad;
- font-size:12px;
- font-weight:800;
- cursor:pointer;
- transition:.25s;
-}
-
-.my-exam-btn:hover {
- background:#39ff8820;
- border-color:var(--green);
- transform:translateY(-2px);
-}
-
-.my-exam-btn.saved {
- color:#ff9ac8;
- border-color:#ff4fa370;
- background:#ff4fa315;
-}
-
-.my-exam-btn.saved:hover {
- background:#ff4fa325;
- border-color:var(--pink);
-}
-
-/* CATEGORY PAGE-এ MY EXAM SPACE BOX HIDE */
-
-.my-space-status {
- display:none !important;
-}
-
-/* EMPTY SEARCH MESSAGE */
+/* EMPTY SEARCH */
 
 .empty {
- display:none;
- text-align:center;
- padding:35px 15px;
- color:var(--muted);
- font-size:13px;
- line-height:1.7;
+  display: none;
+  text-align: center;
+  padding: 35px;
+  color: var(--muted);
 }
 
 /* FOOTER */
 
 footer {
- border-top:1px solid #252a38;
- text-align:center;
- padding:30px 15px;
- color:var(--muted);
- font-size:12px;
+  border-top: 1px solid #252a38;
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  font-size: 12px;
 }
 
 footer strong {
- color:var(--cyan);
+  color: var(--cyan);
 }
 
 /* ANIMATION */
 
 @keyframes rise {
- from {
-  opacity:0;
-  transform:translateY(13px);
- }
- to {
-  opacity:1;
-  transform:translateY(0);
- }
+  from {
+    opacity: 0;
+    transform: translateY(13px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-/* SEARCH HIDDEN ITEMS */
+/* MOBILE */
 
-.exam[hidden],
-.group[hidden] {
- display:none !important;
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 45px;
+  }
+
+  .group-title {
+    font-size: 18px;
+  }
+
+  .group-sub {
+    font-size: 8px;
+  }
+
+  .nav {
+    padding: 11px 14px;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand {
+    font-size: 12px;
+  }
+
+  .exam-top-row .exam-btn {
+    padding: 14px 8px 14px 13px;
+  }
+
+  .exam-save-chip {
+    min-width: 67px;
+    margin-right: 8px;
+    padding: 7px 7px;
+    font-size: 10px;
+  }
+
+  .exam-name {
+    font-size: 13px;
+  }
+
+  .exam-type {
+    font-size: 10px;
+  }
+
+  .exam-detail {
+    padding: 15px 13px 18px;
+  }
+
+  .exam-detail .my-exam-btn {
+    min-height: 45px;
+    padding: 9px 15px;
+    font-size: 13px;
+  }
 }
 
-/* MOBILE RESPONSIVE */
-
-@media(max-width:600px) {
- .hero {
-  padding:45px 16px 30px;
- }
-
- .hero p {
-  font-size:13px;
- }
-
- .group-title {
-  font-size:18px;
- }
-
- .group-sub {
-  font-size:8px;
- }
-
- .exam-btn {
-  padding:14px;
- }
-
- .nav {
-  padding:11px 14px;
- }
-
- .logo {
-  width:40px;
-  height:40px;
- }
-
- .brand {
-  font-size:12px;
- }
-
- .container {
-  padding:8px 13px 50px;
- }
-
- .detail-links {
-  grid-template-columns:1fr;
- }
-
- .quick {
-  gap:7px;
- }
-
- .quick a {
-  padding:7px 11px;
-  font-size:10px;
- }
+@media (max-width: 480px) {
+  .detail-links {
+    grid-template-columns: 1fr;
+  }
 }
 
-@media(prefers-reduced-motion:reduce) {
- *,
- *::before,
- *::after {
-  animation-duration:.01ms !important;
-  transition-duration:.01ms !important;
-  scroll-behavior:auto !important;
- }
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 </style>
@@ -1225,13 +1270,15 @@ footer strong {
 
 <script>
 
+
 /* ==========================================
    DIASI EXAMHUB
    ENTRANCE EXAM RESOURCE SYSTEM
-   MY EXAM SPACE INTEGRATION
+   MY EXAM SPACE
 ========================================== */
 
 const MY_EXAM_KEY = "diasiMyExamSpace";
+
 
 /* ==========================================
    1. OFFICIAL RESOURCE DATABASE
@@ -1420,20 +1467,26 @@ const examResources = {
 ========================================== */
 
 function normalizeExamName(name) {
+
   return String(name)
     .toLowerCase()
     .replace(/&/g, "and")
     .replace(/[^a-z0-9]/g, "");
+
 }
 
 
-function getEntranceExamId(name) {
+function getExamId(name) {
+
   return "entrance-" + normalizeExamName(name);
+
 }
 
 
 function getSavedExams() {
+
   try {
+
     const data = JSON.parse(
       localStorage.getItem(MY_EXAM_KEY) || "[]"
     );
@@ -1441,14 +1494,20 @@ function getSavedExams() {
     return Array.isArray(data) ? data : [];
 
   } catch (error) {
-    console.error("Unable to read saved exams:", error);
+
+    console.error("Saved exam reading error:", error);
+
     return [];
+
   }
+
 }
 
 
 function saveExamData(data) {
+
   try {
+
     localStorage.setItem(
       MY_EXAM_KEY,
       JSON.stringify(data)
@@ -1457,89 +1516,162 @@ function saveExamData(data) {
     return true;
 
   } catch (error) {
-    console.error("Unable to save exams:", error);
-    alert("Unable to save your exam. Please check browser storage.");
+
+    console.error("Saved exam writing error:", error);
+
+    alert("Unable to save. Please check browser storage.");
+
     return false;
+
   }
+
+}
+
+
+function escapeHTML(value) {
+
+  return String(value).replace(/[&<>"']/g, char => {
+
+    const entities = {
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    };
+
+    return entities[char];
+
+  });
+
 }
 
 
 /* ==========================================
-   3. RESOURCE LINK GENERATOR
+   3. RESOURCE LINKS
 ========================================== */
 
 function createResourceLinks(resource) {
 
-  const resourceOptions = [
+  const options = [
+
     ["website", "Official Website"],
-    ["syllabus", "Official Syllabus"],
-    ["notification", "Notification"],
-    ["papers", "Previous Year Papers"],
+
+    ["syllabus", "Official Syllabus / Exam Scheme"],
+
+    ["notification", "Official Notification"],
+
+    ["papers", "Previous Papers / Archive"],
+
     ["apply", "Apply Online"]
+
   ];
 
-  return resourceOptions.map(([key, label]) => {
+  const links = options.map(([key, label]) => {
 
     const url = resource[key];
 
-    if (url) {
-
-      return `
-        <a
-          href="${url}"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          ${label}
-        </a>
-      `;
-
-    }
+    if (!url) return "";
 
     return `
-      <span class="unavailable">
-        ${label} — Not Available
-      </span>
+      <a
+        href="${url}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ${label}
+      </a>
     `;
 
-  }).join("");
+  }).filter(Boolean);
+
+  if (links.length === 0) {
+
+    return `
+      <p class="detail-note">
+        Official resource links are not available here yet.
+        Please check the relevant examination authority.
+      </p>
+    `;
+
+  }
+
+  return `<div class="detail-links">${links.join("")}</div>`;
 
 }
 
 
 /* ==========================================
-   4. MY EXAM SPACE BUTTON
+   4. UPDATE EXAM STATUS
 ========================================== */
 
-function updateSaveButton(item, name) {
+function updateExamStatus(item, name) {
 
-  const button = item.querySelector(".my-exam-btn");
-
-  if (!button) return;
-
-  const id = getEntranceExamId(name);
+  const id = getExamId(name);
 
   const saved = getSavedExams();
 
-  const isSaved = saved.some(exam => exam.id === id);
-
-  button.classList.toggle("saved", isSaved);
-
-  button.textContent = isSaved
-    ? "✓ Added to My Exam Space — Remove"
-    : "＋ Add to My Exam Space";
-
-  button.setAttribute(
-    "aria-pressed",
-    String(isSaved)
+  const isSaved = saved.some(
+    exam => exam.id === id
   );
+
+  const chip = item.querySelector(".exam-save-chip");
+
+  const detailButton = item.querySelector(".my-exam-btn");
+
+  item.classList.toggle("is-saved", isSaved);
+
+  /* Category page: small Add / Added */
+
+  if (chip) {
+
+    chip.classList.toggle("saved", isSaved);
+
+    chip.textContent = isSaved
+      ? "✓ Added"
+      : "＋ Add";
+
+    chip.setAttribute(
+      "aria-pressed",
+      String(isSaved)
+    );
+
+    chip.setAttribute(
+      "aria-label",
+      isSaved
+        ? "Remove " + name + " from My Exam Space"
+        : "Add " + name + " to My Exam Space"
+    );
+
+  }
+
+  /* Inside exam: medium colourful button */
+
+  if (detailButton) {
+
+    detailButton.classList.toggle("saved", isSaved);
+
+    detailButton.textContent = isSaved
+      ? "✓ Added to My Exam Space"
+      : "＋ Add to My Exam Space";
+
+    detailButton.setAttribute(
+      "aria-pressed",
+      String(isSaved)
+    );
+
+  }
 
 }
 
 
-function toggleSavedExam(item, name) {
+/* ==========================================
+   5. ADD / REMOVE EXAM
+========================================== */
 
-  const id = getEntranceExamId(name);
+function toggleExamSave(item, name) {
+
+  const id = getExamId(name);
 
   let saved = getSavedExams();
 
@@ -1556,73 +1688,104 @@ function toggleSavedExam(item, name) {
   } else {
 
     saved.push({
+
       id: id,
+
       name: name,
+
       url: "entrance-exams.html#" + id,
+
       accent: "#18e6ff"
+
     });
 
   }
 
-  if (!saveExamData(saved)) return;
+  if (saveExamData(saved)) {
 
-  updateSaveButton(item, name);
+    updateExamStatus(item, name);
+
+  }
 
 }
 
 
 /* ==========================================
-   5. INITIALIZE EXAM ACCORDIONS
+   6. CREATE EXAM INTERFACE
 ========================================== */
 
-function initializeExamSections() {
+function initializeExam(item) {
 
-  const examItems = document.querySelectorAll(".exam");
+  const originalButton = item.querySelector(".exam-btn");
 
-  examItems.forEach(item => {
+  const detail = item.querySelector(".exam-detail");
 
-    const nameElement = item.querySelector(".exam-name");
+  const nameElement = item.querySelector(".exam-name");
 
-    const button = item.querySelector(".exam-btn");
+  if (!originalButton || !detail || !nameElement) return;
 
-    const detail = item.querySelector(".exam-detail");
+  const name = nameElement.textContent.trim();
 
-    if (!nameElement || !button || !detail) return;
+  const id = getExamId(name);
 
-    const name = nameElement.textContent.trim();
+  /* Stable anchor ID */
 
-    const examId = getEntranceExamId(name);
+  item.id = id;
 
-    item.id = examId;
+  /* Create top row only once */
 
-    /* Avoid duplicate initialization */
+  let row = item.querySelector(".exam-top-row");
 
-    if (item.dataset.examInitialized === "true") {
+  let chip = item.querySelector(".exam-save-chip");
 
-      updateSaveButton(item, name);
+  if (!row) {
 
-      return;
+    row = document.createElement("div");
 
-    }
+    row.className = "exam-top-row";
 
-    item.dataset.examInitialized = "true";
+    originalButton.parentNode.insertBefore(
+      row,
+      originalButton
+    );
+
+    row.appendChild(originalButton);
+
+  }
+
+  /* Create small Add / Added chip */
+
+  if (!chip) {
+
+    chip = document.createElement("button");
+
+    chip.type = "button";
+
+    chip.className = "exam-save-chip";
+
+    chip.textContent = "＋ Add";
+
+    row.appendChild(chip);
+
+    chip.addEventListener("click", event => {
+
+      event.preventDefault();
+
+      event.stopPropagation();
+
+      toggleExamSave(item, name);
+
+    });
+
+  }
+
+  /* Create details only once */
+
+  if (!detail.dataset.initialized) {
 
     const resource = examResources[name] || {};
 
-    /* Resource content */
-
     detail.innerHTML = `
-
-      <p class="detail-note">
-        Explore the available official resources for
-        ${name}. Always verify eligibility, admission
-        dates and requirements through the official
-        examination authority.
-      </p>
-
-      <div class="detail-links">
-        ${createResourceLinks(resource)}
-      </div>
 
       <button
         type="button"
@@ -1632,73 +1795,71 @@ function initializeExamSections() {
         ＋ Add to My Exam Space
       </button>
 
+      <p class="detail-note">
+        Official Resources — ${escapeHTML(name)}
+      </p>
+
+      ${createResourceLinks(resource)}
+
     `;
 
-    /* Accordion */
+    detail.dataset.initialized = "true";
 
-    button.setAttribute("aria-expanded", "false");
+    const detailButton = detail.querySelector(".my-exam-btn");
 
-    button.addEventListener("click", () => {
+    detailButton.addEventListener("click", () => {
 
-      const isOpen = item.classList.toggle("open");
-
-      button.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-      );
-
-      const arrow = button.querySelector(".arrow");
-
-      if (arrow) {
-        arrow.textContent = isOpen ? "−" : "＋";
-      }
+      toggleExamSave(item, name);
 
     });
 
-    /* Save / Remove */
+  }
 
-    const saveButton = detail.querySelector(".my-exam-btn");
+  /* Accordion */
 
-    saveButton.addEventListener("click", () => {
+  originalButton.setAttribute("aria-expanded", "false");
 
-      toggleSavedExam(item, name);
+  originalButton.addEventListener("click", () => {
 
-    });
+    const willOpen = !item.classList.contains("open");
 
-    updateSaveButton(item, name);
+    item.classList.toggle("open", willOpen);
+
+    originalButton.setAttribute(
+      "aria-expanded",
+      String(willOpen)
+    );
 
   });
+
+  /* Restore saved status */
+
+  updateExamStatus(item, name);
 
 }
 
 
 /* ==========================================
-   6. SEARCH SYSTEM
+   7. SEARCH EXAMS
 ========================================== */
 
-function initializeExamSearch() {
+function initializeSearch() {
 
   const searchInput = document.querySelector(
     ".search-wrap input"
   );
 
-  const emptyMessage = document.querySelector("#empty");
+  const groups = document.querySelectorAll(".group");
+
+  const emptyMessage = document.getElementById("empty");
 
   if (!searchInput) return;
-
-  if (searchInput.dataset.searchInitialized === "true") {
-    return;
-  }
-
-  searchInput.dataset.searchInitialized = "true";
 
   searchInput.addEventListener("input", () => {
 
     const query = searchInput.value
       .trim()
       .toLowerCase();
-
-    const groups = document.querySelectorAll(".group");
 
     let totalMatches = 0;
 
@@ -1714,17 +1875,28 @@ function initializeExamSearch() {
 
         const type = item.querySelector(".exam-type");
 
-        const searchableText = (
-          (name ? name.textContent : "") +
-          " " +
+        const searchable = (
+          (name ? name.textContent : "") + " " +
           (type ? type.textContent : "")
         ).toLowerCase();
 
-        const matches = searchableText.includes(query);
+        const matched = searchable.includes(query);
 
-        item.hidden = !matches;
+        item.style.display = matched ? "" : "none";
 
-        if (matches) {
+        if (!matched) {
+
+          item.classList.remove("open");
+
+          const button = item.querySelector(".exam-btn");
+
+          if (button) {
+            button.setAttribute("aria-expanded", "false");
+          }
+
+        }
+
+        if (matched) {
 
           groupMatches++;
 
@@ -1734,7 +1906,7 @@ function initializeExamSearch() {
 
       });
 
-      group.hidden = groupMatches === 0;
+      group.style.display = groupMatches ? "" : "none";
 
     });
 
@@ -1751,37 +1923,36 @@ function initializeExamSearch() {
 
 
 /* ==========================================
-   7. QUICK NAVIGATION
+   8. QUICK NAVIGATION
 ========================================== */
 
 function initializeQuickNavigation() {
 
-  const quickLinks = document.querySelectorAll(".quick a");
+  const links = document.querySelectorAll(".quick a");
 
-  quickLinks.forEach(link => {
-
-    if (link.dataset.quickInitialized === "true") return;
-
-    link.dataset.quickInitialized = "true";
+  links.forEach(link => {
 
     link.addEventListener("click", event => {
 
-      const href = link.getAttribute("href");
+      const targetID = link.getAttribute("href");
 
-      if (!href || !href.startsWith("#")) return;
+      if (!targetID || !targetID.startsWith("#")) return;
 
-      const target = document.querySelector(href);
+      const target = document.querySelector(targetID);
 
       if (!target) return;
 
       event.preventDefault();
 
       target.scrollIntoView({
+
         behavior: "smooth",
+
         block: "start"
+
       });
 
-      history.replaceState(null, "", href);
+      history.replaceState(null, "", targetID);
 
     });
 
@@ -1791,108 +1962,85 @@ function initializeQuickNavigation() {
 
 
 /* ==========================================
-   8. OPEN SAVED EXAM FROM HOME PAGE
+   9. OPEN EXAM FROM HOME PAGE LINK
 ========================================== */
 
-function openEntranceExamFromHash() {
+function openExamFromHash() {
 
-  const hash = window.location.hash;
+  const hash = decodeURIComponent(
+    window.location.hash.slice(1)
+  );
 
   if (!hash) return;
 
-  const target = document.getElementById(
-    decodeURIComponent(hash.slice(1))
-  );
+  const target = document.getElementById(hash);
 
   if (!target || !target.classList.contains("exam")) return;
 
-  document.querySelectorAll(".exam.open").forEach(item => {
-
-    if (item !== target) {
-
-      item.classList.remove("open");
-
-      const button = item.querySelector(".exam-btn");
-
-      if (button) {
-        button.setAttribute("aria-expanded", "false");
-      }
-
-      const arrow = item.querySelector(".arrow");
-
-      if (arrow) {
-        arrow.textContent = "＋";
-      }
-
-    }
-
-  });
-
   target.classList.add("open");
 
-  const targetButton = target.querySelector(".exam-btn");
+  const button = target.querySelector(".exam-btn");
 
-  if (targetButton) {
-    targetButton.setAttribute("aria-expanded", "true");
+  if (button) {
+
+    button.setAttribute("aria-expanded", "true");
+
   }
 
-  const targetArrow = target.querySelector(".arrow");
+  setTimeout(() => {
 
-  if (targetArrow) {
-    targetArrow.textContent = "−";
-  }
+    target.scrollIntoView({
 
-  target.scrollIntoView({
-    behavior: "smooth",
-    block: "center"
-  });
+      behavior: "smooth",
+
+      block: "center"
+
+    });
+
+  }, 250);
 
 }
 
 
 /* ==========================================
-   9. UPDATE AFTER STORAGE CHANGE
+   10. INITIALIZE EVERYTHING
 ========================================== */
 
-window.addEventListener("storage", event => {
+function initializeEntranceExamHub() {
 
-  if (event.key !== MY_EXAM_KEY) return;
+  const examItems = document.querySelectorAll(".exam");
 
-  document.querySelectorAll(".exam").forEach(item => {
+  examItems.forEach(item => {
 
-    const nameElement = item.querySelector(".exam-name");
-
-    if (!nameElement) return;
-
-    updateSaveButton(
-      item,
-      nameElement.textContent.trim()
-    );
+    initializeExam(item);
 
   });
 
-});
-
-
-/* ==========================================
-   10. START EXAMHUB
-========================================== */
-
-document.addEventListener("DOMContentLoaded", () => {
-
-  initializeExamSections();
-
-  initializeExamSearch();
+  initializeSearch();
 
   initializeQuickNavigation();
 
-  openEntranceExamFromHash();
+  openExamFromHash();
 
-});
+}
 
 
-</script>
+/* ==========================================
+   11. START
+========================================== */
 
+if (document.readyState === "loading") {
+
+  document.addEventListener(
+    "DOMContentLoaded",
+    initializeEntranceExamHub
+  );
+
+} else {
+
+  initializeEntranceExamHub();
+
+}
 
 </body>
 </html>

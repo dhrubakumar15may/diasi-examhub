@@ -1147,6 +1147,92 @@ footer {
   }
 }
 
+/* CONTACT & FEEDBACK CENTER */
+
+.contact-section {
+  padding: 65px 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 17px;
+}
+
+.contact-option {
+  display: block;
+  padding: 25px 21px;
+  background: linear-gradient(145deg,#15151b,#0d0d11);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  transition: .3s;
+}
+
+.contact-option:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+  box-shadow: 0 10px 25px rgba(24,230,255,.08);
+}
+
+.contact-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(24,230,255,.08);
+  color: var(--cyan);
+  font-size: 21px;
+  margin-bottom: 17px;
+}
+
+.contact-option h3 {
+  color: var(--white);
+  font-family: var(--font-card);
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.contact-option p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  min-height: 40px;
+}
+
+.contact-option span {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--cyan);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .8px;
+}
+
+.contact-email-note {
+  margin-top: 25px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.contact-email-note span {
+  color: var(--cyan);
+}
+
+@media(max-width:900px) {
+  .contact-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:650px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 @media(max-width:650px) {
   .about-box {
@@ -1193,26 +1279,67 @@ footer {
 </section>
 
 
-<!-- CONTACT SECTION -->
+
+<!-- CONTACT & FEEDBACK CENTER -->
 
 <section class="contact-section" id="contact">
   <div class="container">
 
-    <div class="contact-box reveal">
-
-      <span class="section-kicker">CONNECT WITH US</span>
-
-      <h2>Contact & Feedback</h2>
-
+    <div class="section-heading reveal">
+      <span class="section-kicker">CONNECT WITH DIASI EXAMHUB</span>
+      <h2>We're Here to <span style="color:var(--cyan)">Help You</span></h2>
       <p>
-        Have a suggestion, correction or feedback about
-        DIASI EXAMHUB? Contact details will be added here.
+        Your feedback helps us make exam information
+        more useful, accurate and accessible.
       </p>
+    </div>
+
+    <div class="contact-grid reveal">
+
+      <a href="#" class="contact-option" data-contact="general">
+        <div class="contact-icon">✉</div>
+        <h3>General Enquiry</h3>
+        <p>Ask questions about DIASI EXAMHUB.</p>
+        <span>CONTACT US ↗</span>
+      </a>
+
+      <a href="#" class="contact-option" data-contact="feedback">
+        <div class="contact-icon">💬</div>
+        <h3>Feedback & Suggestions</h3>
+        <p>Share your ideas to improve our platform.</p>
+        <span>SHARE FEEDBACK ↗</span>
+      </a>
+
+      <a href="#" class="contact-option" data-contact="error">
+        <div class="contact-icon">⚠</div>
+        <h3>Report an Error</h3>
+        <p>Report incorrect or outdated exam information.</p>
+        <span>REPORT ERROR ↗</span>
+      </a>
+
+      <a href="#" class="contact-option" data-contact="updates">
+        <div class="contact-icon">📢</div>
+        <h3>Request Exam Updates</h3>
+        <p>Suggest missing exams or important updates.</p>
+        <span>REQUEST UPDATE ↗</span>
+      </a>
+
+      <a href="#" class="contact-option" data-contact="collaboration">
+        <div class="contact-icon">🤝</div>
+        <h3>Collaboration</h3>
+        <p>Connect with us for educational collaborations.</p>
+        <span>CONNECT WITH US ↗</span>
+      </a>
 
     </div>
 
+    <p class="contact-email-note">
+      Email: <span id="contactEmailDisplay"></span>
+    </p>
+
   </div>
 </section>
+
 
 
 <!-- FOOTER -->
@@ -1304,6 +1431,38 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("currentYear").textContent =
     new Date().getFullYear();
 
+   // ======================================
+// DIASI EXAMHUB - CONTACT EMAIL SYSTEM
+// ======================================
+
+// CHANGE EMAIL HERE IN THE FUTURE
+const DIASI_EMAIL = "dhrubakumar15may@gmail.com";
+
+const contactSubjects = {
+  general: "General Enquiry - DIASI EXAMHUB",
+  feedback: "Feedback & Suggestions - DIASI EXAMHUB",
+  error: "Error Report - DIASI EXAMHUB",
+  updates: "Exam Update Request - DIASI EXAMHUB",
+  collaboration: "Collaboration Enquiry - DIASI EXAMHUB"
+};
+
+// SHOW EMAIL ADDRESS
+document.getElementById("contactEmailDisplay").textContent =
+  DIASI_EMAIL;
+
+// CONNECT ALL CONTACT OPTIONS
+document.querySelectorAll("[data-contact]").forEach(function(link) {
+
+  const type = link.getAttribute("data-contact");
+  const subject = contactSubjects[type];
+
+  if (!subject) return;
+
+  link.href =
+    "mailto:" + DIASI_EMAIL +
+    "?subject=" + encodeURIComponent(subject);
+
+});
 
   // COMING SOON NOTIFICATION
   const toast = document.getElementById("toast");

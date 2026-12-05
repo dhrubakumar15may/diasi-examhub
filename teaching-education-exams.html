@@ -10,25 +10,509 @@
 
 <style>
 
-/* =====================================
-   DIASI EXAMHUB - MY EXAM SPACE
-   TEACHING & EDUCATION PAGE
-===================================== */
 
-.exam.is-saved {
-  border-color: rgba(46, 204, 113, .55);
-  background: rgba(46, 204, 113, .045);
+/* ==========================================
+   DIASI EXAMHUB
+   TEACHING & EDUCATION EXAMS
+   PREMIUM RESPONSIVE DESIGN
+========================================== */
+
+/* ---------- ROOT ---------- */
+
+:root {
+  --bg: #07090f;
+  --surface: #101522;
+  --surface2: #151c2c;
+  --border: rgba(255,255,255,.09);
+  --text: #f4f7ff;
+  --muted: #9ba7bd;
+  --cyan: #35d5f2;
+  --green: #20c879;
+  --radius: 16px;
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(53,213,242,.10), transparent 35%),
+    radial-gradient(ellipse at 90% 15%, rgba(124,85,255,.09), transparent 30%),
+    var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* ---------- TOP NAVIGATION ---------- */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(7,9,15,.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  max-width: 1150px;
+  min-height: 76px;
+  margin: auto;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#35d5f2,#6375ff);
+  color: #071018;
+  font-size: 25px;
+  font-weight: 1000;
+  box-shadow: 0 5px 22px rgba(53,213,242,.22);
+}
+
+.brand-name {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 1.4px;
+  line-height: 1.3;
+}
+
+.brand-sub {
+  margin-top: 3px;
+  color: #8d9bb2;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  padding: 9px 13px;
+  border: 1px solid rgba(53,213,242,.30);
+  border-radius: 9px;
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  transition: .2s;
+}
+
+.nav-link:hover {
+  background: rgba(53,213,242,.12);
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.container {
+  width: min(100% - 36px, 1050px);
+  margin: auto;
+  padding: 35px 0 15px;
+}
+
+/* ---------- HERO SECTION ---------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 45px 38px;
+  margin-bottom: 28px;
+  border: 1px solid rgba(53,213,242,.18);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(53,213,242,.15), transparent 35%),
+    linear-gradient(135deg,#121c2d,#101321 65%,#17142a);
+  box-shadow: 0 18px 55px rgba(0,0,0,.25);
+}
+
+.hero:after {
+  content: "EDU";
+  position: absolute;
+  right: 25px;
+  bottom: -45px;
+  color: rgba(255,255,255,.025);
+  font-size: 150px;
+  font-weight: 1000;
+  letter-spacing: -10px;
+  pointer-events: none;
+}
+
+.eyebrow {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(53,213,242,.25);
+  border-radius: 30px;
+  background: rgba(53,213,242,.08);
+  color: var(--cyan);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.hero h1 {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin-bottom: 15px;
+  font-size: clamp(29px,5vw,48px);
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: -.8px;
+}
+
+.hero p {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  color: #b2bfd2;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hero-tags {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 23px;
+}
+
+.hero-tags span {
+  padding: 7px 12px;
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 30px;
+  background: rgba(255,255,255,.045);
+  color: #d6e1f3;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+/* ---------- SEARCH ---------- */
+
+.search-wrap {
+  position: relative;
+  margin: 25px 0 18px;
+}
+
+.search-box {
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 18px 14px 48px;
+  outline: none;
+  border: 1px solid rgba(53,213,242,.23);
+  border-radius: 13px;
+  background: #111827;
+  color: #fff;
+  font-size: 14px;
+  transition: .25s;
+}
+
+.search-wrap:before {
+  content: "⌕";
+  position: absolute;
+  left: 17px;
+  top: 50%;
+  transform: translateY(-53%);
+  color: var(--cyan);
+  font-size: 27px;
+  pointer-events: none;
+}
+
+.search-box::placeholder {
+  color: #77849b;
+}
+
+.search-box:focus {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px rgba(53,213,242,.10);
+}
+
+/* ---------- QUICK LINKS ---------- */
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 18px 0 38px;
+}
+
+.quick-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 35px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 8px;
+  background: rgba(255,255,255,.035);
+  color: #c2cde0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  transition: .2s;
+}
+
+.quick-links a:hover {
+  border-color: var(--cyan);
+  background: rgba(53,213,242,.10);
+  color: var(--cyan);
+}
+
+/* ---------- SECTION TITLE ---------- */
+
+.section-title {
+  margin: 0 0 24px;
+  color: #e9f2ff;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.section-title:after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 3px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background: linear-gradient(90deg,var(--cyan),transparent);
+}
+
+/* ---------- CATEGORY GROUP ---------- */
+
+.group {
+  --accent: #35d5f2;
+  margin-bottom: 27px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: linear-gradient(145deg,rgba(20,27,42,.96),rgba(13,18,29,.96));
+  box-shadow: 0 10px 30px rgba(0,0,0,.14);
+  scroll-margin-top: 95px;
+}
+
+.group-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 17px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.group-number {
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb,var(--accent),transparent 55%);
+  border-radius: 12px;
+  background: color-mix(in srgb,var(--accent),transparent 88%);
+  color: var(--accent);
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.group-head h2 {
+  margin: 1px 0 5px;
+  color: #f2f6ff;
+  font-size: clamp(17px,3vw,22px);
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.group-head p {
+  color: #93a1b8;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ---------- EXAM LIST ---------- */
+
+.exam-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exam {
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.085);
+  border-radius: 11px;
+  background: rgba(255,255,255,.025);
+  transition: border-color .2s, background .2s;
+}
+
+.exam:hover {
+  border-color: color-mix(in srgb,var(--accent),transparent 50%);
+}
+
+.exam[open] {
+  border-color: color-mix(in srgb,var(--accent),transparent 35%);
+  background: rgba(255,255,255,.035);
+}
+
+/* ---------- EXAM SUMMARY ---------- */
 
 .exam summary {
   position: relative;
-  padding-right: 42px;
+  display: block;
+  padding: 16px 48px 16px 17px;
+  color: #e7edf8;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.6;
+  list-style: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.exam summary::-webkit-details-marker {
+  display: none;
+}
+
+.exam summary:after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 17px;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.exam[open] summary:after {
+  content: "−";
+}
+
+.exam summary:hover {
+  color: var(--accent);
+}
+
+/* ---------- EXAM DETAILS ---------- */
+
+.exam-detail {
+  padding: 4px 18px 19px;
+  border-top: 1px solid rgba(255,255,255,.07);
+  color: #b6c2d5;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.exam-detail p {
+  margin: 13px 0;
+}
+
+.exam-detail strong {
+  color: #f3f6ff;
+}
+
+.exam-detail ul {
+  padding-left: 22px;
+  margin: 12px 0;
+}
+
+.exam-detail li {
+  padding: 3px 0;
+  color: #b9c6d9;
+}
+
+.exam-detail li::marker {
+  color: var(--accent);
+}
+
+/* ---------- OFFICIAL RESOURCE LINKS ---------- */
+
+.exam-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 17px;
+}
+
+.exam-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 37px;
+  padding: 9px 12px;
+  border: 1px solid rgba(53,213,242,.24);
+  border-radius: 8px;
+  background: rgba(53,213,242,.07);
+  color: #55dff5;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.5;
+  transition: .2s;
+}
+
+.exam-links a:hover {
+  border-color: var(--cyan);
+  background: rgba(53,213,242,.15);
+  transform: translateY(-1px);
+}
+
+/* ---------- MY EXAM SPACE ---------- */
+
+.exam.is-saved {
+  border-color: rgba(46,204,113,.55);
+  background: rgba(46,204,113,.045);
+}
+
+.exam summary {
+  padding-right: 68px;
 }
 
 .exam-status {
   display: none;
   position: absolute;
-  right: 38px;
+  right: 43px;
   top: 50%;
   transform: translateY(-50%);
   width: 19px;
@@ -54,28 +538,30 @@
   width: 100%;
   max-width: 280px;
   min-height: 43px;
-  margin: 5px 0 18px;
+  margin: 5px 0 12px;
   padding: 10px 16px;
-  border: 1px solid rgba(53, 213, 242, .45);
+  border: 1px solid rgba(53,213,242,.45);
   border-radius: 10px;
-  background: rgba(53, 213, 242, .10);
+  background: rgba(53,213,242,.10);
   color: #35d5f2;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 800;
   cursor: pointer;
   transition: .2s ease;
 }
 
 .my-exam-btn:hover {
-  background: rgba(53, 213, 242, .18);
+  background: rgba(53,213,242,.18);
   transform: translateY(-1px);
 }
 
 .my-exam-btn.is-added {
-  border-color: rgba(46, 204, 113, .5);
-  background: rgba(46, 204, 113, .12);
+  border-color: rgba(46,204,113,.5);
+  background: rgba(46,204,113,.12);
   color: #35dc91;
 }
+
+/* ---------- NO RESULTS ---------- */
 
 .no-result {
   text-align: center;
@@ -87,8 +573,9 @@
 }
 
 .no-result h3 {
-  color: #fff;
   margin-bottom: 8px;
+  color: #fff;
+  font-size: 18px;
 }
 
 .no-result p {
@@ -96,9 +583,213 @@
   font-size: 13px;
 }
 
-@media (max-width: 600px) {
+/* ---------- FOOTER ---------- */
+
+footer {
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,.10);
+  background: rgba(10,14,23,.65);
+}
+
+footer p {
+  line-height: 1.8;
+}
+
+footer a {
+  transition: .2s;
+}
+
+footer a:hover {
+  color: #fff !important;
+}
+
+/* ---------- SELECTION ---------- */
+
+::selection {
+  background: rgba(53,213,242,.3);
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE TABLET ---------- */
+
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 28px, 650px);
+    padding-top: 23px;
+  }
+
+  .hero {
+    padding: 32px 24px;
+  }
+
+  .hero:after {
+    font-size: 110px;
+  }
+
+  .group {
+    padding: 17px;
+  }
+
+  .group-head {
+    gap: 12px;
+  }
+
+  .quick-links {
+    gap: 7px;
+    margin-bottom: 29px;
+  }
+}
+
+/* ---------- RESPONSIVE MOBILE ---------- */
+
+@media (max-width: 480px) {
+  .nav {
+    min-height: 66px;
+    padding: 10px 13px;
+    gap: 8px;
+  }
+
+  .logo {
+    width: 37px;
+    height: 37px;
+    border-radius: 10px;
+    font-size: 21px;
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+    letter-spacing: .8px;
+  }
+
+  .brand-sub {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+
+  .nav-link {
+    padding: 8px 9px;
+    font-size: 9px;
+  }
+
+  .container {
+    width: calc(100% - 24px);
+    padding-top: 17px;
+  }
+
+  .hero {
+    padding: 27px 19px;
+    border-radius: 17px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  .hero-tags {
+    gap: 7px;
+  }
+
+  .hero-tags span {
+    padding: 6px 9px;
+    font-size: 9px;
+  }
+
+  .search-box {
+    min-height: 49px;
+    font-size: 12px;
+  }
+
+  .quick-links a {
+    min-height: 33px;
+    padding: 7px 9px;
+    font-size: 9px;
+  }
+
+  .section-title {
+    font-size: 13px;
+  }
+
+  .group {
+    padding: 14px;
+    margin-bottom: 19px;
+    border-radius: 13px;
+  }
+
+  .group-number {
+    width: 37px;
+    height: 37px;
+    font-size: 14px;
+  }
+
+  .group-head h2 {
+    font-size: 17px;
+  }
+
+  .group-head p {
+    font-size: 10px;
+  }
+
+  .exam summary {
+    padding: 14px 62px 14px 13px;
+    font-size: 12px;
+  }
+
+  .exam-status {
+    right: 37px;
+    width: 17px;
+    height: 17px;
+    font-size: 11px;
+  }
+
+  .exam summary:after {
+    right: 12px;
+  }
+
+  .exam-detail {
+    padding: 4px 13px 16px;
+    font-size: 12px;
+  }
+
+  .exam-links {
+    flex-direction: column;
+  }
+
+  .exam-links a {
+    width: 100%;
+    justify-content: flex-start;
+    min-height: 40px;
+  }
+
   .my-exam-btn {
     max-width: 100%;
+    font-size: 12px;
+  }
+}
+
+/* ---------- ACCESSIBILITY ---------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
   }
 }
 

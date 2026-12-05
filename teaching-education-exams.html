@@ -1777,7 +1777,7 @@ aria-label="Search teaching and education exams">
   const searchInput = document.getElementById("examSearch");
   const noResults = document.getElementById("noResults");
 
-  const examItems = document.querySelectorAll(".group .exam");
+  const examItems = document.querySelectorAll(".group:not(#important) .exam");
   const groups = document.querySelectorAll(".group");
 
   /* ---------- STORAGE ---------- */
